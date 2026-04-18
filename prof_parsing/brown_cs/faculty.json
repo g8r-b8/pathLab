@@ -1,0 +1,446 @@
+[
+  {
+    "name": "Nora Ayanian",
+    "title": "Associate Professor of Computer Science and Engineering",
+    "profile_url": "https://cs.brown.edu/people/faculty/nayanian/",
+    "program": "CS"
+  },
+  {
+    "name": "Stephen Bach",
+    "title": "Eliot Horowitz Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/sbach/",
+    "program": "CS"
+  },
+  {
+    "name": "Randall Balestriero",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Serena Booth",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/sbooth3/",
+    "program": "CS"
+  },
+  {
+    "name": "Ugur Cetintemel",
+    "title": "Khosrowshahi University Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ugur/",
+    "program": "CS"
+  },
+  {
+    "name": "Yu Cheng",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ycheng79/",
+    "program": "CS"
+  },
+  {
+    "name": "Will Crichton",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Nick DeMarinis",
+    "title": "Assistant Teaching Professor Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ndemarin/",
+    "program": "CS"
+  },
+  {
+    "name": "Lorenzo De Stefani",
+    "title": "Assistant Teaching Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ld9/",
+    "program": "CS"
+  },
+  {
+    "name": "Timothy H Edgar",
+    "title": "Professor of the Practice of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/thedgar/",
+    "program": "CS"
+  },
+  {
+    "name": "Kathi Fisler",
+    "title": "Professor of Computer Science (Research)",
+    "profile_url": "https://cs.brown.edu/people/faculty/kfisler/",
+    "program": "CS"
+  },
+  {
+    "name": "Diana Freed",
+    "title": "Assistant Professor of Computer Science and Data Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/dfreed2/",
+    "program": "CS"
+  },
+  {
+    "name": "Amy R Greenwald",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/amy/",
+    "program": "CS"
+  },
+  {
+    "name": "Maurice P Herlihy",
+    "title": "An Wang Professor of Computer Science, Director of Graduate Studies (PhD Program)",
+    "profile_url": "https://cs.brown.edu/people/faculty/mph/",
+    "program": "CS"
+  },
+  {
+    "name": "Ellis Hershkowitz",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/dhershko/",
+    "program": "CS"
+  },
+  {
+    "name": "Jeff Huang",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/jeffh/",
+    "program": "CS"
+  },
+  {
+    "name": "John F Hughes",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/jhughes/",
+    "program": "CS"
+  },
+  {
+    "name": "Deborah Hurley",
+    "title": "Professor of the Practice of Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Sorin Istrail",
+    "title": "James A. & Julie N. Brown Professor of Computational and Mathematical Sciences",
+    "profile_url": "https://cs.brown.edu/people/faculty/sistrail/",
+    "program": "CS"
+  },
+  {
+    "name": "Vasileios Kemerlis",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/vpk/",
+    "program": "CS"
+  },
+  {
+    "name": "Philip Klein",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/pklein/",
+    "program": "CS"
+  },
+  {
+    "name": "George D Konidaris",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/gdk/",
+    "program": "CS"
+  },
+  {
+    "name": "Shriram Krishnamurthi",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/sk/",
+    "program": "CS"
+  },
+  {
+    "name": "David H. Laidlaw",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/dhl/",
+    "program": "CS"
+  },
+  {
+    "name": "Robert Y. Lewis",
+    "title": "Assistant Teaching Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/rlewis13/",
+    "program": "CS"
+  },
+  {
+    "name": "Michael L. Littman",
+    "title": "University Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/mlittman/",
+    "program": "CS"
+  },
+  {
+    "name": "Anna A Lysyanskaya",
+    "title": "James A. and Julie N. Brown Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/alysyans/",
+    "program": "CS"
+  },
+  {
+    "name": "Barbara J. Meier",
+    "title": "Teaching Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/bjm/",
+    "program": "CS"
+  },
+  {
+    "name": "Peihan Miao",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/pmiao/",
+    "program": "CS"
+  },
+  {
+    "name": "Akshay Narayan",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/akshayn/",
+    "program": "CS"
+  },
+  {
+    "name": "Tim Nelson",
+    "title": "Associate Teaching Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/tbn/",
+    "program": "CS"
+  },
+  {
+    "name": "Julia Netter",
+    "title": "Assistant Professor of the Practice of Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Bernardo Palazzi",
+    "title": "Adjunct Professor of the Practice of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/bpalazzi/",
+    "program": "CS"
+  },
+  {
+    "name": "Ellie Pavlick",
+    "title": "Briger Family Distinguished Associate Professor of Computer Science, Associate Professor of Linguistics",
+    "profile_url": "https://cs.brown.edu/people/faculty/epavlick/",
+    "program": "CS"
+  },
+  {
+    "name": "Deepti Raghavan",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/deeptir/",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel C Ritchie",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/dritchi1/",
+    "program": "CS"
+  },
+  {
+    "name": "Adriana Schulz",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Malte Schwarzkopf",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/malte/",
+    "program": "CS"
+  },
+  {
+    "name": "Ritambhara Singh",
+    "title": "Associate Professor of Computer Science and Data Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/rsingh47/",
+    "program": "CS"
+  },
+  {
+    "name": "Srinath Sridhar",
+    "title": "John E. Savage Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ssrinath/",
+    "program": "CS"
+  },
+  {
+    "name": "Chen Sun",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/csun45/",
+    "program": "CS"
+  },
+  {
+    "name": "Harini Suresh",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Roberto Tamassia",
+    "title": "James A. and Julie N. Brown Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/rtamassi/",
+    "program": "CS"
+  },
+  {
+    "name": "Stefanie A Tellex",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/stellex/",
+    "program": "CS"
+  },
+  {
+    "name": "James H Tompkin",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/jtompki1/",
+    "program": "CS"
+  },
+  {
+    "name": "Nikos Triandopoulos",
+    "title": "Visiting Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ntriando/",
+    "program": "CS"
+  },
+  {
+    "name": "Eli Upfal",
+    "title": "Rush C. Hawkins Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/eupfal/",
+    "program": "CS"
+  },
+  {
+    "name": "Alan M Usas",
+    "title": "Adjunct Professor of the Practice of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ausas/",
+    "program": "CS"
+  },
+  {
+    "name": "Andries van Dam",
+    "title": "Thomas J. Watson Jr. University Professor of Technology and Education, Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/avandam/",
+    "program": "CS"
+  },
+  {
+    "name": "Nikos Vasilakis",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/nikolas/",
+    "program": "CS"
+  },
+  {
+    "name": "Suresh Venkatasubramanian",
+    "title": "Professor of Data Science and Computer Science, Director of the Center for Technological Responsibility, Reimagination, and Redesign, Deputy Director of the Data Science Institute,",
+    "profile_url": "https://cs.brown.edu/people/faculty/suresh/",
+    "program": "CS"
+  },
+  {
+    "name": "Ernesto Zaldivar",
+    "title": "Associate Professor of the Practice of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/ezaldiva/",
+    "program": "CS"
+  },
+  {
+    "name": "Milda Zizyte",
+    "title": "Assistant Teaching Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/mzizyte/",
+    "program": "CS"
+  },
+  {
+    "name": "Karianne Bergen",
+    "title": "Assistant Professor of Earth, Environmental, and Planetary Sciences and Data Science, Assistant Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/kbergen/",
+    "program": "CS"
+  },
+  {
+    "name": "Pedro F Felzenszwalb",
+    "title": "Professor of Engineering",
+    "profile_url": "https://cs.brown.edu/people/faculty/pfelzens/",
+    "program": "CS"
+  },
+  {
+    "name": "Matteo Gamba",
+    "title": "Visiting Scientist",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Ian Gonsher",
+    "title": "Assistant Professor of the Practice of Engineering",
+    "profile_url": "https://cs.brown.edu/people/faculty/cgonsher/",
+    "program": "CS"
+  },
+  {
+    "name": "Serdar Kadioglu",
+    "title": "Adjunct Associate Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/skadiogl/",
+    "program": "CS"
+  },
+  {
+    "name": "Sohini Ramachandran",
+    "title": "Director of the Data Science Institute, Hermon C. Bumpus Professor of Biology, Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/sr33/",
+    "program": "CS"
+  },
+  {
+    "name": "Sherief Reda",
+    "title": "Professor of Engineering, Professor of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/sreda/",
+    "program": "CS"
+  },
+  {
+    "name": "Thomas R Serre",
+    "title": "Thomas J. Watson, Sr. Professor of Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Norm Meyrowitz",
+    "title": "Visiting Scholar. Former Adjunct Professor of the Practice of Computer Science.",
+    "profile_url": "https://cs.brown.edu/people/faculty/nmeyrowi/",
+    "program": "CS"
+  },
+  {
+    "name": "Matteo Riondato",
+    "title": "Visiting Scientist in Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/mriondat/",
+    "program": "CS"
+  },
+  {
+    "name": "Alper Ahmetoglu",
+    "title": "Postdoctoral Research Associate in Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/aahmetog/",
+    "program": "CS"
+  },
+  {
+    "name": "Thales Silva",
+    "title": "Postdoctoral Research Associate in Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Lukas Lazarek",
+    "title": "Postdoctoral Research Associate in Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Jake Russin",
+    "title": "Postdoctoral Research Associate in Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "Shivam Vats",
+    "title": "Postdoctoral Research Associate in Computer Science",
+    "profile_url": "",
+    "program": "CS"
+  },
+  {
+    "name": "R. Iris Bahar",
+    "title": "Professor Emerita of Engineering, Professor Emerita of Computer Science, Adjunct Professor of Engineering",
+    "profile_url": "https://cs.brown.edu/people/faculty/rbahar/",
+    "program": "CS"
+  },
+  {
+    "name": "Thomas L Dean",
+    "title": "Professor Emeritus of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/tdean/",
+    "program": "CS"
+  },
+  {
+    "name": "Thomas W Doeppner",
+    "title": "Associate Professor Emeritus of Computer Science (Research), Former Royce Family Associate Professor of Teaching Excellence",
+    "profile_url": "https://cs.brown.edu/people/faculty/twd/",
+    "program": "CS"
+  },
+  {
+    "name": "Franco Preparata",
+    "title": "An Wang Professor Emeritus of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/fprepara/",
+    "program": "CS"
+  },
+  {
+    "name": "Steven P Reiss",
+    "title": "Professor Emeritus of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/spr/",
+    "program": "CS"
+  },
+  {
+    "name": "John E Savage",
+    "title": "An Wang Professor Emeritus of Computer Science",
+    "profile_url": "https://cs.brown.edu/people/faculty/jsavage/",
+    "program": "CS"
+  }
+]

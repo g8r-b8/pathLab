@@ -1,0 +1,292 @@
+[
+  {
+    "source": "school::Baruch",
+    "target": "school::Cambridge",
+    "weight": 0.572
+  },
+  {
+    "source": "school::Baruch",
+    "target": "school::Duke",
+    "weight": 0.665
+  },
+  {
+    "source": "school::Baruch",
+    "target": "school::ETH Zurich",
+    "weight": 0.714
+  },
+  {
+    "source": "school::Baruch",
+    "target": "school::Stanford",
+    "weight": 0.871
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Boston University",
+    "weight": 0.986
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Brown",
+    "weight": 0.994
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::CMU",
+    "weight": 0.996
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Columbia",
+    "weight": 0.973
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Cornell",
+    "weight": 0.968
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Duke",
+    "weight": 0.714
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Georgia Tech",
+    "weight": 0.976
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Harvard",
+    "weight": 0.964
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::MIT",
+    "weight": 0.926
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "school::Stanford",
+    "weight": 0.527
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::Brown",
+    "weight": 0.979
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::CMU",
+    "weight": 0.984
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::Columbia",
+    "weight": 0.958
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::Cornell",
+    "weight": 0.953
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::Duke",
+    "weight": 0.695
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::Georgia Tech",
+    "weight": 0.955
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::Harvard",
+    "weight": 0.946
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::MIT",
+    "weight": 0.908
+  },
+  {
+    "source": "school::Boston University",
+    "target": "school::Stanford",
+    "weight": 0.502
+  },
+  {
+    "source": "school::Brown",
+    "target": "school::CMU",
+    "weight": 0.997
+  },
+  {
+    "source": "school::Brown",
+    "target": "school::Columbia",
+    "weight": 0.981
+  },
+  {
+    "source": "school::Brown",
+    "target": "school::Cornell",
+    "weight": 0.978
+  },
+  {
+    "source": "school::Brown",
+    "target": "school::Duke",
+    "weight": 0.658
+  },
+  {
+    "source": "school::Brown",
+    "target": "school::Georgia Tech",
+    "weight": 0.988
+  },
+  {
+    "source": "school::Brown",
+    "target": "school::Harvard",
+    "weight": 0.98
+  },
+  {
+    "source": "school::Brown",
+    "target": "school::MIT",
+    "weight": 0.943
+  },
+  {
+    "source": "school::CMU",
+    "target": "school::Columbia",
+    "weight": 0.977
+  },
+  {
+    "source": "school::CMU",
+    "target": "school::Cornell",
+    "weight": 0.973
+  },
+  {
+    "source": "school::CMU",
+    "target": "school::Duke",
+    "weight": 0.681
+  },
+  {
+    "source": "school::CMU",
+    "target": "school::Georgia Tech",
+    "weight": 0.985
+  },
+  {
+    "source": "school::CMU",
+    "target": "school::Harvard",
+    "weight": 0.975
+  },
+  {
+    "source": "school::CMU",
+    "target": "school::MIT",
+    "weight": 0.938
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "school::Duke",
+    "weight": 0.817
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "school::ETH Zurich",
+    "weight": 0.764
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "school::Stanford",
+    "weight": 0.682
+  },
+  {
+    "source": "school::Columbia",
+    "target": "school::Cornell",
+    "weight": 0.996
+  },
+  {
+    "source": "school::Columbia",
+    "target": "school::Duke",
+    "weight": 0.704
+  },
+  {
+    "source": "school::Columbia",
+    "target": "school::Georgia Tech",
+    "weight": 0.989
+  },
+  {
+    "source": "school::Columbia",
+    "target": "school::Harvard",
+    "weight": 0.99
+  },
+  {
+    "source": "school::Columbia",
+    "target": "school::MIT",
+    "weight": 0.962
+  },
+  {
+    "source": "school::Cornell",
+    "target": "school::Duke",
+    "weight": 0.686
+  },
+  {
+    "source": "school::Cornell",
+    "target": "school::Georgia Tech",
+    "weight": 0.993
+  },
+  {
+    "source": "school::Cornell",
+    "target": "school::Harvard",
+    "weight": 0.994
+  },
+  {
+    "source": "school::Cornell",
+    "target": "school::MIT",
+    "weight": 0.947
+  },
+  {
+    "source": "school::Duke",
+    "target": "school::ETH Zurich",
+    "weight": 0.824
+  },
+  {
+    "source": "school::Duke",
+    "target": "school::Georgia Tech",
+    "weight": 0.646
+  },
+  {
+    "source": "school::Duke",
+    "target": "school::Harvard",
+    "weight": 0.632
+  },
+  {
+    "source": "school::Duke",
+    "target": "school::MIT",
+    "weight": 0.602
+  },
+  {
+    "source": "school::Duke",
+    "target": "school::Stanford",
+    "weight": 0.801
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "school::Stanford",
+    "weight": 0.86
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "school::MIT",
+    "weight": 0.536
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "school::Harvard",
+    "weight": 0.996
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "school::MIT",
+    "weight": 0.952
+  },
+  {
+    "source": "school::Harvard",
+    "target": "school::MIT",
+    "weight": 0.959
+  }
+]

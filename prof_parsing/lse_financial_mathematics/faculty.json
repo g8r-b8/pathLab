@@ -1,0 +1,662 @@
+[
+  {
+    "name": "Dr Ashwini Agrawal",
+    "title": "Dr Ashwini Agrawal PhD, University of Chicago Associate Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Agrawal",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Ulf Axelson",
+    "title": "Professor Ulf Axelson PhD, Carnegie Mellon University Professor\u00a0of Finance and Private Equity",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Axelson",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Cynthia Balloch",
+    "title": "Dr Cynthia Balloch PhD Columbia University Assistant Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Balloch",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Mike Burkart",
+    "title": "Professor Mike Burkart PhD, LSE Professor of Finance; Head of Department",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Burkart",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Georgy Chabakauri",
+    "title": "Dr Georgy Chabakauri PhD, London Business School Associate Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Chabakauri",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Constantin Charles",
+    "title": "Dr Constantin Charles PhD, University of Southern California, Los Angeles Assistant Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Charles",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Manav Chaudhary",
+    "title": "Dr Manav Chaudhary PhD, University of Chicago Assistant Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/people/manav-chaudhary",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Kim Fe Cramer",
+    "title": "Dr Kim Fe Cramer PhD, Columbia University Assistant Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Cramer",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Vicente Cu\u00f1at",
+    "title": "Professor Vicente Cu\u00f1at PhD, LSE Professor\u00a0of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Cunat",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Jon Danielsson",
+    "title": "Dr Jon Danielsson PhD, Duke University Reader in Finance; Director, Systemic Risk Centre",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Danielsson",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Amil Dasgupta",
+    "title": "Professor Amil Dasgupta PhD, Yale University Professor of\u00a0Finance; Director, Financial Markets Group",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Dasgupta",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Daniel Ferreira",
+    "title": "Professor Daniel Ferreira PhD, University of Chicago Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Ferreira",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Juanita Gonzalez-Uribe",
+    "title": "Dr Juanita Gonzalez-Uribe PhD, Columbia University Associate Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Gonzalez-Uribe",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Dirk Jenter",
+    "title": "Professor Dirk Jenter PhD, Harvard University Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Jenter",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Christian Julliard",
+    "title": "Dr Christian Julliard PhD, Princeton University Associate Professor\u00a0of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Julliard",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Peter Kondor",
+    "title": "Professor Peter Kondor PhD, LSE Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Kondor",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Paula Lopes-Cocco",
+    "title": "Dr Paula Lopes-Cocco PhD, Boston University Associate Professor (Education)",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Lopes-Cocco",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Igor Makarov",
+    "title": "Dr Igor Makarov PhD, MIT Associate Professor\u00a0of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Makarov",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Ian Martin",
+    "title": "Professor Ian Martin PhD, Harvard University Professor\u00a0of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Martin",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Martin Oehmke",
+    "title": "Professor Martin Oehmke PhD, Princeton University Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Oehmke",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Daniel Paravisini",
+    "title": "Professor Daniel Paravisini PhD, MIT Professor\u00a0of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Paravisini",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Cameron Peng",
+    "title": "Dr Cameron Peng PhD, Yale University Assistant Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Peng",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Christopher Polk",
+    "title": "Professor Christopher Polk PhD, University of Chicago Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Polk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Rohit Rahi",
+    "title": "Dr Rohit Rahi PhD, Stanford University Associate Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Rahi",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Tarun Ramadorai",
+    "title": "Professor Tarun Ramadorai PhD, Harvard University Professor of Financial Economics",
+    "profile_url": "https://www.lse.ac.uk/people/tarun-ramadorai",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Cristina Scherrer",
+    "title": "Dr Cristina Scherrer PhD Queen Mary, University of London Associate Professor (Education)",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Scherrer",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Dimitri Vayanos",
+    "title": "Professor Dimitri Vayanos PhD, MIT Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Vayanos",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Liliana Varela",
+    "title": "Dr Liliana Varela PhD, Paris School of Economics Assistant Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Varela",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Michela Verardo",
+    "title": "Dr Michela Verardo PhD, University of Rochester Associate Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Verardo",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor\u00a0David Webb",
+    "title": "Professor\u00a0David Webb PhD, LSE Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Webb",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor\u00a0Kathy Yuan",
+    "title": "Professor\u00a0Kathy Yuan PhD, MIT Professor\u00a0of\u00a0Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Yuan",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Linyan Zhu",
+    "title": "Dr Linyan Zhu PhD, UCSD Assistant Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Zhu",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Jean-Pierre Zigrand",
+    "title": "Dr Jean-Pierre Zigrand PhD, University of Chicago Associate Professor\u00a0of Finance; Director, Systemic Risk Centre",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Zigrand",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Angie Adrikogiannapoulou",
+    "title": "Dr Angie Adrikogiannapoulou Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Greg Fischer",
+    "title": "Dr Greg Fischer Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Alexander Gorbenko",
+    "title": "Dr Alexander Gorbenko Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Sir Oliver Hart",
+    "title": "Professor Sir Oliver Hart Visiting Professor in the Department of Finance and the Global School of Sustainability (GSoS) at LSE",
+    "profile_url": "https://hart.scholars.harvard.edu/",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Francesco Nicolai",
+    "title": "Dr Francesco Nicolai Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Philippe Mueller",
+    "title": "Professor Philippe Mueller Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Jojo Paul",
+    "title": "Dr Jojo Paul Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Richard Payne",
+    "title": "Professor Richard Payne Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Pedro Saffi",
+    "title": "Professor Pedro Saffi Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Paul Voss",
+    "title": "Dr Paul Voss Visiting Lecturer in Finance",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Professor Ron Anderson",
+    "title": "Professor Ron Anderson PhD, University of Michigan Emeritus Professor of Finance",
+    "profile_url": "https://www.lse.ac.uk/finance/people/faculty/Anderson",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Artemii Andriianov",
+    "title": "Artemii Andriianov Teaching: FM211 Contact: a.andriianov@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Andriianov",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Konstantinos Baltas",
+    "title": "Dr Konstantinos Baltas PhD, QMUL Teaching: FM101 Contact: k.baltas@lse.ac.uk",
+    "profile_url": "mailto:k.baltas@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Otavio Bitu",
+    "title": "Otavio Bitu Teaching: FM310 Contact: o.bitu@lse.ac.uk",
+    "profile_url": "mailto:o.bitu@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Guido Bodrato",
+    "title": "Dr Guido Bodrato PhD, CREST, \u00c9cole Polytechnique Teaching: FM321 Contact: g.bodrato@lse.ac.uk",
+    "profile_url": "mailto:g.bodrato@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Yanna Cai",
+    "title": "Yanna Cai Teaching: FM211 Contact : y.cai30@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Cai",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr James Clark",
+    "title": "Dr James Clark PhD, University of Exeter Teaching : FM310, FM311, FM429 Contact: j.p.clark@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/teaching-faculty/Clark",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Felipe Esteban Garces Dauvergne",
+    "title": "Felipe Esteban Garces Dauvergne Teaching: FM101 Contact: f.garces-dauvergne@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Garces-Dauvergne",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Gustavo Dias",
+    "title": "Dr Gustavo Dias PhD Teaching : FM321 Contact: g.fruet-dias@lse.ac.uk",
+    "profile_url": "mailto:g.fruet-dias@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Ekaterina Glebkina",
+    "title": "Ekaterina Glebkina Teaching : FM311, FM429 Contact: E.Glebkina@lse.ac.uk",
+    "profile_url": "mailto:E.Glebkina@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Denys Iliasov",
+    "title": "Denys Iliasov Teaching: FM210, FM214 Contact: D.Iliasov@lse.ac.uk",
+    "profile_url": "mailto:D.Iliasov@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Davide La Cara",
+    "title": "Davide La Cara Teaching : FM210 Contact : d.la-cara@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/La-Cara",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Menqi Li",
+    "title": "Menqi Li Teaching: FM211 Contact: m.li99@lse.ac.uk",
+    "profile_url": "mailto:m.li99@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Jialiang Lou",
+    "title": "Jialiang Lou Teaching : FM310 Contact : j.lou6@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Lou",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Nithin Mannil",
+    "title": "Nithin Mannil Teaching : FM215 Contact : n.mannil@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Mannil",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Maithili Modi",
+    "title": "Maithili Modi Teaching : FM214 Contact : m.modi1@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Modi",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Ranieri Omenetti Arcella",
+    "title": "Ranieri Omenetti Arcella Teaching: FM210 Contact: r.omenetto-arcella@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Omenetti-Arcella",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Dr Min Park",
+    "title": "Dr Min Park PhD, LSE Teaching: FM310, FM311 Contact: m.k.park@lse.ac.uk",
+    "profile_url": "mailto:m.k.park@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Alberto Pellicioli",
+    "title": "Alberto Pellicioli Teaching: FM311, FM321 Contact: a.pellicioli@lse.ac.uk",
+    "profile_url": "mailto:a.pellicioli@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Diogo Pinto Zuzarte Leite de Campos",
+    "title": "Diogo Pinto Zuzarte Leite de Campos Teaching: FM214 Contact: d.s.pinto-zuzarte-leite-de-campos@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Zuzarte-de-Campos",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Fernando Soares",
+    "title": "Fernando Soares Teaching: FM211 Contact: f.saint-martin-de-abreu-soares@lse.ac.uk",
+    "profile_url": "mailto:f.saint-martin-de-abreu-soares@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Yuan Tian",
+    "title": "Yuan Tian Teaching : FM215 Contact : y.tian11@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/TianY",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Niels Wagner",
+    "title": "Niels Wagner Teaching : FM101 Contact : n.k.wagner@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Wagner",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Yibing Wang",
+    "title": "Yibing Wang Teaching : FM210 Contact : y.wang474@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/WangY",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Bolin Xu",
+    "title": "Bolin Xu Teaching: FM211 Contact: b.xu19@lse.ac.uk",
+    "profile_url": "mailto:b.xu19@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Zi Ye",
+    "title": "Zi Ye Teaching: FM210 Contact: z.ye16@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Ye",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Claudia Zhao",
+    "title": "Claudia Zhao Teaching: FM211 Contact: d.zhao12@lse.ac.uk",
+    "profile_url": "mailto:d.zhao12@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Harriet Baylore",
+    "title": "Harriet Baylore Programme Manager, MSc Finance (Full-time) and MSc Finance & Private Equity Contact : finance.mfinft@lse.ac.uk",
+    "profile_url": "mailto:finance.mfinft@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Rhys Cadman",
+    "title": "Rhys Cadman Head of Recruitment and Admissions;\u00a0Programme Manager, MSc Finance and Economics Contact : room MAR 7.12; tel\u00a0+44 (0)20 7955 6094; email Finance.MScFE@lse.ac.uk",
+    "profile_url": "mailto:Finance.MScFE@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Elena Christophorou",
+    "title": "Elena Christophorou Programme Administrator Contact : finance.ptcourseadmin@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/people/Elena-Christophorou",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Conrad Chua",
+    "title": "Conrad Chua Associate Programme Director, MSc Finance and Economics Contact : room MAR 7.42; tel\u00a0+44 (0)20 7955 7675",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Gabriella Clark",
+    "title": "Gabriella Clark Team Administrator",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Mary Comben",
+    "title": "",
+    "profile_url": "mailto:Finance.MScFinRisk@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Alma Cunningham",
+    "title": "Alma Cunningham Undergraduate Programme Administrator Contact : finance.ug@lse.ac.uk",
+    "profile_url": "mailto:finance.ug@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Oliver Dowling",
+    "title": "Oliver Dowling Programme Administrator Contact : o.dowling1@lse.ac.uk",
+    "profile_url": "mailto:o.dowling1@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Eleanor Eiserman",
+    "title": "Eleanor Eiserman Associate Programme Director, MSc Finance and MSc Finance & Private Equity Contact : e.eiserman@lse.ac.uk",
+    "profile_url": "mailto:e.eiserman@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Chloe Farrer",
+    "title": "Chloe Farrer Programme Administrator Contact : finance.FRprogadmin@lse.ac.uk",
+    "profile_url": "mailto:finance.FRprogadmin@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Francesca Gil",
+    "title": "Francesca Gil Programme Manager,\u00a0MSc Finance (part-time programme); Social Media Manager Contact : room MAR 7.12;\u00a0tel +44 (0)20 7852 3783; email finance.mfinpt@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/people/francesca-gil",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Jasper Heeks",
+    "title": "Jasper Heeks Teaching Manager Contact : room MAR 7.11; tel\u00a0+44 (0)20 7107 5048; email finance.teachingmanager@lse.ac.uk",
+    "profile_url": "mailto:finance.teachingmanager@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Roxanne Lacheze-Beer",
+    "title": "Roxanne Lacheze-Beer Programme Administrator Contact : finance.feprogadmin@lse.ac.uk",
+    "profile_url": "mailto:finance.feprogadmin@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Joe Meegan",
+    "title": "Joe Meegan Web and Video Contact : j.d.meegan@lse.ac.uk",
+    "profile_url": "mailto:j.d.meegan@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Edward Mehegan-Potter",
+    "title": "Edward Mehegan-Potter Programme Administrator",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Lucy Nurcombe",
+    "title": "Lucy Nurcombe BSc Finance Programme Manager Contact : finance.bsc@lse.ac.uk",
+    "profile_url": "mailto:finance.bsc@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Neha Patel",
+    "title": "Neha Patel Programme Manager, MSc Law and Finance Contact : msclawfin.admin@lse.ac.uk",
+    "profile_url": "mailto:msclawfin.admin@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Neesha Rai",
+    "title": "Neesha Rai Associate Programme Director, MSc Finance (part-time programme); Head of Marketing Contact : room MAR 7.41; tel\u00a0+44 (0)20 7849 4651; email n.rai3@lse.ac.uk",
+    "profile_url": "http://www.lse.ac.uk/finance/people/administrative-staff/Rai",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Osmana Raie",
+    "title": "Osmana Raie Departmental Manager Contact : room MAR 7.13; tel\u00a0+44 (0)20 7955 7324; email o.raie@lse.ac.uk",
+    "profile_url": "mailto:o.raie@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Helen O'Riordan",
+    "title": "Helen O'Riordan Undergraduate Senior Student Advisor Contact : h.oriordan@lse.ac.uk",
+    "profile_url": "mailto:h.oriordan@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Stuti Sahajpal",
+    "title": "Stuti Sahajpal Senior Programme Adviser Contact : room MAR 7.43; email s.sahajpal@lse.ac.uk",
+    "profile_url": "https://www.lse.ac.uk/finance/people/administrative-staff/Sahajpal",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Nancy Shaw",
+    "title": "Nancy Shaw Assessment Manager Contact : finance.exams@lse.ac.uk",
+    "profile_url": "mailto:finance.exams@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Paul Stoker",
+    "title": "Paul Stoker Business Support Officer",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Lorna Strong",
+    "title": "Lorna Strong Associate Programme Director, MSc Law & Finance Contact : room MAR 7.24; email l.k.strong@lse.ac.uk",
+    "profile_url": "mailto:l.k.strong@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Simon Tuck",
+    "title": "Simon Tuck Finance & Projects Manager Contact : room MAR 7.11; tel\u00a0+44 (0)20 7955 7843; email s.tuck1@lse.ac.uk",
+    "profile_url": "mailto:s.tuck1@lse.ac.uk",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Megan Watson",
+    "title": "Megan Watson Programme Administrator",
+    "profile_url": "",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Oliver Ashtari Tafti",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Ashtari-Tafti",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Fauzi Estiko",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Estiko",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Yang Guo",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Guo",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Kenneth Ho",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/KHo",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Mengqi Li",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Li",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Xinchen Ma",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Ma",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Freddy Pinzon Puerto",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Puerto",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Robert Rogers",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Rogers",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Elizaveta Smorodenkova",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Smorodenkova",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Jiaming Wang",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Wang",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Yufeng Wang",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/YufengWang",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Jianing Yuan",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/YuanJ",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Nimar Zhao",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/NimarZhao",
+    "program": "Financial Mathematics"
+  },
+  {
+    "name": "Diogo Zuzarte de Campos",
+    "title": "",
+    "profile_url": "https://www.lse.ac.uk/finance/people/phd-students/Zuzarte-de-Campos",
+    "program": "Financial Mathematics"
+  }
+]

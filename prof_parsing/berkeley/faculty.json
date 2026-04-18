@@ -1,0 +1,800 @@
+[
+  {
+    "name": "Pieter Abbeel",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/abbeel.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ahmed Alaa",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/amalaa.html",
+    "program": "CS"
+  },
+  {
+    "name": "Krste Asanovi\u00c4\u0087",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/asanovic.html",
+    "program": "CS"
+  },
+  {
+    "name": "Babak Ayazifar",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ayazifar.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ruzena Bajcsy",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/bajcsy.html",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Ball",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/mball.html",
+    "program": "CS"
+  },
+  {
+    "name": "David Bamman",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/dbamman.html",
+    "program": "CS"
+  },
+  {
+    "name": "Brian A. Barsky",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/barsky.html",
+    "program": "CS"
+  },
+  {
+    "name": "Peter Bartlett",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/bartlett.html",
+    "program": "CS"
+  },
+  {
+    "name": "Alexandre Bayen",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/bayen.html",
+    "program": "CS"
+  },
+  {
+    "name": "Manuel Blum",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/blum.html",
+    "program": "CS"
+  },
+  {
+    "name": "Christian Borgs",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/borgs.html",
+    "program": "CS"
+  },
+  {
+    "name": "Eric Brewer",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/brewer.html",
+    "program": "CS"
+  },
+  {
+    "name": "John F. Canny",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/canny.html",
+    "program": "CS"
+  },
+  {
+    "name": "Serina Chang",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/serinac.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sarah Chasins",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/schasins.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jennifer Chayes",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jchayes.html",
+    "program": "CS"
+  },
+  {
+    "name": "Irene Chen",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/iychen.html",
+    "program": "CS"
+  },
+  {
+    "name": "Lijie Chen",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/lijiechen.html",
+    "program": "CS"
+  },
+  {
+    "name": "Alvin Cheung",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/akcheung.html",
+    "program": "CS"
+  },
+  {
+    "name": "Phillip Colella",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/colella.html",
+    "program": "CS"
+  },
+  {
+    "name": "Henry Corrigan-Gibbs",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/henrycg.html",
+    "program": "CS"
+  },
+  {
+    "name": "Natacha Crooks",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ncrooks.html",
+    "program": "CS"
+  },
+  {
+    "name": "David E. Culler",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/culler.html",
+    "program": "CS"
+  },
+  {
+    "name": "Trevor Darrell",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/darrell.html",
+    "program": "CS"
+  },
+  {
+    "name": "James Demmel",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/demmel.html",
+    "program": "CS"
+  },
+  {
+    "name": "John DeNero",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/denero.html",
+    "program": "CS"
+  },
+  {
+    "name": "Anca Dragan",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/anca.html",
+    "program": "CS"
+  },
+  {
+    "name": "Prabal Dutta",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/prabal.html",
+    "program": "CS"
+  },
+  {
+    "name": "Alexei (Alyosha) Efros",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/efros.html",
+    "program": "CS"
+  },
+  {
+    "name": "Laurent El Ghaoui",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/elghaoui.html",
+    "program": "CS"
+  },
+  {
+    "name": "Hany Farid",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/hfarid.html",
+    "program": "CS"
+  },
+  {
+    "name": "Richard J. Fateman",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/fateman.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jerome A. Feldman",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/feldman.html",
+    "program": "CS"
+  },
+  {
+    "name": "Domenico Ferrari",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ferrari.html",
+    "program": "CS"
+  },
+  {
+    "name": "Christopher Fletcher",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/cwfletcher.html",
+    "program": "CS"
+  },
+  {
+    "name": "Armando Fox",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/fox.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jack Gallant",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/gallant.html",
+    "program": "CS"
+  },
+  {
+    "name": "Dan Garcia",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/garcia.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sanjam Garg",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/sanjam.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ali Ghodsi",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/aligh.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ken Goldberg",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/goldberg.html",
+    "program": "CS"
+  },
+  {
+    "name": "Shafi Goldwasser",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/goldwasser.html",
+    "program": "CS"
+  },
+  {
+    "name": "Joseph Gonzalez",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jegonzal.html",
+    "program": "CS"
+  },
+  {
+    "name": "Susan L. Graham",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/graham-s.html",
+    "program": "CS"
+  },
+  {
+    "name": "Venkatesan Guruswami",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/venkatg.html",
+    "program": "CS"
+  },
+  {
+    "name": "Nika Haghtalab",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/nika.html",
+    "program": "CS"
+  },
+  {
+    "name": "Bj\u00c3\u00b6rn Hartmann",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/hartmann.html",
+    "program": "CS"
+  },
+  {
+    "name": "Brian Harvey",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/harvey.html",
+    "program": "CS"
+  },
+  {
+    "name": "Marti Hearst",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/hearst.html",
+    "program": "CS"
+  },
+  {
+    "name": "Joseph M. Hellerstein",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/hellerstein.html",
+    "program": "CS"
+  },
+  {
+    "name": "Paul N. Hilfinger",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/hilfinger.html",
+    "program": "CS"
+  },
+  {
+    "name": "Joshua Hug",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/joshhug.html",
+    "program": "CS"
+  },
+  {
+    "name": "Christopher Hunn",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/cthunn.html",
+    "program": "CS"
+  },
+  {
+    "name": "Nilah Ioannidis",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/nilah.html",
+    "program": "CS"
+  },
+  {
+    "name": "Rishabh Iyer",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/rishabhiyer.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jiantao Jiao",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jiantao.html",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Jordan",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jordan.html",
+    "program": "CS"
+  },
+  {
+    "name": "Anthony D. Joseph",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/joseph.html",
+    "program": "CS"
+  },
+  {
+    "name": "William M. Kahan",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/kahan.html",
+    "program": "CS"
+  },
+  {
+    "name": "Angjoo Kanazawa",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/kanazawa.html",
+    "program": "CS"
+  },
+  {
+    "name": "Peyrin Kao",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/peyrin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Richard M. Karp",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/karp.html",
+    "program": "CS"
+  },
+  {
+    "name": "Randy H. Katz",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/katz.html",
+    "program": "CS"
+  },
+  {
+    "name": "Kurt Keutzer",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/keutzer.html",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Klein",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/klein.html",
+    "program": "CS"
+  },
+  {
+    "name": "Aditi Krishnapriyan",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/aditik.html",
+    "program": "CS"
+  },
+  {
+    "name": "John D. Kubiatowicz",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/kubiatowicz.html",
+    "program": "CS"
+  },
+  {
+    "name": "Edward A. Lee",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/lee.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jason Lee",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jasondlee.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sergey Levine",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/svlevine.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jennifer Listgarten",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/listgarten.html",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Lustig",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/mlustig.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jitendra Malik",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/malik.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sewon Min",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/sewonmin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jelani Nelson",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/minilek.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ren Ng",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yirenng.html",
+    "program": "CS"
+  },
+  {
+    "name": "Narges Norouzi",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/norouzi.html",
+    "program": "CS"
+  },
+  {
+    "name": "James O'Brien",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/obrien.html",
+    "program": "CS"
+  },
+  {
+    "name": "Kay Ousterhout",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/keo.html",
+    "program": "CS"
+  },
+  {
+    "name": "Christos Papadimitriou",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/papadimitriou.html",
+    "program": "CS"
+  },
+  {
+    "name": "Aditya Parameswaran",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/adityagp.html",
+    "program": "CS"
+  },
+  {
+    "name": "David A. Patterson",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/patterson.html",
+    "program": "CS"
+  },
+  {
+    "name": "Eric Paulos",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/paulos.html",
+    "program": "CS"
+  },
+  {
+    "name": "Amy Pavel",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/amypavel.html",
+    "program": "CS"
+  },
+  {
+    "name": "Vern Paxson",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/paxson.html",
+    "program": "CS"
+  },
+  {
+    "name": "Emma Pierson",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/emmapierson.html",
+    "program": "CS"
+  },
+  {
+    "name": "Kristofer Pister",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/pister.html",
+    "program": "CS"
+  },
+  {
+    "name": "Raluca Ada Popa",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ralucap.html",
+    "program": "CS"
+  },
+  {
+    "name": "Prasad Raghavendra",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/praghavendra.html",
+    "program": "CS"
+  },
+  {
+    "name": "Kannan Ramchandran",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ramchandran.html",
+    "program": "CS"
+  },
+  {
+    "name": "Satish Rao",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/rao.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sylvia Ratnasamy",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ratnasamy.html",
+    "program": "CS"
+  },
+  {
+    "name": "Benjamin Recht",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/brecht.html",
+    "program": "CS"
+  },
+  {
+    "name": "Lawrence A. Rowe",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/rowe.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jaijeet Roychowdhury",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jr.html",
+    "program": "CS"
+  },
+  {
+    "name": "Stuart J. Russell",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/russell.html",
+    "program": "CS"
+  },
+  {
+    "name": "Manuel Sabin",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/msabin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Anant Sahai",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/sahai.html",
+    "program": "CS"
+  },
+  {
+    "name": "Nilou Salehi",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/nsalehi.html",
+    "program": "CS"
+  },
+  {
+    "name": "Koushik Sen",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ksen.html",
+    "program": "CS"
+  },
+  {
+    "name": "Carlo H. S\u00c3\u00a9quin",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/sequin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sanjit A. Seshia",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/seshia.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sophia Shao",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ysshao.html",
+    "program": "CS"
+  },
+  {
+    "name": "Scott Shenker",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/shenker.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jonathan Shewchuk",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/shewchuk.html",
+    "program": "CS"
+  },
+  {
+    "name": "Alistair Sinclair",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/sinclair.html",
+    "program": "CS"
+  },
+  {
+    "name": "Alan J. Smith",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/smith-a.html",
+    "program": "CS"
+  },
+  {
+    "name": "Dawn Song",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/song.html",
+    "program": "CS"
+  },
+  {
+    "name": "Yun S. Song",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yssong.html",
+    "program": "CS"
+  },
+  {
+    "name": "Costas J. Spanos",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/spanos.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jacob Steinhardt",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jsteinhardt.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ion Stoica",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/stoica.html",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Stonebraker",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/stonebraker.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jonathan Stray",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jstray.html",
+    "program": "CS"
+  },
+  {
+    "name": "Bernd Sturmfels",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/sturmfels.html",
+    "program": "CS"
+  },
+  {
+    "name": "Alane Suhr",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/suhr.html",
+    "program": "CS"
+  },
+  {
+    "name": "Avishay Tal",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/atal.html",
+    "program": "CS"
+  },
+  {
+    "name": "Claire Tomlin",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/tomlin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Umesh Vazirani",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/vazirani.html",
+    "program": "CS"
+  },
+  {
+    "name": "Allon Wagner",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/allonwag.html",
+    "program": "CS"
+  },
+  {
+    "name": "David Wagner",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/wagner.html",
+    "program": "CS"
+  },
+  {
+    "name": "Laura Waller",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/waller.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jean Walrand",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/walrand.html",
+    "program": "CS"
+  },
+  {
+    "name": "John Wawrzynek",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/wawrzynek.html",
+    "program": "CS"
+  },
+  {
+    "name": "Max Willsey",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/mwillsey.html",
+    "program": "CS"
+  },
+  {
+    "name": "John Wright",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/jswright.html",
+    "program": "CS"
+  },
+  {
+    "name": "Adam Yala",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yala.html",
+    "program": "CS"
+  },
+  {
+    "name": "Lisa Yan",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yanlisa.html",
+    "program": "CS"
+  },
+  {
+    "name": "Katherine A. Yelick",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yelick.html",
+    "program": "CS"
+  },
+  {
+    "name": "Bin Yu",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/binyu.html",
+    "program": "CS"
+  },
+  {
+    "name": "Stella Yu",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/stellayu.html",
+    "program": "CS"
+  },
+  {
+    "name": "Matei Zaharia",
+    "title": "",
+    "profile_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/matei.html",
+    "program": "CS"
+  }
+]

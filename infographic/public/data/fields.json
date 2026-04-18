@@ -1,0 +1,247 @@
+[
+  {
+    "id": "field::Agricultural and Biological Sciences",
+    "type": "field",
+    "label": "Agricultural and Biological Sciences",
+    "papers": 185,
+    "cites": 13624
+  },
+  {
+    "id": "field::Art",
+    "type": "field",
+    "label": "Art",
+    "papers": 28,
+    "cites": 335
+  },
+  {
+    "id": "field::Arts and Humanities",
+    "type": "field",
+    "label": "Arts and Humanities",
+    "papers": 205,
+    "cites": 10144
+  },
+  {
+    "id": "field::Biochemistry, Genetics and Molecular Biology",
+    "type": "field",
+    "label": "Biochemistry, Genetics and Molecular Biology",
+    "papers": 1055,
+    "cites": 310159
+  },
+  {
+    "id": "field::Biology",
+    "type": "field",
+    "label": "Biology",
+    "papers": 650,
+    "cites": 161719
+  },
+  {
+    "id": "field::Business",
+    "type": "field",
+    "label": "Business",
+    "papers": 136,
+    "cites": 9059
+  },
+  {
+    "id": "field::Business, Management and Accounting",
+    "type": "field",
+    "label": "Business, Management and Accounting",
+    "papers": 242,
+    "cites": 39818
+  },
+  {
+    "id": "field::Chemical Engineering",
+    "type": "field",
+    "label": "Chemical Engineering",
+    "papers": 45,
+    "cites": 2466
+  },
+  {
+    "id": "field::Chemistry",
+    "type": "field",
+    "label": "Chemistry",
+    "papers": 508,
+    "cites": 185743
+  },
+  {
+    "id": "field::Computer Science",
+    "type": "field",
+    "label": "Computer Science",
+    "papers": 19389,
+    "cites": 3998596
+  },
+  {
+    "id": "field::Decision Sciences",
+    "type": "field",
+    "label": "Decision Sciences",
+    "papers": 844,
+    "cites": 81533
+  },
+  {
+    "id": "field::Dentistry",
+    "type": "field",
+    "label": "Dentistry",
+    "papers": 38,
+    "cites": 8730
+  },
+  {
+    "id": "field::Earth and Planetary Sciences",
+    "type": "field",
+    "label": "Earth and Planetary Sciences",
+    "papers": 507,
+    "cites": 54806
+  },
+  {
+    "id": "field::Economics",
+    "type": "field",
+    "label": "Economics",
+    "papers": 530,
+    "cites": 38976
+  },
+  {
+    "id": "field::Economics, Econometrics and Finance",
+    "type": "field",
+    "label": "Economics, Econometrics and Finance",
+    "papers": 1171,
+    "cites": 109632
+  },
+  {
+    "id": "field::Energy",
+    "type": "field",
+    "label": "Energy",
+    "papers": 43,
+    "cites": 4302
+  },
+  {
+    "id": "field::Engineering",
+    "type": "field",
+    "label": "Engineering",
+    "papers": 3110,
+    "cites": 268271
+  },
+  {
+    "id": "field::Environmental Science",
+    "type": "field",
+    "label": "Environmental Science",
+    "papers": 651,
+    "cites": 152901
+  },
+  {
+    "id": "field::Geography",
+    "type": "field",
+    "label": "Geography",
+    "papers": 40,
+    "cites": 14651
+  },
+  {
+    "id": "field::Geology",
+    "type": "field",
+    "label": "Geology",
+    "papers": 51,
+    "cites": 5649
+  },
+  {
+    "id": "field::Health Professions",
+    "type": "field",
+    "label": "Health Professions",
+    "papers": 165,
+    "cites": 26142
+  },
+  {
+    "id": "field::History",
+    "type": "field",
+    "label": "History",
+    "papers": 27,
+    "cites": 2523
+  },
+  {
+    "id": "field::Immunology and Microbiology",
+    "type": "field",
+    "label": "Immunology and Microbiology",
+    "papers": 124,
+    "cites": 36792
+  },
+  {
+    "id": "field::Materials Science",
+    "type": "field",
+    "label": "Materials Science",
+    "papers": 681,
+    "cites": 93779
+  },
+  {
+    "id": "field::Mathematics",
+    "type": "field",
+    "label": "Mathematics",
+    "papers": 6300,
+    "cites": 843028
+  },
+  {
+    "id": "field::Medicine",
+    "type": "field",
+    "label": "Medicine",
+    "papers": 3355,
+    "cites": 737362
+  },
+  {
+    "id": "field::Neuroscience",
+    "type": "field",
+    "label": "Neuroscience",
+    "papers": 298,
+    "cites": 45927
+  },
+  {
+    "id": "field::Nursing",
+    "type": "field",
+    "label": "Nursing",
+    "papers": 32,
+    "cites": 10146
+  },
+  {
+    "id": "field::Pharmacology, Toxicology and Pharmaceutics",
+    "type": "field",
+    "label": "Pharmacology, Toxicology and Pharmaceutics",
+    "papers": 27,
+    "cites": 2434
+  },
+  {
+    "id": "field::Physics",
+    "type": "field",
+    "label": "Physics",
+    "papers": 714,
+    "cites": 95658
+  },
+  {
+    "id": "field::Physics and Astronomy",
+    "type": "field",
+    "label": "Physics and Astronomy",
+    "papers": 3106,
+    "cites": 363665
+  },
+  {
+    "id": "field::Political Science",
+    "type": "field",
+    "label": "Political Science",
+    "papers": 26,
+    "cites": 2306
+  },
+  {
+    "id": "field::Psychology",
+    "type": "field",
+    "label": "Psychology",
+    "papers": 473,
+    "cites": 80712
+  },
+  {
+    "id": "field::Social Sciences",
+    "type": "field",
+    "label": "Social Sciences",
+    "papers": 816,
+    "cites": 89387
+  },
+  {
+    "id": "field::Sociology",
+    "type": "field",
+    "label": "Sociology",
+    "papers": 40,
+    "cites": 4336
+  }
+]

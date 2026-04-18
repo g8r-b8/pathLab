@@ -1,0 +1,569 @@
+[
+  {
+    "name": "Wei Wang",
+    "title": "Professor weiwang@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/wei-wang/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Miryung Kim",
+    "title": "Professor/Vice Chair for Graduate Programs miryung@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/miryung-kim/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Glenn Reinman",
+    "title": "Professor/Vice Chair of Undergraduate Programs reinman@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/glenn-reinman/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Amit Sahai",
+    "title": "Professor/Vice Chair of Academic Advancement sahai@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/amit-sahai/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Omid Abari",
+    "title": "Associate Professor omid@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/omid-abari/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Sandra Batista",
+    "title": "Assistant Teaching Professor sandra@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/sandra-batista/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Kai-Wei Chang",
+    "title": "Associate Professor kwchang@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/kai-wei-chang/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Jason (Jingsheng) Cong",
+    "title": "Distinguished Professor cong@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/jason-jingsheng-cong/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Yuchen Cui",
+    "title": "Assistant Professor yuchencui@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/yuchen-cui/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Adnan Darwiche",
+    "title": "Professor darwiche@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/adnan-darwiche/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Yangruibo (Robin) Ding",
+    "title": "Assistant Professor (Starting July 1, 2026) yrbding@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/yangruibo-robin-ding/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Tobias Du\u0308rschmid",
+    "title": "Assistant Teaching Professor duerschmid@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/tobias-d%c3%bcrschmid/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Paul Eggert",
+    "title": "Teaching Professor eggert@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/paul-eggert/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Eleazar Eskin",
+    "title": "Professor eeskin@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/eleazar-eskin/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Saadia Gabriel",
+    "title": "Assistant Professor skgabrie@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/67993/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Aditya Grover",
+    "title": "Assistant Professor adityag@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/aditya-grover/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Quanquan Gu",
+    "title": "Associate Professor qgu@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/quanquan-gu/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Cho-Jui Hsieh",
+    "title": "Associate Professor chohsieh@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/cho-jui-hsieh/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Eunice Jun",
+    "title": "Assistant Professor emjun@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/eunice-jun/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Konstantinos Kallas",
+    "title": "Assistant Professor kkallas@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/konstantinos-kallas/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Sam Kumar",
+    "title": "Assistant Professor samkumar@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/sam-kumar/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Songwu Lu",
+    "title": "Professor slu@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/songwu-lu/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Raghu Meka",
+    "title": "Professor raghum@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/raghu-meka/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Todd Millstein",
+    "title": "Professor todd@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/todd-millstein/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Baharan Mirzasoleiman",
+    "title": "Assistant Professor baharan@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/baharan-mirzasoleiman/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Tony Nowatzki",
+    "title": "Associate Professor tjn@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/tony-nowatzki/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Rafail Ostrovsky",
+    "title": "Distinguished Professor rafail@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/rafail-ostrovsky/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Jens Palsberg",
+    "title": "Professor palsberg@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/jens-palsberg/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Nanyun (Violet) Peng",
+    "title": "Associate Professor violetpeng@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/nanyun-peng/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Miodrag Potkonjak",
+    "title": "Professor miodrag@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/miodrag-potkonjak/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Sriram Sankararaman",
+    "title": "Professor sriram@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/sriram-sankararaman/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Majid Sarrafzadeh",
+    "title": "Distinguished Professor majid@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/majid-sarrafzadeh/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Alexander Sherstov",
+    "title": "Professor sherstov@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/alexander-sherstov/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "David Smallberg",
+    "title": "Teaching Professor das@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/david-smallberg/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Stefano Soatto",
+    "title": "Professor soatto@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/stefano-soatto/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Yizhou Sun",
+    "title": "Professor yzsun@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/yizhou-sun/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Yuval Tamir",
+    "title": "Associate Professor tamir@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/yuval-tamir/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Demetri Terzopoulos",
+    "title": "Distinguished Professor dt@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/demetri-terzopoulos/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Blaise-Pascal Tine",
+    "title": "Assistant Professor blaisetine@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/blaise-pascal-tine/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Guy Van den Broeck",
+    "title": "Professor guyvdb@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/guy-van-den-broeck/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "George Varghese",
+    "title": "Distinguished Professor varghese@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/george-varghese/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Hanrui Wang",
+    "title": "Assistant Professor (Starting November 1, 2027) wang@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/hanrui-wang/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Remy Wang",
+    "title": "Assistant Professor remywang@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/remy-wang/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Harry Xu",
+    "title": "Professor harryxu@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/harry-xu/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "J.D. Zamfirescu-Pereira",
+    "title": "Assistant Professor zamfi@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/j-d-zamfirescu-pereira/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Lixia Zhang",
+    "title": "Distinguished Professor lixia@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/lixia-zhang/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Bolei Zhou",
+    "title": "Associate Professor bolei@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/bolei-zhou/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Xiang Anthony Chen",
+    "title": "Associate Professor xac@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/xiang-anthony-chen/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Guang Cheng",
+    "title": "Professor guangcheng@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/guang-cheng/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Jason Ernst",
+    "title": "Professor jason.ernst@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/jason-ernst/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Achuta Kadambi",
+    "title": "Associate Professor achuta@ee.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/achuta-kadambi/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Jonathan Kao",
+    "title": "Associate Professor kao@seas.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/jonathan-kao/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Elisa Kreiss",
+    "title": "Assistant Professor ekreiss@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/elisa-kreiss/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Jiaqi Ma",
+    "title": "Professor jiaqima@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/jiaqi-ma/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Stanley Osher",
+    "title": "Distinguished Professor sjo@math.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/stanley-osher/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Harold Pimentel",
+    "title": "Assistant Professor hjp@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/harold-pimentel/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Mani Srivastava",
+    "title": "Professor mbs@ee.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/mani-srivastava/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Yuan Tian",
+    "title": "Associate Professor yuant@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/yuan-tian/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Lin Yang",
+    "title": "Associate Professor",
+    "profile_url": "https://samueli.ucla.edu/people/lin-yang/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Yuzhe Yang",
+    "title": "Assistant Professor yuzhey@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/yuzhe-yang/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Eran Halperin",
+    "title": "Adjunct Professor ehalperin",
+    "profile_url": "https://samueli.ucla.edu/people/eran-halperin/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Alan Kay",
+    "title": "Adjunct Professor alan.kay@squeakland.org",
+    "profile_url": "https://samueli.ucla.edu/people/alan-kay/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Carey Nachenberg",
+    "title": "Adjunct Associate Professor climberkip@gmail.com",
+    "profile_url": "https://samueli.ucla.edu/people/carey-nachenberg/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Giovanni Pau",
+    "title": "Adjunct Associate Professor gpau@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/giovanni-pau/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Ramin Ramezani",
+    "title": "Adjunct Associate Professor raminr@ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/ramin-ramezani/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Algirdas Avizienis",
+    "title": "Distinguished Professor Emeritus aviz@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/algirdas-avizienis/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Rajive Bagrodia",
+    "title": "Professor Emeritus rajive@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/rajive-bagrodia/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Alfonso Cardenas",
+    "title": "Professor Emeritus cardenas@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/alfonso-cardenas/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Wesley Chu",
+    "title": "Distinguished Professor Emeritus wwc@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/wesley-chu/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Joseph DiStefano",
+    "title": "Distinguished Professor Emeritus joed@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/joseph-distefano/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Michael Dyer",
+    "title": "Professor Emeritus dyer@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/michael-dyer/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Milos Ercegovac",
+    "title": "Distinguished Professor Emeritus milos@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/milos-ercegovac/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Eliezer Gafni",
+    "title": "Professor Emeritus eli@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/eliezer-gafni/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Sheila Greibach",
+    "title": "Professor Emeritus greibach@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/sheila-greibach/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Leonard Kleinrock",
+    "title": "Distinguished Professor Emeritus lk@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/leonard-kleinrock/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Allen Klinger",
+    "title": "Professor Emeritus klinger@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/allen-klinger/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Richard Korf",
+    "title": "Professor Emeritus korf@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/richard-korf/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Richard Muntz",
+    "title": "Distinguished Professor Emeritus muntz@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/richard-muntz/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Judea Pearl",
+    "title": "Chancellor\u2019s Professor Emeritus judea@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/judea-pearl/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Mihaela van der Schaar",
+    "title": "Professor Emeritus mihaela@ee.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/mihaela-van-der-schaar/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  },
+  {
+    "name": "Carlo Zaniolo",
+    "title": "Distinguished Professor Emeritus zaniolo@cs.ucla.edu",
+    "profile_url": "https://samueli.ucla.edu/people/carlo-zaniolo/",
+    "program": "CS",
+    "source_url": "https://www.cs.ucla.edu/people/faculty/"
+  }
+]

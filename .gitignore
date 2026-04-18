@@ -1,0 +1,43 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+
+# Databases — regenerable from scrapers + snapshot
+*.db
+*.db-shm
+*.db-wal
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+
+# OS / editor / agent state
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.claude/
+
+# Secrets / local config
+.env
+.env.local
+*.token
+*token.txt
+*secret*
+*credential*
+
+# Build artifacts
+infographic/dist/
+infographic/.svelte-kit/
+
+# The graph_data JSONs (small, <15MB total) are intentionally committed so
+# the Svelte app is runnable out-of-the-box from the repo without needing
+# to rebuild the SQLite DB from scrapers.

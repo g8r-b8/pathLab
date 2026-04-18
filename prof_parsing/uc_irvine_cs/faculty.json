@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Sangeetha Abdu Jyothi",
+    "title": "Assistant Professor",
+    "profile_url": "https://ics.uci.edu/?people=sangeetha-jyothi",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Ardalan Amiri Sani",
+    "title": "Professor and Vice Chair of Graduate Studies",
+    "profile_url": "https://ics.uci.edu/?people=ardalan-amiri-sani",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Pierre Baldi",
+    "title": "Distinguished Professor, Director of UCI's Institute for Genomics and Bioinformatics and AISI Director",
+    "profile_url": "https://ics.uci.edu/?people=pierre-baldi",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Alex Berg",
+    "title": "Associate Professor",
+    "profile_url": "https://ics.uci.edu/?people=alex-berg",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Elaheh (Eli) Bozorgzadeh",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=elaheh-eli-bozorgzadeh",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Michael Carey",
+    "title": "Distinguished Professor Emeritus and Donald Bren Professor in Information and Computer Sciences",
+    "profile_url": "https://ics.uci.edu/?people=michael-carey",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Alfred Chen",
+    "title": "Assistant Professor and Lead for AS^2Guard (Autonomous & Smart Systems Guard) research group",
+    "profile_url": "https://ics.uci.edu/?people=alfred-chen",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Rina Dechter",
+    "title": "Distinguished Professor",
+    "profile_url": "https://ics.uci.edu/?people=rina-dechter",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Brian Demsky",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=brian-demsky",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Michael Dillencourt",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=michael-dillencourt",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Nikil Dutt",
+    "title": "Distinguished Professor and Associate Dean of Research",
+    "profile_url": "https://ics.uci.edu/?people=nikil-dutt",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "David Eppstein",
+    "title": "Distinguished Professor",
+    "profile_url": "https://ics.uci.edu/?people=david-eppstein",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Habiba Farrukh",
+    "title": "Assistant Professor",
+    "profile_url": "https://ics.uci.edu/?people=habiba-farrukh",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Charless Fowlkes",
+    "title": "Professor and UCI Chancellor's Fellow",
+    "profile_url": "https://ics.uci.edu/?people=charless-fowlkes",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Roy Fox",
+    "title": "Assistant Professor",
+    "profile_url": "https://ics.uci.edu/?people=roy-fox",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Michael Franz",
+    "title": "Distinguished Professor and Director of UCI's Secure Systems and Software Laboratory",
+    "profile_url": "https://ics.uci.edu/?people=michael-franz",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Sergio Gago-Masague",
+    "title": "Associate Professor of Teaching and Director of MCS",
+    "profile_url": "https://ics.uci.edu/?people=sergio-gago-masague",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Tony Givargis",
+    "title": "Professor and Department Chair",
+    "profile_url": "https://ics.uci.edu/?people=tony-givargis",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Michael Goodrich",
+    "title": "Distinguished Professor",
+    "profile_url": "https://ics.uci.edu/?people=michael-goodrich",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Ian Harris",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=ian-harris",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Wayne Hayes",
+    "title": "Associate Professor",
+    "profile_url": "https://ics.uci.edu/?people=wayne-hayes",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Alexander Ihler",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=alexander-ihler",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Mohsen Imani",
+    "title": "Associate Professor",
+    "profile_url": "https://ics.uci.edu/?people=mohsen-imani",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Sandy Irani",
+    "title": "Professor and Associate Dean for Student Affairs",
+    "profile_url": "https://ics.uci.edu/?people=sandy-irani",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Unnat  Jain",
+    "title": "Assistant Professor",
+    "profile_url": "https://ics.uci.edu/?people=unnat-jain",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Stanislaw Jarecki",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=stanislaw-jarecki",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Scott Jordan",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=scott-jordan",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Sang-Woo Jun",
+    "title": "Assistant Professor",
+    "profile_url": "https://ics.uci.edu/?people=sang-woo-jun",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Ray Klefstad",
+    "title": "Associate Professor of Teaching",
+    "profile_url": "https://ics.uci.edu/?people=ray-klefstad",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Sven  Koenig",
+    "title": "Chancellor\u2019s Professor and Bren Chair",
+    "profile_url": "https://ics.uci.edu/?people=sven-koenig",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Marco Levorato",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=marco-levorato",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Chen Li",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=chen-li",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Aditi Majumder",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=aditi-majumder",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Stephan Mandt",
+    "title": "Associate Professor and HPI Co-Director",
+    "profile_url": "https://ics.uci.edu/?people=stephan-mandt",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Gopi Meenakshisundaram",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=gopi-meenakshisundaram",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Sharad Mehrotra",
+    "title": "Distinguished Professor",
+    "profile_url": "https://ics.uci.edu/?people=sharad-mehrotra",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Faisal Nawab",
+    "title": "Associate Professor",
+    "profile_url": "https://ics.uci.edu/?people=faisal-nawab",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Alexandru Nicolau",
+    "title": "Distinguished Professor",
+    "profile_url": "https://ics.uci.edu/?people=alexandru-nicolau",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Ioannis  Panageas",
+    "title": "Assistant Professor",
+    "profile_url": "https://ics.uci.edu/?people=ioannis-panageas",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Marios Papaefthymiou",
+    "title": "Professor and Ted and Janice Smith Family Foundation Dean",
+    "profile_url": "https://ics.uci.edu/?people=marios-papaefthymiou",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Michael Shindler",
+    "title": "Associate Professor of Teaching",
+    "profile_url": "https://ics.uci.edu/?people=michael-shindler",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Sameer Singh",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=sameer-singh",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Padhraic Smyth",
+    "title": "Distinguished Professor, Director of UCI's Data Science Initiative and Vice Chair of Computing and HPI Co-Director",
+    "profile_url": "https://ics.uci.edu/?people=padhraic-smyth",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Erik Sudderth",
+    "title": "Professor and HPI Director",
+    "profile_url": "https://ics.uci.edu/?people=erik-sudderth",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Gene Tsudik",
+    "title": "Distinguished Professor and NetSys Co-Director",
+    "profile_url": "https://ics.uci.edu/?people=gene-tsudik",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Vijay Vazirani",
+    "title": "Distinguished Professor and Director, ACO Center (Algorithms, Combinatorics and Optimization)",
+    "profile_url": "https://ics.uci.edu/?people=vijay-vazirani",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Alexander Veidenbaum",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=alexander-veidenbaum",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Nalini Venkatasubramanian",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=nalini-venkatasubramanian",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Jennifer Wong-Ma",
+    "title": "Professor of Teaching and Vice Chair of Undergraduate Studies",
+    "profile_url": "https://ics.uci.edu/?people=jennifer-wong-ma",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Xiaohui Xie",
+    "title": "Professor",
+    "profile_url": "https://ics.uci.edu/?people=xiaohui-xie",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Thomas Yeh",
+    "title": "Assistant Professor of Teaching",
+    "profile_url": "https://ics.uci.edu/?people=thomas-yeh",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Jing Zhang",
+    "title": "Associate Professor",
+    "profile_url": "https://ics.uci.edu/?people=jing-zhang",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Shuang Zhao",
+    "title": "Associate Professor",
+    "profile_url": "https://ics.uci.edu/?people=shuang-zhao",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Shannon Alfaro",
+    "title": "Senior Continuing Lecturer",
+    "profile_url": "https://ics.uci.edu/?people=shannon-alfaro",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Irene Gassko",
+    "title": "Continuing Lecturer",
+    "profile_url": "https://ics.uci.edu/?people=irene-gassko",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "James Herold",
+    "title": "Lecturer",
+    "profile_url": "https://ics.uci.edu/?people=james-herold",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Kalev Kask",
+    "title": "Continuing Lecturer and Associate Project Scientist",
+    "profile_url": "https://ics.uci.edu/?people=kalev-kask",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "David Ochi",
+    "title": "Lecturer and Academic Coordinator",
+    "profile_url": "https://ics.uci.edu/?people=david-ochi",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Alex Thornton",
+    "title": "Senior Continuing Lecturer",
+    "profile_url": "https://ics.uci.edu/?people=alex-thornton",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Lubomir Bic",
+    "title": "Professor Emeritus",
+    "profile_url": "https://ics.uci.edu/?people=lubomir-bic",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Magda El Zarki",
+    "title": "Professor Emerita",
+    "profile_url": "https://ics.uci.edu/?people=magda-el-zarki",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Daniel Hirschberg",
+    "title": "Professor Emeritus",
+    "profile_url": "https://ics.uci.edu/?people=daniel-hirschberg",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Ramesh Jain",
+    "title": "Distinguished Professor Emeritus",
+    "profile_url": "https://ics.uci.edu/?people=ramesh-jain",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "David Kay",
+    "title": "Professor Emeritus of Teaching",
+    "profile_url": "https://ics.uci.edu/?people=david-kay",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Milena Mihail",
+    "title": "Professor Emerita",
+    "profile_url": "https://ics.uci.edu/?people=milena-mihail",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Eric Mjolsness",
+    "title": "Professor Emeritus",
+    "profile_url": "https://ics.uci.edu/?people=eric-mjolsness",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Isaac Scherson",
+    "title": "Professor Emeritus",
+    "profile_url": "https://ics.uci.edu/?people=isaac-scherson",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Kareem Ahmed",
+    "title": "Postdoctoral Scholar",
+    "profile_url": "https://ics.uci.edu/?people=kareem-ahmed",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Francesco Antognazza",
+    "title": "Postdoctoral Scholar",
+    "profile_url": "https://ics.uci.edu/?people=francesco-antognazza",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Davide Corsi",
+    "title": "Postdoctoral Scholar",
+    "profile_url": "https://ics.uci.edu/?people=davide-corsi",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Felix Draxler",
+    "title": "Postdoctoral Scholar",
+    "profile_url": "https://ics.uci.edu/?people=felix-draxler",
+    "program": "CS (Donald Bren ICS)"
+  },
+  {
+    "name": "Alexander Gottuso",
+    "title": "Jr. Specialist",
+    "profile_url": "https://ics.uci.edu/?people=alexander-gottuso",
+    "program": "CS (Donald Bren ICS)"
+  }
+]

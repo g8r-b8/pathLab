@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { overflow: hidden; }
+button, input, select { font: inherit; color: inherit; }
+h1, h2, h3 { margin: 0 0 .4rem; font-weight: 600; }
+label { font-size: 12px; opacity: .85; }
+input[type=range] { width: 100%; accent-color: #7cc; }

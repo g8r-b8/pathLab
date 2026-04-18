@@ -1,0 +1,596 @@
+[
+  {
+    "name": "Alman, Josh",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "http://joshalman.com",
+    "program": "CS"
+  },
+  {
+    "name": "Andoni, Alexandr",
+    "title": "Associate Professor",
+    "profile_url": "http://www.mit.edu/~andoni/",
+    "program": "CS"
+  },
+  {
+    "name": "Bareinboim, Elias",
+    "title": "Associate Professor",
+    "profile_url": "https://causalai.net/",
+    "program": "CS"
+  },
+  {
+    "name": "Bartusek, James",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.columbia.edu/people/faculty/",
+    "program": "CS"
+  },
+  {
+    "name": "Bauer, Daniel",
+    "title": "Senior Lecturer in Discipline",
+    "profile_url": "http://www.cs.columbia.edu/~bauer",
+    "program": "CS"
+  },
+  {
+    "name": "Belhumeur, Peter N",
+    "title": "Professor",
+    "profile_url": "http://www.peternbelhumeur.com",
+    "program": "CS"
+  },
+  {
+    "name": "Blaer, Paul S",
+    "title": "Senior Lecturer in Discipline",
+    "profile_url": "https://www.cs.columbia.edu/~pblaer/",
+    "program": "CS"
+  },
+  {
+    "name": "Blei, David",
+    "title": "Professor, Joint with Statistics",
+    "profile_url": "http://www.cs.columbia.edu/~blei",
+    "program": "CS"
+  },
+  {
+    "name": "Block, Adam",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.columbia.edu/people/faculty/",
+    "program": "CS"
+  },
+  {
+    "name": "Blumberg, Andrew",
+    "title": "Professor, Joint with Mathematics",
+    "profile_url": "https://ajblumberg.github.io/",
+    "program": "CS"
+  },
+  {
+    "name": "Borowski, Brian S.",
+    "title": "Senior Lecturer in Discipline",
+    "profile_url": "https://www.brian-borowski.com/",
+    "program": "CS"
+  },
+  {
+    "name": "Cannon, Adam H",
+    "title": "Teaching Professor of Computer Science",
+    "profile_url": "http://www.cs.columbia.edu/~cannon",
+    "program": "CS"
+  },
+  {
+    "name": "Carloni, Luca",
+    "title": "Professor and Department Chair",
+    "profile_url": "https://www.cs.columbia.edu/~luca",
+    "program": "CS"
+  },
+  {
+    "name": "Chaintreau, Augustin",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~augustin",
+    "program": "CS"
+  },
+  {
+    "name": "Chang, Shih-Fu",
+    "title": "Joint, Richard Dicker Professor of Electrical Engineering",
+    "profile_url": "http://www.ee.columbia.edu/~sfchang",
+    "program": "CS"
+  },
+  {
+    "name": "Chen, Xi",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~xichen/",
+    "program": "CS"
+  },
+  {
+    "name": "Chilton, Lydia B",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.columbia.edu/~chilton",
+    "program": "CS"
+  },
+  {
+    "name": "Dear, Tony",
+    "title": "Senior Lecturer in Discipline",
+    "profile_url": "https://tonydear.github.io/",
+    "program": "CS"
+  },
+  {
+    "name": "Drinea, Eleni",
+    "title": "Senior Lecturer in Discipline, Computer Science and Operations Research",
+    "profile_url": "http://datascience.columbia.edu/eleni-drinea",
+    "program": "CS"
+  },
+  {
+    "name": "Edwards, Stephen A.",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~sedwards",
+    "program": "CS"
+  },
+  {
+    "name": "Feiner, Steven K",
+    "title": "Wang Family Professor of Computer Science (in Dental Medicine)",
+    "profile_url": "http://www.cs.columbia.edu/~feiner",
+    "program": "CS"
+  },
+  {
+    "name": "Geambasu, Roxana",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~roxana",
+    "program": "CS"
+  },
+  {
+    "name": "Gravano, Luis",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~gravano",
+    "program": "CS"
+  },
+  {
+    "name": "Gu, Ronghui",
+    "title": "Tang Family Associate Professor of Computer Science",
+    "profile_url": "http://guronghui.com",
+    "program": "CS"
+  },
+  {
+    "name": "Hewitt, John",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.columbia.edu/people/faculty/",
+    "program": "CS"
+  },
+  {
+    "name": "Hirschberg, Julia B.",
+    "title": "Percy K. and Vida L. W. Hudson Professor of Computer Science",
+    "profile_url": "http://www.cs.columbia.edu/~julia/",
+    "program": "CS"
+  },
+  {
+    "name": "Holynski, Aleksander",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.columbia.edu/people/faculty/",
+    "program": "CS"
+  },
+  {
+    "name": "Hsu, Daniel J",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~djhsu/",
+    "program": "CS"
+  },
+  {
+    "name": "Jana, Suman",
+    "title": "Associate professor",
+    "profile_url": "http://sumanj.info",
+    "program": "CS"
+  },
+  {
+    "name": "Kaffes, Kostis",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.columbia.edu/people/faculty/",
+    "program": "CS"
+  },
+  {
+    "name": "Kaiser, Gail E",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~kaiser",
+    "program": "CS"
+  },
+  {
+    "name": "Kim, Martha A",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~martha/",
+    "program": "CS"
+  },
+  {
+    "name": "Knowles, David",
+    "title": "Associate Professor",
+    "profile_url": "https://daklab.github.io/",
+    "program": "CS"
+  },
+  {
+    "name": "Lee, Jae Woo",
+    "title": "Senior Lecturer in Discipline",
+    "profile_url": "http://www.cs.columbia.edu/~jae/",
+    "program": "CS"
+  },
+  {
+    "name": "Li, Yunzhu",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://yunzhuli.github.io/",
+    "program": "CS"
+  },
+  {
+    "name": "Liu, Yining",
+    "title": "Lecturer in the Discipline of Data Science in the Department of Computer Science",
+    "profile_url": "https://www.cs.columbia.edu/people/faculty/",
+    "program": "CS"
+  },
+  {
+    "name": "Malkin, Tal G",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~tal",
+    "program": "CS"
+  },
+  {
+    "name": "McKeown, Kathleen",
+    "title": "Henry and Gertrude Rothschilds Professor of Computer Science",
+    "profile_url": "http://www.cs.columbia.edu/~kathy/",
+    "program": "CS"
+  },
+  {
+    "name": "Misra, Vishal",
+    "title": "RKS Family Professor of Computer Science",
+    "profile_url": "http://www.cs.columbia.edu/~misra",
+    "program": "CS"
+  },
+  {
+    "name": "Murphy, Chris",
+    "title": "Senior Lecturer in the Discipline of Computer Science",
+    "profile_url": "https://www.cs.columbia.edu/~cmurphy/",
+    "program": "CS"
+  },
+  {
+    "name": "Nayar, Shree K",
+    "title": "T. C. Chang Professor of Computer Science",
+    "profile_url": "http://www.cs.columbia.edu/~nayar/",
+    "program": "CS"
+  },
+  {
+    "name": "Nieh, Jason",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~nieh/",
+    "program": "CS"
+  },
+  {
+    "name": "Papadimitriou, Christos H",
+    "title": "The Donovan Family Professor",
+    "profile_url": "https://en.wikipedia.org/wiki/Christos_Papadimitriou",
+    "program": "CS"
+  },
+  {
+    "name": "Pe'er, Itsik G",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~itsik",
+    "program": "CS"
+  },
+  {
+    "name": "Pitassi, Toniann",
+    "title": "Jeffrey L. and Brenda Bleustein Professor of Engineering",
+    "profile_url": "https://www.cs.columbia.edu/~toni/",
+    "program": "CS"
+  },
+  {
+    "name": "Ray, Baishakhi",
+    "title": "Associate Professor",
+    "profile_url": "http://rayb.info",
+    "program": "CS"
+  },
+  {
+    "name": "Ross, Kenneth A",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~kar/",
+    "program": "CS"
+  },
+  {
+    "name": "Roughgarden, Tim",
+    "title": "Professor",
+    "profile_url": "http://timroughgarden.org",
+    "program": "CS"
+  },
+  {
+    "name": "Rubenstein, Dan",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~danr/",
+    "program": "CS"
+  },
+  {
+    "name": "Salleb-Aouissi, Ansaf",
+    "title": "Senior Lecturer in Discipline",
+    "profile_url": "http://www.cs.columbia.edu/~ansaf/",
+    "program": "CS"
+  },
+  {
+    "name": "Schulzrinne, Henning G",
+    "title": "Julian Clarence Levi Professor",
+    "profile_url": "http://www.cs.columbia.edu/~hgs/",
+    "program": "CS"
+  },
+  {
+    "name": "Sell\u00e1n, Silvia",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.columbia.edu/~silviasellan/",
+    "program": "CS"
+  },
+  {
+    "name": "Servedio, Rocco A.",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~rocco",
+    "program": "CS"
+  },
+  {
+    "name": "Sethumadhavan, Simha",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~simha",
+    "program": "CS"
+  },
+  {
+    "name": "Smith, Brian A",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~brian/",
+    "program": "CS"
+  },
+  {
+    "name": "Stein, Clifford",
+    "title": "Professor, Joint with Industrial Engineering and Operations Research",
+    "profile_url": "http://www.columbia.edu/~cs2035/",
+    "program": "CS"
+  },
+  {
+    "name": "Stolfo, Salvatore J",
+    "title": "Morysa Engineering Professor for a Connected Humanity",
+    "profile_url": "http://www.cs.columbia.edu/~sal/",
+    "program": "CS"
+  },
+  {
+    "name": "Stroustrup, Bjarne",
+    "title": "Professor",
+    "profile_url": "http://www.stroustrup.com/",
+    "program": "CS"
+  },
+  {
+    "name": "Vapnik, Vladimir",
+    "title": "Professor",
+    "profile_url": "http://www.clrc.rhul.ac.uk/people/vlad/",
+    "program": "CS"
+  },
+  {
+    "name": "Verma, Nakul",
+    "title": "Senior Lecturer",
+    "profile_url": "http://www.cs.columbia.edu/~verma/",
+    "program": "CS"
+  },
+  {
+    "name": "Vondrick, Carl",
+    "title": "YM Associate Professor of Computer Science",
+    "profile_url": "http://www.cs.columbia.edu/~vondrick/",
+    "program": "CS"
+  },
+  {
+    "name": "Wing, Jeannette M",
+    "title": "Executive Vice President for Research, Professor of Computer Science",
+    "profile_url": "https://www.cs.columbia.edu/~wing/",
+    "program": "CS"
+  },
+  {
+    "name": "Wu, Eugene",
+    "title": "Associate Professor",
+    "profile_url": "http://www.eugenewu.net",
+    "program": "CS"
+  },
+  {
+    "name": "Yang, Junfeng",
+    "title": "Professor",
+    "profile_url": "http://www.cs.columbia.edu/~junfeng",
+    "program": "CS"
+  },
+  {
+    "name": "Yannakakis, Mihalis",
+    "title": "Percy K. and Vida L. W. Hudson Professor of Computer Science",
+    "profile_url": "http://www.cs.columbia.edu/~mihalis",
+    "program": "CS"
+  },
+  {
+    "name": "Yu, Zhou",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~zhouyu/",
+    "program": "CS"
+  },
+  {
+    "name": "Yuen, Henry",
+    "title": "Srivani Family Associate Professor of Computer Science",
+    "profile_url": "http://www.henryyuen.net",
+    "program": "CS"
+  },
+  {
+    "name": "Zemel, Richard",
+    "title": "Trianthe Dakolias Professor of Engineering and Applied Science and Professor of Computer Science",
+    "profile_url": "https://www.cs.columbia.edu/~zemel/",
+    "program": "CS"
+  },
+  {
+    "name": "Zhang, Zhuo",
+    "title": "Assistant Professor",
+    "profile_url": "https://zzhang.xyz/",
+    "program": "CS"
+  },
+  {
+    "name": "Zheng, Changxi",
+    "title": "Associate Professor",
+    "profile_url": "http://www.cs.columbia.edu/~cxz/",
+    "program": "CS"
+  },
+  {
+    "name": "Zhou, Xia",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.columbia.edu/~xia",
+    "program": "CS"
+  },
+  {
+    "name": "Graeme S. Baker",
+    "title": "",
+    "profile_url": "#53a6e727ec9d4f299",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Irina Bogacheva",
+    "title": "",
+    "profile_url": "#93ea0412513c49154",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "GREG BOROVYKH",
+    "title": "",
+    "profile_url": "#c5b3905fd6b28bdcf",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Alberto Botter",
+    "title": "",
+    "profile_url": "#321cd6e0969c5d088",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Luca Capriotti",
+    "title": "",
+    "profile_url": "#7f47fd951537dcb60",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Alexei Chekhlov",
+    "title": "",
+    "profile_url": "#a68150ce57a24b3b4",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Jaehyuk Choi",
+    "title": "",
+    "profile_url": "#08247997b899884ec",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Alberto Gonzalez Sanz",
+    "title": "",
+    "profile_url": "#71636877dafb26f2c",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Paul-Guillaume Fourni\u00e9",
+    "title": "",
+    "profile_url": "#ebb62d4a63780ead8",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Tat Sang Fung",
+    "title": "",
+    "profile_url": "#664626946917dc2d7",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Julien guyon",
+    "title": "",
+    "profile_url": "#6f0623478a729effb",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Ioannis Karatzas",
+    "title": "",
+    "profile_url": "#1052e72f6240e3336",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Laura Leal",
+    "title": "",
+    "profile_url": "#151c0cb2d027dde97",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "David X. Li",
+    "title": "",
+    "profile_url": "#f67600debac0bd213",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Bryan Liang",
+    "title": "",
+    "profile_url": "#57b03f8fd8098928d",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Amal Moussa",
+    "title": "",
+    "profile_url": "#e72751a2cabdfcc33",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Ka Yi Ng",
+    "title": "",
+    "profile_url": "#cdbc68245eb67d5d3",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Colm O\u2019Cinneide",
+    "title": "",
+    "profile_url": "#b3255f40ab4fa80f1",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Inna Okounkova",
+    "title": "",
+    "profile_url": "#0689049bb866b9b65",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Rosanna Pezzo-Brizio",
+    "title": "",
+    "profile_url": "#c929d39e769bcff6a",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Franz Rembart",
+    "title": "",
+    "profile_url": "#accf0762273869d31",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Gordon Ritter",
+    "title": "",
+    "profile_url": "#c7fa5335b40f23e7f",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Renzo Silva",
+    "title": "",
+    "profile_url": "#cd45561971a39da75",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Iordan Slavov",
+    "title": "",
+    "profile_url": "#f50df56d710ab3d6f",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Mikhail Smirnov",
+    "title": "",
+    "profile_url": "#c0e1e2caddbcf92fe",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Harvey J. Stein",
+    "title": "",
+    "profile_url": "#ead88940c08e80c9d",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Yisha Yao",
+    "title": "",
+    "profile_url": "#10dbcc948fb7fd3e5",
+    "program": "MAFN (Math of Finance)"
+  },
+  {
+    "name": "Eric Yeh",
+    "title": "",
+    "profile_url": "#c5aee4c37eaa86186",
+    "program": "MAFN (Math of Finance)"
+  }
+]

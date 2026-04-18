@@ -1,0 +1,1592 @@
+[
+  {
+    "source": "school::Baruch",
+    "target": "field::Biology",
+    "weight": 51,
+    "cites": 8125
+  },
+  {
+    "source": "school::Baruch",
+    "target": "field::Business",
+    "weight": 13,
+    "cites": 488
+  },
+  {
+    "source": "school::Baruch",
+    "target": "field::Computer Science",
+    "weight": 33,
+    "cites": 690
+  },
+  {
+    "source": "school::Baruch",
+    "target": "field::Economics",
+    "weight": 66,
+    "cites": 1849
+  },
+  {
+    "source": "school::Baruch",
+    "target": "field::Materials Science",
+    "weight": 4,
+    "cites": 102
+  },
+  {
+    "source": "school::Baruch",
+    "target": "field::Mathematics",
+    "weight": 101,
+    "cites": 2373
+  },
+  {
+    "source": "school::Baruch",
+    "target": "field::Medicine",
+    "weight": 48,
+    "cites": 8385
+  },
+  {
+    "source": "school::Baruch",
+    "target": "field::Physics",
+    "weight": 12,
+    "cites": 217
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Biology",
+    "weight": 145,
+    "cites": 29830
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Business",
+    "weight": 11,
+    "cites": 1862
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Chemistry",
+    "weight": 91,
+    "cites": 102474
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Computer Science",
+    "weight": 2818,
+    "cites": 1126074
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Economics",
+    "weight": 29,
+    "cites": 3631
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Engineering",
+    "weight": 104,
+    "cites": 18085
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Environmental Science",
+    "weight": 22,
+    "cites": 3183
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Geography",
+    "weight": 19,
+    "cites": 11970
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Geology",
+    "weight": 12,
+    "cites": 2359
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::History",
+    "weight": 4,
+    "cites": 207
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Materials Science",
+    "weight": 87,
+    "cites": 23808
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Mathematics",
+    "weight": 488,
+    "cites": 199250
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Medicine",
+    "weight": 473,
+    "cites": 170908
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Physics",
+    "weight": 116,
+    "cites": 34187
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Political Science",
+    "weight": 8,
+    "cites": 888
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Psychology",
+    "weight": 19,
+    "cites": 5553
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "field::Sociology",
+    "weight": 17,
+    "cites": 1837
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Art",
+    "weight": 13,
+    "cites": 41
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Biology",
+    "weight": 105,
+    "cites": 31104
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Business",
+    "weight": 83,
+    "cites": 4811
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Chemistry",
+    "weight": 111,
+    "cites": 44151
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Computer Science",
+    "weight": 1785,
+    "cites": 210921
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Economics",
+    "weight": 283,
+    "cites": 21547
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Engineering",
+    "weight": 64,
+    "cites": 5604
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Environmental Science",
+    "weight": 48,
+    "cites": 13773
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Geography",
+    "weight": 8,
+    "cites": 660
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Geology",
+    "weight": 5,
+    "cites": 976
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::History",
+    "weight": 10,
+    "cites": 845
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Materials Science",
+    "weight": 59,
+    "cites": 8737
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Mathematics",
+    "weight": 221,
+    "cites": 27489
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Medicine",
+    "weight": 411,
+    "cites": 115655
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Physics",
+    "weight": 86,
+    "cites": 6971
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Political Science",
+    "weight": 7,
+    "cites": 836
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Psychology",
+    "weight": 29,
+    "cites": 3907
+  },
+  {
+    "source": "school::Boston University",
+    "target": "field::Sociology",
+    "weight": 7,
+    "cites": 75
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Art",
+    "weight": 7,
+    "cites": 161
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Biology",
+    "weight": 81,
+    "cites": 16738
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Business",
+    "weight": 3,
+    "cites": 659
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Chemistry",
+    "weight": 14,
+    "cites": 2364
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Computer Science",
+    "weight": 1469,
+    "cites": 189908
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Economics",
+    "weight": 5,
+    "cites": 342
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Engineering",
+    "weight": 51,
+    "cites": 3809
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Environmental Science",
+    "weight": 8,
+    "cites": 1127
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Geography",
+    "weight": 2,
+    "cites": 1160
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Geology",
+    "weight": 11,
+    "cites": 731
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Materials Science",
+    "weight": 14,
+    "cites": 8039
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Mathematics",
+    "weight": 132,
+    "cites": 20810
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Medicine",
+    "weight": 161,
+    "cites": 36922
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Physics",
+    "weight": 11,
+    "cites": 826
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Psychology",
+    "weight": 24,
+    "cites": 1747
+  },
+  {
+    "source": "school::Brown",
+    "target": "field::Sociology",
+    "weight": 5,
+    "cites": 429
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Art",
+    "weight": 4,
+    "cites": 37
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Biology",
+    "weight": 112,
+    "cites": 32871
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Business",
+    "weight": 25,
+    "cites": 1197
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Chemistry",
+    "weight": 78,
+    "cites": 10287
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Computer Science",
+    "weight": 3107,
+    "cites": 508861
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Economics",
+    "weight": 144,
+    "cites": 11507
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Engineering",
+    "weight": 93,
+    "cites": 13704
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Environmental Science",
+    "weight": 17,
+    "cites": 451
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Geography",
+    "weight": 4,
+    "cites": 44
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Geology",
+    "weight": 2,
+    "cites": 238
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Materials Science",
+    "weight": 50,
+    "cites": 6981
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Mathematics",
+    "weight": 445,
+    "cites": 61525
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Medicine",
+    "weight": 306,
+    "cites": 57992
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Physics",
+    "weight": 81,
+    "cites": 7384
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Political Science",
+    "weight": 7,
+    "cites": 343
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Psychology",
+    "weight": 28,
+    "cites": 5330
+  },
+  {
+    "source": "school::CMU",
+    "target": "field::Sociology",
+    "weight": 4,
+    "cites": 164
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Agricultural and Biological Sciences",
+    "weight": 82,
+    "cites": 7351
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Art",
+    "weight": 4,
+    "cites": 96
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Arts and Humanities",
+    "weight": 93,
+    "cites": 2308
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 526,
+    "cites": 175480
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Biology",
+    "weight": 65,
+    "cites": 13671
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Business, Management and Accounting",
+    "weight": 95,
+    "cites": 25614
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Chemical Engineering",
+    "weight": 27,
+    "cites": 792
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Chemistry",
+    "weight": 120,
+    "cites": 16787
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Computer Science",
+    "weight": 1119,
+    "cites": 77539
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Decision Sciences",
+    "weight": 120,
+    "cites": 7844
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Dentistry",
+    "weight": 7,
+    "cites": 7241
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Earth and Planetary Sciences",
+    "weight": 440,
+    "cites": 51334
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Economics",
+    "weight": 2,
+    "cites": 64
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 130,
+    "cites": 15512
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Energy",
+    "weight": 20,
+    "cites": 1163
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Engineering",
+    "weight": 1042,
+    "cites": 74259
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Environmental Science",
+    "weight": 304,
+    "cites": 94855
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Geography",
+    "weight": 6,
+    "cites": 229
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Geology",
+    "weight": 20,
+    "cites": 1298
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Health Professions",
+    "weight": 52,
+    "cites": 18128
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::History",
+    "weight": 12,
+    "cites": 1467
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Immunology and Microbiology",
+    "weight": 76,
+    "cites": 32027
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Materials Science",
+    "weight": 322,
+    "cites": 27418
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Mathematics",
+    "weight": 2261,
+    "cites": 108452
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Medicine",
+    "weight": 946,
+    "cites": 199733
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Neuroscience",
+    "weight": 101,
+    "cites": 9636
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Nursing",
+    "weight": 19,
+    "cites": 9586
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Pharmacology, Toxicology and Pharmaceutics",
+    "weight": 9,
+    "cites": 1422
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Physics",
+    "weight": 350,
+    "cites": 37439
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Physics and Astronomy",
+    "weight": 2406,
+    "cites": 241098
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Political Science",
+    "weight": 2,
+    "cites": 21
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Psychology",
+    "weight": 100,
+    "cites": 12724
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Social Sciences",
+    "weight": 310,
+    "cites": 48415
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "field::Sociology",
+    "weight": 6,
+    "cites": 710
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Agricultural and Biological Sciences",
+    "weight": 11,
+    "cites": 1292
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Arts and Humanities",
+    "weight": 13,
+    "cites": 3612
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 148,
+    "cites": 29028
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Business, Management and Accounting",
+    "weight": 29,
+    "cites": 1952
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Chemical Engineering",
+    "weight": 3,
+    "cites": 391
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Chemistry",
+    "weight": 14,
+    "cites": 2251
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Computer Science",
+    "weight": 2034,
+    "cites": 617757
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Decision Sciences",
+    "weight": 113,
+    "cites": 17642
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Dentistry",
+    "weight": 3,
+    "cites": 94
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Earth and Planetary Sciences",
+    "weight": 6,
+    "cites": 757
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 158,
+    "cites": 19174
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Energy",
+    "weight": 12,
+    "cites": 1750
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Engineering",
+    "weight": 302,
+    "cites": 38588
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Environmental Science",
+    "weight": 34,
+    "cites": 4640
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Health Professions",
+    "weight": 20,
+    "cites": 998
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Immunology and Microbiology",
+    "weight": 21,
+    "cites": 1579
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Materials Science",
+    "weight": 47,
+    "cites": 7280
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Mathematics",
+    "weight": 127,
+    "cites": 21845
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Medicine",
+    "weight": 221,
+    "cites": 38610
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Neuroscience",
+    "weight": 48,
+    "cites": 7285
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Nursing",
+    "weight": 2,
+    "cites": 67
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Pharmacology, Toxicology and Pharmaceutics",
+    "weight": 7,
+    "cites": 459
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Physics and Astronomy",
+    "weight": 169,
+    "cites": 21702
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Psychology",
+    "weight": 43,
+    "cites": 9866
+  },
+  {
+    "source": "school::Columbia",
+    "target": "field::Social Sciences",
+    "weight": 61,
+    "cites": 7830
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Agricultural and Biological Sciences",
+    "weight": 41,
+    "cites": 1064
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Arts and Humanities",
+    "weight": 38,
+    "cites": 1662
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 179,
+    "cites": 24641
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Business, Management and Accounting",
+    "weight": 56,
+    "cites": 7538
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Chemical Engineering",
+    "weight": 7,
+    "cites": 1061
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Chemistry",
+    "weight": 48,
+    "cites": 6355
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Computer Science",
+    "weight": 3610,
+    "cites": 607499
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Decision Sciences",
+    "weight": 219,
+    "cites": 22400
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Earth and Planetary Sciences",
+    "weight": 20,
+    "cites": 388
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 90,
+    "cites": 6493
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Energy",
+    "weight": 8,
+    "cites": 1064
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Engineering",
+    "weight": 692,
+    "cites": 69893
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Environmental Science",
+    "weight": 80,
+    "cites": 3667
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Health Professions",
+    "weight": 60,
+    "cites": 5912
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Immunology and Microbiology",
+    "weight": 17,
+    "cites": 2545
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Materials Science",
+    "weight": 59,
+    "cites": 6958
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Mathematics",
+    "weight": 168,
+    "cites": 8655
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Medicine",
+    "weight": 310,
+    "cites": 41333
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Neuroscience",
+    "weight": 99,
+    "cites": 22406
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Pharmacology, Toxicology and Pharmaceutics",
+    "weight": 2,
+    "cites": 30
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Physics and Astronomy",
+    "weight": 201,
+    "cites": 72790
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Psychology",
+    "weight": 177,
+    "cites": 38301
+  },
+  {
+    "source": "school::Cornell",
+    "target": "field::Social Sciences",
+    "weight": 199,
+    "cites": 16308
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Agricultural and Biological Sciences",
+    "weight": 13,
+    "cites": 2483
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 112,
+    "cites": 9344
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Business, Management and Accounting",
+    "weight": 2,
+    "cites": 140
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Chemistry",
+    "weight": 2,
+    "cites": 8
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Computer Science",
+    "weight": 244,
+    "cites": 28541
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Decision Sciences",
+    "weight": 69,
+    "cites": 2762
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Dentistry",
+    "weight": 2,
+    "cites": 85
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Earth and Planetary Sciences",
+    "weight": 4,
+    "cites": 1116
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 34,
+    "cites": 3296
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Engineering",
+    "weight": 87,
+    "cites": 4597
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Environmental Science",
+    "weight": 69,
+    "cites": 20651
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Health Professions",
+    "weight": 9,
+    "cites": 581
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Immunology and Microbiology",
+    "weight": 6,
+    "cites": 384
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Materials Science",
+    "weight": 17,
+    "cites": 1648
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Mathematics",
+    "weight": 259,
+    "cites": 18918
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Medicine",
+    "weight": 145,
+    "cites": 15224
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Neuroscience",
+    "weight": 15,
+    "cites": 490
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Pharmacology, Toxicology and Pharmaceutics",
+    "weight": 9,
+    "cites": 523
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Physics and Astronomy",
+    "weight": 69,
+    "cites": 7380
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Psychology",
+    "weight": 8,
+    "cites": 245
+  },
+  {
+    "source": "school::Duke",
+    "target": "field::Social Sciences",
+    "weight": 37,
+    "cites": 1937
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Agricultural and Biological Sciences",
+    "weight": 35,
+    "cites": 1369
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Arts and Humanities",
+    "weight": 46,
+    "cites": 1092
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 58,
+    "cites": 16095
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Business, Management and Accounting",
+    "weight": 37,
+    "cites": 3896
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Chemical Engineering",
+    "weight": 8,
+    "cites": 222
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Chemistry",
+    "weight": 27,
+    "cites": 1013
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Computer Science",
+    "weight": 505,
+    "cites": 119898
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Decision Sciences",
+    "weight": 164,
+    "cites": 22180
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Dentistry",
+    "weight": 3,
+    "cites": 90
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Earth and Planetary Sciences",
+    "weight": 31,
+    "cites": 1162
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 362,
+    "cites": 39638
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Energy",
+    "weight": 2,
+    "cites": 12
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Engineering",
+    "weight": 353,
+    "cites": 17698
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Environmental Science",
+    "weight": 55,
+    "cites": 10008
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Health Professions",
+    "weight": 11,
+    "cites": 161
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Immunology and Microbiology",
+    "weight": 3,
+    "cites": 187
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Materials Science",
+    "weight": 16,
+    "cites": 730
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Mathematics",
+    "weight": 1647,
+    "cites": 76852
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Medicine",
+    "weight": 94,
+    "cites": 3249
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Neuroscience",
+    "weight": 8,
+    "cites": 357
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Nursing",
+    "weight": 9,
+    "cites": 465
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Physics and Astronomy",
+    "weight": 204,
+    "cites": 15023
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Psychology",
+    "weight": 5,
+    "cites": 106
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "field::Social Sciences",
+    "weight": 98,
+    "cites": 6598
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Agricultural and Biological Sciences",
+    "weight": 2,
+    "cites": 64
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 2,
+    "cites": 42
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Business, Management and Accounting",
+    "weight": 7,
+    "cites": 156
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Computer Science",
+    "weight": 86,
+    "cites": 3054
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Decision Sciences",
+    "weight": 46,
+    "cites": 1332
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 306,
+    "cites": 18819
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Engineering",
+    "weight": 7,
+    "cites": 81
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Environmental Science",
+    "weight": 3,
+    "cites": 10
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Mathematics",
+    "weight": 34,
+    "cites": 21243
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Medicine",
+    "weight": 55,
+    "cites": 1596
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Neuroscience",
+    "weight": 3,
+    "cites": 34
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Physics and Astronomy",
+    "weight": 3,
+    "cites": 19
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "field::Social Sciences",
+    "weight": 5,
+    "cites": 152
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Arts and Humanities",
+    "weight": 3,
+    "cites": 139
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 19,
+    "cites": 1620
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Business, Management and Accounting",
+    "weight": 14,
+    "cites": 400
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Computer Science",
+    "weight": 1669,
+    "cites": 166693
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Decision Sciences",
+    "weight": 66,
+    "cites": 2724
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Dentistry",
+    "weight": 22,
+    "cites": 1127
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Earth and Planetary Sciences",
+    "weight": 5,
+    "cites": 49
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 13,
+    "cites": 291
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Engineering",
+    "weight": 217,
+    "cites": 10951
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Environmental Science",
+    "weight": 5,
+    "cites": 102
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Health Professions",
+    "weight": 5,
+    "cites": 49
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Materials Science",
+    "weight": 4,
+    "cites": 1664
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Mathematics",
+    "weight": 101,
+    "cites": 4692
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Medicine",
+    "weight": 43,
+    "cites": 3433
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Neuroscience",
+    "weight": 8,
+    "cites": 701
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Physics and Astronomy",
+    "weight": 22,
+    "cites": 1378
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Psychology",
+    "weight": 12,
+    "cites": 254
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "field::Social Sciences",
+    "weight": 56,
+    "cites": 4126
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Arts and Humanities",
+    "weight": 11,
+    "cites": 1093
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 8,
+    "cites": 53661
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Business, Management and Accounting",
+    "weight": 2,
+    "cites": 122
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Computer Science",
+    "weight": 634,
+    "cites": 121472
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Decision Sciences",
+    "weight": 46,
+    "cites": 4559
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 28,
+    "cites": 741
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Engineering",
+    "weight": 81,
+    "cites": 8677
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Environmental Science",
+    "weight": 3,
+    "cites": 96
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Health Professions",
+    "weight": 5,
+    "cites": 310
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Mathematics",
+    "weight": 10,
+    "cites": 324
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Medicine",
+    "weight": 14,
+    "cites": 2577
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Neuroscience",
+    "weight": 15,
+    "cites": 4976
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Physics and Astronomy",
+    "weight": 24,
+    "cites": 527
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Psychology",
+    "weight": 18,
+    "cites": 1823
+  },
+  {
+    "source": "school::Harvard",
+    "target": "field::Social Sciences",
+    "weight": 47,
+    "cites": 4016
+  },
+  {
+    "source": "school::LSE",
+    "target": "field::Health Professions",
+    "weight": 3,
+    "cites": 3
+  },
+  {
+    "source": "school::LSE",
+    "target": "field::Social Sciences",
+    "weight": 3,
+    "cites": 5
+  },
+  {
+    "source": "school::MIT",
+    "target": "field::Biochemistry, Genetics and Molecular Biology",
+    "weight": 3,
+    "cites": 248
+  },
+  {
+    "source": "school::MIT",
+    "target": "field::Computer Science",
+    "weight": 158,
+    "cites": 29618
+  },
+  {
+    "source": "school::MIT",
+    "target": "field::Economics, Econometrics and Finance",
+    "weight": 50,
+    "cites": 5668
+  },
+  {
+    "source": "school::MIT",
+    "target": "field::Engineering",
+    "weight": 12,
+    "cites": 1589
+  },
+  {
+    "source": "school::MIT",
+    "target": "field::Mathematics",
+    "weight": 2,
+    "cites": 123
+  },
+  {
+    "source": "school::MIT",
+    "target": "field::Medicine",
+    "weight": 2,
+    "cites": 543
+  },
+  {
+    "source": "school::MIT",
+    "target": "field::Physics and Astronomy",
+    "weight": 8,
+    "cites": 3748
+  },
+  {
+    "source": "school::Stanford",
+    "target": "field::Biology",
+    "weight": 91,
+    "cites": 29380
+  },
+  {
+    "source": "school::Stanford",
+    "target": "field::Computer Science",
+    "weight": 118,
+    "cites": 190071
+  },
+  {
+    "source": "school::Stanford",
+    "target": "field::Engineering",
+    "weight": 4,
+    "cites": 729
+  },
+  {
+    "source": "school::Stanford",
+    "target": "field::Mathematics",
+    "weight": 304,
+    "cites": 270477
+  },
+  {
+    "source": "school::Stanford",
+    "target": "field::Medicine",
+    "weight": 126,
+    "cites": 41202
+  },
+  {
+    "source": "school::Stanford",
+    "target": "field::Physics",
+    "weight": 58,
+    "cites": 8634
+  },
+  {
+    "source": "school::Stanford",
+    "target": "field::Psychology",
+    "weight": 8,
+    "cites": 817
+  }
+]

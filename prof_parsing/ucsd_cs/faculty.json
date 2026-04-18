@@ -1,0 +1,1082 @@
+[
+  {
+    "name": "Steven Swanson",
+    "title": "Department Chair",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/steven-swanson",
+    "program": "CS"
+  },
+  {
+    "name": "Nadia Polikarpova",
+    "title": "Vice Chair for Graduate Education",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/nadia-polikarpova",
+    "program": "CS"
+  },
+  {
+    "name": "Mia Minnes",
+    "title": "Vice Chair for Undergraduate Education",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/mia-minnes",
+    "program": "CS"
+  },
+  {
+    "name": "Vineet Bafna",
+    "title": "Co-Vice Chair for Academic Personnel",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/vineet-bafna",
+    "program": "CS"
+  },
+  {
+    "name": "Leo Porter",
+    "title": "Director of Masters Programs",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/leo-porter",
+    "program": "CS"
+  },
+  {
+    "name": "Alex Snoeren",
+    "title": "Co-Vice Chair for Academic Personnel",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/alex-snoeren",
+    "program": "CS"
+  },
+  {
+    "name": "Christine Alvarado",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/christine-alvarado",
+    "program": "CS"
+  },
+  {
+    "name": "Prithviraj Ammanabrolu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/prithviraj-ammanabrolu",
+    "program": "CS"
+  },
+  {
+    "name": "Nuno Bandeira",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/nuno-bandeira",
+    "program": "CS"
+  },
+  {
+    "name": "Mihir Bellare",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/mihir-bellare",
+    "program": "CS"
+  },
+  {
+    "name": "Taylor Berg-Kirkpatrick",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/taylor-berg-kirkpatrick",
+    "program": "CS"
+  },
+  {
+    "name": "Trevor Bonjour",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/trevor-bonjour",
+    "program": "CS"
+  },
+  {
+    "name": "Manmohan Chandraker",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/manmohan-chandraker",
+    "program": "CS"
+  },
+  {
+    "name": "Kamalika Chaudhuri",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/kamalika-chaudhuri",
+    "program": "CS"
+  },
+  {
+    "name": "C. K. Cheng",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/c-k-cheng",
+    "program": "CS"
+  },
+  {
+    "name": "Albert Chern",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/albert-chern",
+    "program": "CS"
+  },
+  {
+    "name": "Henrik I. Christensen",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/henrik-i-christensen",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Coblenz",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/michael-coblenz",
+    "program": "CS"
+  },
+  {
+    "name": "Loris D'Antoni",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/loris-dantoni",
+    "program": "CS"
+  },
+  {
+    "name": "Sanjoy Dasgupta",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/sanjoy-dasgupta",
+    "program": "CS"
+  },
+  {
+    "name": "Alin Deutsch",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/alin-deutsch",
+    "program": "CS"
+  },
+  {
+    "name": "Yufei Ding",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yufei-ding",
+    "program": "CS"
+  },
+  {
+    "name": "Hadi Esmaeilzadeh",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/hadi-esmaeilzadeh",
+    "program": "CS"
+  },
+  {
+    "name": "Earlence Fernandes",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/earlence-fernandes",
+    "program": "CS"
+  },
+  {
+    "name": "Yoav Freund",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yoav-freund",
+    "program": "CS"
+  },
+  {
+    "name": "Alex Gantman",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/alex-gantman",
+    "program": "CS"
+  },
+  {
+    "name": "Sicun Gao",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/sicun-gao",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Grier",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/daniel-grier",
+    "program": "CS"
+  },
+  {
+    "name": "William G. Griswold",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/william-g-griswold",
+    "program": "CS"
+  },
+  {
+    "name": "Rajesh K. Gupta",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/rajesh-k-gupta",
+    "program": "CS"
+  },
+  {
+    "name": "Melissa Gymrek",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/melissa-gymrek",
+    "program": "CS"
+  },
+  {
+    "name": "Nadia Heninger",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/nadia-heninger",
+    "program": "CS"
+  },
+  {
+    "name": "Russell Impagliazzo",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/russell-impagliazzo",
+    "program": "CS"
+  },
+  {
+    "name": "Ranjit Jhala",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/ranjit-jhala",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew B. Kahng",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/andrew-b-kahng",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel M. Kane",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/daniel-m-kane",
+    "program": "CS"
+  },
+  {
+    "name": "Ryan Kastner",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/ryan-kastner",
+    "program": "CS"
+  },
+  {
+    "name": "Pradeep K. Khosla",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/pradeep-k-khosla",
+    "program": "CS"
+  },
+  {
+    "name": "Scott Klemmer",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/scott-klemmer",
+    "program": "CS"
+  },
+  {
+    "name": "Rob Knight",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/rob-knight",
+    "program": "CS"
+  },
+  {
+    "name": "Arun Kumar",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/arun-kumar",
+    "program": "CS"
+  },
+  {
+    "name": "Deepak Kumar",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/deepak-kumar",
+    "program": "CS"
+  },
+  {
+    "name": "Tzu-Mao Li",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/tzu-mao-li",
+    "program": "CS"
+  },
+  {
+    "name": "Qipeng Liu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/qipeng-liu",
+    "program": "CS"
+  },
+  {
+    "name": "Shachar Lovett",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/shachar-lovett",
+    "program": "CS"
+  },
+  {
+    "name": "Julian McAuley",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/julian-mcauley",
+    "program": "CS"
+  },
+  {
+    "name": "Daniele Micciancio",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/daniele-micciancio",
+    "program": "CS"
+  },
+  {
+    "name": "Niema Moshiri",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/niema-moshiri",
+    "program": "CS"
+  },
+  {
+    "name": "Imani Munyaka",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/imani-munyaka",
+    "program": "CS"
+  },
+  {
+    "name": "Ndapa Nakashole",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/ndapa-nakashole",
+    "program": "CS"
+  },
+  {
+    "name": "Marc Niethammer",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/marc-niethammer",
+    "program": "CS"
+  },
+  {
+    "name": "Alex Orailoglu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/alex-orailoglu",
+    "program": "CS"
+  },
+  {
+    "name": "Alon Orlitsky",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/alon-orlitsky",
+    "program": "CS"
+  },
+  {
+    "name": "Amy Ousterhout",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/amy-ousterhout",
+    "program": "CS"
+  },
+  {
+    "name": "Pat Pannuto",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/pat-pannuto",
+    "program": "CS"
+  },
+  {
+    "name": "Ramamohan Paturi",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/ramamohan-paturi",
+    "program": "CS"
+  },
+  {
+    "name": "Pavel A. Pevzner",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/pavel-pevzner",
+    "program": "CS"
+  },
+  {
+    "name": "Joe Gibbs Politz",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/joe-gibbs-politz",
+    "program": "CS"
+  },
+  {
+    "name": "George Porter",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/george-porter",
+    "program": "CS"
+  },
+  {
+    "name": "Lianhui Qin",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/lianhui-qin",
+    "program": "CS"
+  },
+  {
+    "name": "Adalbert Gerald Soosai Raj",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/adalbert-gerald-soosai-raj",
+    "program": "CS"
+  },
+  {
+    "name": "Ravi Ramamoorthi",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/ravi-ramamoorthi",
+    "program": "CS"
+  },
+  {
+    "name": "Laurel Riek",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/laurel-riek",
+    "program": "CS"
+  },
+  {
+    "name": "Tajana \u0160imuni\u0107 Rosing",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/tajana-simunic-rosing",
+    "program": "CS"
+  },
+  {
+    "name": "Barna Saha",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/barna-saha",
+    "program": "CS"
+  },
+  {
+    "name": "Debashis Sahoo",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/debashis-sahoo",
+    "program": "CS"
+  },
+  {
+    "name": "Stefan Savage",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/stefan-savage",
+    "program": "CS"
+  },
+  {
+    "name": "Aaron Schulman",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/aaron-schulman",
+    "program": "CS"
+  },
+  {
+    "name": "Hovav Shacham",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/hovav-shacham",
+    "program": "CS"
+  },
+  {
+    "name": "Jingbo Shang",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/jingbo-shang",
+    "program": "CS"
+  },
+  {
+    "name": "Alex C. Snoeren",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/alex-c-snoeren",
+    "program": "CS"
+  },
+  {
+    "name": "Deian Stefan",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/deian-stefan",
+    "program": "CS"
+  },
+  {
+    "name": "Hao Su",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/hao-su",
+    "program": "CS"
+  },
+  {
+    "name": "Shankar Subramaniam",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/shankar-subramaniam",
+    "program": "CS"
+  },
+  {
+    "name": "Dean M. Tullsen",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/dean-m-tullsen",
+    "program": "CS"
+  },
+  {
+    "name": "Kristen Vaccaro",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/kristen-vaccaro",
+    "program": "CS"
+  },
+  {
+    "name": "Victor Vianu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/victor-vianu",
+    "program": "CS"
+  },
+  {
+    "name": "Geoffrey M. Voelker",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/geoffrey-m-voelker",
+    "program": "CS"
+  },
+  {
+    "name": "Thuy-Duong June Vuong",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/thuy-duong-june-vuong",
+    "program": "CS"
+  },
+  {
+    "name": "Nadir Weibel",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/nadir-weibel",
+    "program": "CS"
+  },
+  {
+    "name": "Qi (Rose) Yu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/qi-rose-yu",
+    "program": "CS"
+  },
+  {
+    "name": "Yiying Zhang",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yiying-zhang",
+    "program": "CS"
+  },
+  {
+    "name": "Jishen Zhao",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/jishen-zhao",
+    "program": "CS"
+  },
+  {
+    "name": "Yuanyuan Zhou",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yuanyuan-zhou",
+    "program": "CS"
+  },
+  {
+    "name": "\u0130lkay Alt\u0131nta\u015f",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/ilkay-altintas",
+    "program": "CS"
+  },
+  {
+    "name": "Paul Cao",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/paul-cao",
+    "program": "CS"
+  },
+  {
+    "name": "Bryan Chin",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/bryan-chin",
+    "program": "CS"
+  },
+  {
+    "name": "John A. Eldon",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/john-eldon",
+    "program": "CS"
+  },
+  {
+    "name": "Taner Halicioglu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/taner-halicioglu",
+    "program": "CS"
+  },
+  {
+    "name": "Miles E. Jones",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/miles-e-jones",
+    "program": "CS"
+  },
+  {
+    "name": "Rakesh Kumar",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/rakesh-kumar",
+    "program": "CS"
+  },
+  {
+    "name": "Benjamin L. Ochoa",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/benjamin-l-ochoa",
+    "program": "CS"
+  },
+  {
+    "name": "Thomas A. Powell",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/thomas-powell",
+    "program": "CS"
+  },
+  {
+    "name": "Steve Rotenberg",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/steve-rotenberg",
+    "program": "CS"
+  },
+  {
+    "name": "Edwin Solares",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/edwin-solares",
+    "program": "CS"
+  },
+  {
+    "name": "Beth Friedman",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/beth-friedman",
+    "program": "CS"
+  },
+  {
+    "name": "Samuel R. Buss",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/samuel-r-buss",
+    "program": "CS"
+  },
+  {
+    "name": "Kimberly C. Claffy",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/kimberly-c-claffy",
+    "program": "CS"
+  },
+  {
+    "name": "Charles Elkan",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/charles-elkan",
+    "program": "CS"
+  },
+  {
+    "name": "Mai ElSherief",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/mai-elsherief",
+    "program": "CS"
+  },
+  {
+    "name": "James D. Hollan",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/james-d-hollan",
+    "program": "CS"
+  },
+  {
+    "name": "Sorin Lerner",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/sorin-lerner",
+    "program": "CS"
+  },
+  {
+    "name": "Yannis Papakonstantinou",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yannis-papakonstantinou",
+    "program": "CS"
+  },
+  {
+    "name": "Terrence J. Sejnowski",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/terrence-j-sejnowski",
+    "program": "CS"
+  },
+  {
+    "name": "Mikio Aoi",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/mikio-aoi",
+    "program": "CS"
+  },
+  {
+    "name": "Vikas Bansal",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/vikas-bansal",
+    "program": "CS"
+  },
+  {
+    "name": "Mikhail Belkin",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/mikhail-belkin",
+    "program": "CS"
+  },
+  {
+    "name": "Leon Bergen",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/leon-bergen",
+    "program": "CS"
+  },
+  {
+    "name": "Thomas Bewley",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/thomas-bewley",
+    "program": "CS"
+  },
+  {
+    "name": "Dinesh Bharadia",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/dinesh-bharadia",
+    "program": "CS"
+  },
+  {
+    "name": "Christian Dameff",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/christian-dameff",
+    "program": "CS"
+  },
+  {
+    "name": "David Danks",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/david-danks",
+    "program": "CS"
+  },
+  {
+    "name": "Virginia de Sa",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/virginia-de-sa",
+    "program": "CS"
+  },
+  {
+    "name": "Steven Dow",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/steven-dow",
+    "program": "CS"
+  },
+  {
+    "name": "Shlomo Dubnov",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/shlomo-dubnov",
+    "program": "CS"
+  },
+  {
+    "name": "Stuart Geiger",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/stuart-geiger",
+    "program": "CS"
+  },
+  {
+    "name": "Philip J. Guo",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/philip-j-guo",
+    "program": "CS"
+  },
+  {
+    "name": "Amarnath Gupta",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/amarnath-gupta",
+    "program": "CS"
+  },
+  {
+    "name": "Sylvia Herbert",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/sylvia-herbert",
+    "program": "CS"
+  },
+  {
+    "name": "Zhiting Hu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/zhiting-hu",
+    "program": "CS"
+  },
+  {
+    "name": "Trey Ideker",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/trey-ideker",
+    "program": "CS"
+  },
+  {
+    "name": "Lilly Irani",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/lilly-irani",
+    "program": "CS"
+  },
+  {
+    "name": "Tara Javidi",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/tara-javidi",
+    "program": "CS"
+  },
+  {
+    "name": "Haojian Jin",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/haojian-jin",
+    "program": "CS"
+  },
+  {
+    "name": "David Kirsh",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/david-kirsh",
+    "program": "CS"
+  },
+  {
+    "name": "Falko Kuester",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/falko-kuester",
+    "program": "CS"
+  },
+  {
+    "name": "Yian Ma",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yian-ma",
+    "program": "CS"
+  },
+  {
+    "name": "Marcelo Mattar",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/marcelo-mattar",
+    "program": "CS"
+  },
+  {
+    "name": "Arya Mazumdar",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/arya-mazumdar",
+    "program": "CS"
+  },
+  {
+    "name": "Jill P. Mesirov",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/jill-p-mesirov",
+    "program": "CS"
+  },
+  {
+    "name": "Siavash Mirarab",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/siavash-mirarab",
+    "program": "CS"
+  },
+  {
+    "name": "Gal Mishne",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/gal-mishne",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Norman",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/michael-norman",
+    "program": "CS"
+  },
+  {
+    "name": "Tauhidur Rahman",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/tauhidur-rahman",
+    "program": "CS"
+  },
+  {
+    "name": "Babak Salimi",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/babak-salimi",
+    "program": "CS"
+  },
+  {
+    "name": "Glenn Tesler",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/glenn-tesler",
+    "program": "CS"
+  },
+  {
+    "name": "Zhuowen Tu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/zhuowen-tu",
+    "program": "CS"
+  },
+  {
+    "name": "Yatish Turakhia",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yatish-turakhia",
+    "program": "CS"
+  },
+  {
+    "name": "Berk Ustun",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/berk-ustun",
+    "program": "CS"
+  },
+  {
+    "name": "Yusu Wang",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yusu-wang",
+    "program": "CS"
+  },
+  {
+    "name": "Edward Wang",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/edward-wang",
+    "program": "CS"
+  },
+  {
+    "name": "Xiaolong Wang",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/xiaolong-wang",
+    "program": "CS"
+  },
+  {
+    "name": "Lily Weng",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/lily-weng",
+    "program": "CS"
+  },
+  {
+    "name": "Haijun Xia",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/haijun-xia",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Yip",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/michael-yip",
+    "program": "CS"
+  },
+  {
+    "name": "Angela J. Yu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/angela-j-yu",
+    "program": "CS"
+  },
+  {
+    "name": "Hao Zhang",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/hao-zhang",
+    "program": "CS"
+  },
+  {
+    "name": "Xinyu Zhang",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/xinyu-zhang",
+    "program": "CS"
+  },
+  {
+    "name": "Yang Zheng",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/yang-zheng",
+    "program": "CS"
+  },
+  {
+    "name": "Scott B. Baden",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/scott-b-baden",
+    "program": "CS"
+  },
+  {
+    "name": "Francine Berman",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/francine-berman",
+    "program": "CS"
+  },
+  {
+    "name": "Kenneth L. Bowles",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/kenneth-l-bowles",
+    "program": "CS"
+  },
+  {
+    "name": "Walter A. Burkhard",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/walter-burkhard",
+    "program": "CS"
+  },
+  {
+    "name": "Larry Carter",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/larry-carter",
+    "program": "CS"
+  },
+  {
+    "name": "Gary Cottrell",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/gary-cottrell",
+    "program": "CS"
+  },
+  {
+    "name": "Jeanne Ferrante",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/jeanne-ferrante",
+    "program": "CS"
+  },
+  {
+    "name": "Ronald Graham",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/ronald-graham",
+    "program": "CS"
+  },
+  {
+    "name": "Fan Chung Graham",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/fan-chung-graham",
+    "program": "CS"
+  },
+  {
+    "name": "William E. Howden",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/william-e-howden",
+    "program": "CS"
+  },
+  {
+    "name": "T. C. Hu",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/t-c-hu",
+    "program": "CS"
+  },
+  {
+    "name": "Henrik Wann Jensen",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/henrik-wann-jensen",
+    "program": "CS"
+  },
+  {
+    "name": "Sidney Karin",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/sidney-karin",
+    "program": "CS"
+  },
+  {
+    "name": "David Kriegman",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/david-kriegman",
+    "program": "CS"
+  },
+  {
+    "name": "Paul R. Kube",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/paul-r-kube",
+    "program": "CS"
+  },
+  {
+    "name": "Joseph Pasquale",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/joseph-pasquale",
+    "program": "CS"
+  },
+  {
+    "name": "Walter Savitch",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/walter-savitch",
+    "program": "CS"
+  },
+  {
+    "name": "Larry Smarr",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/larry-smarr",
+    "program": "CS"
+  },
+  {
+    "name": "S. Gill Williamson",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/s-gill-williamson",
+    "program": "CS"
+  },
+  {
+    "name": "Richard K. Belew",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/richard-k-belew",
+    "program": "CS"
+  },
+  {
+    "name": "Serge Belongie",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/serge-belongie",
+    "program": "CS"
+  },
+  {
+    "name": "Brad Calder",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/brad-calder",
+    "program": "CS"
+  },
+  {
+    "name": "Eleazar Eskin",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/eleazar-eskin",
+    "program": "CS"
+  },
+  {
+    "name": "Gary Gillespie",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/gary-gillespie",
+    "program": "CS"
+  },
+  {
+    "name": "Joseph Goguen",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/joseph-goguen",
+    "program": "CS"
+  },
+  {
+    "name": "Keith Marzullo",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/keith-marzullo",
+    "program": "CS"
+  },
+  {
+    "name": "Richard C. Ord",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/richard-c-ord",
+    "program": "CS"
+  },
+  {
+    "name": "Michael B. Taylor",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/michael-b-taylor",
+    "program": "CS"
+  },
+  {
+    "name": "Amin Vahdat",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/amin-vahdat",
+    "program": "CS"
+  },
+  {
+    "name": "George Varghese",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/george-varghese",
+    "program": "CS"
+  },
+  {
+    "name": "Matthias Zwicker",
+    "title": "",
+    "profile_url": "https://cse.ucsd.edu/people/faculty-profiles/matthias-zwicker",
+    "program": "CS"
+  }
+]

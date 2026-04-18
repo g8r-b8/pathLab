@@ -1,0 +1,5887 @@
+[
+  {
+    "source": "faculty::Baruch::Andrew Lesniewski",
+    "target": "school::Baruch",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Baruch::Dan Stefanica",
+    "target": "school::Baruch",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Baruch::David Zhang",
+    "target": "school::Baruch",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Baruch::Douglas Howard",
+    "target": "school::Baruch",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Baruch::Elena Kosygina",
+    "target": "school::Baruch",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Baruch::Giulio Trigila",
+    "target": "school::Baruch",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Baruch::Gordon Ritter",
+    "target": "school::Baruch",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Baruch::Ivan Matic",
+    "target": "school::Baruch",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Baruch::Jim Gatheral",
+    "target": "school::Baruch",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Baruch::Misha Boroditsky",
+    "target": "school::Baruch",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Baruch::Rados Radoicic",
+    "target": "school::Baruch",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Baruch::Tai-Ho Wang",
+    "target": "school::Baruch",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Baruch::Terrence F. Martell",
+    "target": "school::Baruch",
+    "weight": 21
+  },
+  {
+    "source": "faculty::Berkeley::Adam Yala",
+    "target": "school::Berkeley",
+    "weight": 21
+  },
+  {
+    "source": "faculty::Berkeley::Aditi Krishnapriyan",
+    "target": "school::Berkeley",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Berkeley::Aditya Parameswaran",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Ahmed Alaa",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Alan J. Smith",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Alane Suhr",
+    "target": "school::Berkeley",
+    "weight": 12
+  },
+  {
+    "source": "faculty::Berkeley::Alexandre Bayen",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Alexei (Alyosha) Efros",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Ali Ghodsi",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Alistair Sinclair",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Allon Wagner",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Alvin Cheung",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Amy Pavel",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Anant Sahai",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Anca Dragan",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Angjoo Kanazawa",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Anthony D. Joseph",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Armando Fox",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Avishay Tal",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Babak Ayazifar",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Benjamin Recht",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Bernd Sturmfels",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Bin Yu",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Amir Dembo",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Andrea Montanari",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Art B. Owen",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Balasubramanian Narasimhan",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Benjamin Nachman",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Bradley Efron",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Barbara Engelhardt",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::David Donoho",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::David O. Siegmund",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Dominik Rothenh\u00e4usler",
+    "target": "school::Stanford",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Stanford::Chiara Sabatti",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Dennis Sun",
+    "target": "school::Stanford",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Stanford::Emily B. Fox",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Emmanuel J. Cand\u00e8s",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Guenther Walther",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Iain Johnstone",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Jacqueline Meulman",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Jerome H. Friedman",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Stanford::Hua Tang",
+    "target": "school::Stanford",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Brian A. Barsky",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Brian Harvey",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Christian Borgs",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Christopher Fletcher",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Christos Papadimitriou",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Claire Tomlin",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Costas J. Spanos",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Dan Garcia",
+    "target": "school::Berkeley",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Berkeley::Daniel Klein",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::David A. Patterson",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::David Bamman",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::David E. Culler",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::David Wagner",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Dawn Song",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Domenico Ferrari",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Emma Pierson",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Edward A. Lee",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Eric Paulos",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Hany Farid",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Henry Corrigan-Gibbs",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Ion Stoica",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Irene Chen",
+    "target": "school::Berkeley",
+    "weight": 21
+  },
+  {
+    "source": "faculty::Berkeley::Jack Gallant",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jacob Steinhardt",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jaijeet Roychowdhury",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::James Demmel",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::James O'Brien",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jean Walrand",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jason Lee",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jelani Nelson",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jennifer Chayes",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jennifer Listgarten",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jerome A. Feldman",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jiantao Jiao",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jitendra Malik",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::John D. Kubiatowicz",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::John DeNero",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::John F. Canny",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::John Wawrzynek",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::John Wright",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jonathan Shewchuk",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Jonathan Stray",
+    "target": "school::Berkeley",
+    "weight": 12
+  },
+  {
+    "source": "faculty::Berkeley::Joseph Gonzalez",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Joshua Hug",
+    "target": "school::Berkeley",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Berkeley::Joseph M. Hellerstein",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Kannan Ramchandran",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Katherine A. Yelick",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Kay Ousterhout",
+    "target": "school::Berkeley",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Berkeley::Ken Goldberg",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Koushik Sen",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Kristofer Pister",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Kurt Keutzer",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Laurent El Ghaoui",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Laura Waller",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Lawrence A. Rowe",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Lijie Chen",
+    "target": "school::Berkeley",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Berkeley::Lisa Yan",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Manuel Blum",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Manuel Sabin",
+    "target": "school::Berkeley",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Berkeley::Max Willsey",
+    "target": "school::Berkeley",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Berkeley::Marti Hearst",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Michael Ball",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Matei Zaharia",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Michael Stonebraker",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Michael Lustig",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Michael Jordan",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Natacha Crooks",
+    "target": "school::Berkeley",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Berkeley::Narges Norouzi",
+    "target": "school::Berkeley",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Berkeley::Nika Haghtalab",
+    "target": "school::Berkeley",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Berkeley::Nilah Ioannidis",
+    "target": "school::Berkeley",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Berkeley::Paul N. Hilfinger",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Peter Bartlett",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Phillip Colella",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Pieter Abbeel",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Prabal Dutta",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Prasad Raghavendra",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Raluca Ada Popa",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Randy H. Katz",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Ren Ng",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Rishabh Iyer",
+    "target": "school::Berkeley",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Berkeley::Richard J. Fateman",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Richard M. Karp",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Ruzena Bajcsy",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Sanjam Garg",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Sanjit A. Seshia",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Sarah Chasins",
+    "target": "school::Berkeley",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Berkeley::Satish Rao",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Scott Shenker",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Sergey Levine",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Serina Chang",
+    "target": "school::Berkeley",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Berkeley::Shafi Goldwasser",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Sophia Shao",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Stella Yu",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Stuart J. Russell",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Sylvia Ratnasamy",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Susan L. Graham",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Trevor Darrell",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Umesh Vazirani",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Venkatesan Guruswami",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Vern Paxson",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::William M. Kahan",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Aaron Stevens",
+    "target": "school::Boston University",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Boston University::Aaron Mueller",
+    "target": "school::Boston University",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Boston University::Abraham Matta",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Berkeley::Yun S. Song",
+    "target": "school::Berkeley",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Adam Smith",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Alex Olshevsky",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Alexander Poremba",
+    "target": "school::Boston University",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Boston University::Alina Ene",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Allen Michel",
+    "target": "school::Boston University",
+    "weight": 21
+  },
+  {
+    "source": "faculty::Boston University::Allison \u00a0 McDonald",
+    "target": "school::Boston University",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Boston University::Andrea Vedolin",
+    "target": "school::Boston University",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Boston University::Andrew Lyasoff",
+    "target": "school::Boston University",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Boston University::Alley Stoughton",
+    "target": "school::Boston University",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Boston University::Ankush Das",
+    "target": "school::Boston University",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Boston University::Andrew Wood",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Ari Trachtenberg",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Ashok Cutkosky",
+    "target": "school::Boston University",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Boston University::Assaf Kfoury",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Ayse Coskun",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Azer Bestavros",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Bin Shi",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Brian Kulis",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Bryan Plummer",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Charalampos Tsourakakis",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Chang Xiao",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Daniel Silver",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::David Starobinski",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::David Sullivan",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Deepti Ghadiyaram",
+    "target": "school::Boston University",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Boston University::Derry Wijaya",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Dirk Hackbarth",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Dora Erdos",
+    "target": "school::Boston University",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Boston University::Emily Whiting",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Eran Tromer",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Eric Jacquier",
+    "target": "school::Boston University",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Boston University::Eshed Ohn-Bar",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Evimaria Terzi",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Fernando Zapatero",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Fan Yang",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Gary Benson",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::George Kollios",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Georgios Zervas",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Gianluca Stringhini",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Hongwei Xi",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Israel Shaked",
+    "target": "school::Boston University",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Boston University::James Welch",
+    "target": "school::Boston University",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Boston University::Hao Xing",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Jerome Detemple",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::John Byers",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Jeffrey Davis",
+    "target": "school::Boston University",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Boston University::John Liagouris",
+    "target": "school::Boston University",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Boston University::Jonathan Appavoo",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Jonathan Huggins",
+    "target": "school::Boston University",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Boston University::Kira Goldner",
+    "target": "school::Boston University",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Boston University::Jun Fan",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Kate Saenko",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Krzysztof Onak",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Leonid Levin",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Leonid Reyzin",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Leyla Han",
+    "target": "school::Boston University",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Boston University::Lucy White",
+    "target": "school::Boston University",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Boston University::Levon Goukasian",
+    "target": "school::Boston University",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Boston University::Leonidas Kontothanassis",
+    "target": "school::Boston University",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Boston University::Manos Athanassoulis",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Manuel Egele",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Marcel Rindisbacher",
+    "target": "school::Boston University",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Boston University::Marco Gaboardi",
+    "target": "school::Boston University",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Boston University::Margrit Betke",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Mark Bun",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Mark Crovella",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Max Reppen",
+    "target": "school::Boston University",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Boston University::Mark Williams",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Maxime Sauzet",
+    "target": "school::Boston University",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Boston University::Mayank Varia",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Mohamad Kassab",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Min Kim",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Najoung Kim",
+    "target": "school::Boston University",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Boston University::Nalin Kulatilaka",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Nathan Klein",
+    "target": "school::Boston University",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Boston University::Orran Krieger",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Peter Gacs",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Prakash Ishwar",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Philip (Dazhen) Sun",
+    "target": "school::Boston University",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Boston University::Ran Canetti",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Renato Mancuso",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Sabrina Neuman",
+    "target": "school::Boston University",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Boston University::Sang (\u201cPeter\u201d) Chin",
+    "target": "school::Boston University",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Boston University::Scott Robertson",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Sharon Goldberg",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Simon Kasif",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Sofya Raskhodnikova",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Steve Homer",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Stan Sclaroff",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Steven Kou",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Tiago Januario",
+    "target": "school::Boston University",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Boston University::Vasiliki Kalavri",
+    "target": "school::Boston University",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Boston University::Venkatesh Saligrama",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Wayne Snyder",
+    "target": "school::Boston University",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Boston University::Vijaya Kolachalama",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Wenchao Li",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::William Woo",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Boston University::Zvi Bodie",
+    "target": "school::Boston University",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Adriana Schulz",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Alper Ahmetoglu",
+    "target": "school::Brown",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Brown::Akshay Narayan",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Amy R Greenwald",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Andries van Dam",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Barbara J. Meier",
+    "target": "school::Brown",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Brown::Alan M Usas",
+    "target": "school::Brown",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Brown::Anna A Lysyanskaya",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Bernardo Palazzi",
+    "target": "school::Brown",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Brown::Chen Sun",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Diana Freed",
+    "target": "school::Brown",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Brown::David H. Laidlaw",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Eli Upfal",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Ellie Pavlick",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Ellis Hershkowitz",
+    "target": "school::Brown",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Brown::Franco Preparata",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Harini Suresh",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::George D Konidaris",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Ian Gonsher",
+    "target": "school::Brown",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Brown::Jake Russin",
+    "target": "school::Brown",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Brown::Jeff Huang",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::John E Savage",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::John F Hughes",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Karianne Bergen",
+    "target": "school::Brown",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Brown::Kathi Fisler",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Lorenzo De Stefani",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Malte Schwarzkopf",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Matteo Riondato",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Maurice P Herlihy",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Milda Zizyte",
+    "target": "school::Brown",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Brown::Michael L. Littman",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Nikos Triandopoulos",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Nikos Vasilakis",
+    "target": "school::Brown",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Brown::Nora Ayanian",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Pedro F Felzenszwalb",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Peihan Miao",
+    "target": "school::Brown",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Brown::Philip Klein",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::R. Iris Bahar",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Randall Balestriero",
+    "target": "school::Brown",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Brown::Ritambhara Singh",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Robert Y. Lewis",
+    "target": "school::Brown",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Brown::Roberto Tamassia",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Serena Booth",
+    "target": "school::Brown",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Brown::Serdar Kadioglu",
+    "target": "school::Brown",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Brown::Sherief Reda",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Shivam Vats",
+    "target": "school::Brown",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Brown::Shriram Krishnamurthi",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Srinath Sridhar",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Sorin Istrail",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Sohini Ramachandran",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Stefanie A Tellex",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Steven P Reiss",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Stephen Bach",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Suresh Venkatasubramanian",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Thomas L Dean",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Thomas W Doeppner",
+    "target": "school::Brown",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Brown::Thomas R Serre",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Tim Nelson",
+    "target": "school::Brown",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Brown::Ugur Cetintemel",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Vasileios Kemerlis",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Will Crichton",
+    "target": "school::Brown",
+    "weight": 6
+  },
+  {
+    "source": "faculty::CMU::Aayush Jain",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Akshitha Sriraman",
+    "target": "school::CMU",
+    "weight": 13
+  },
+  {
+    "source": "faculty::CMU::Aditi Raghunathan",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Brown::Yu Cheng",
+    "target": "school::Brown",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Alan Frieze",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Alex Reinhart",
+    "target": "school::CMU",
+    "weight": 15
+  },
+  {
+    "source": "faculty::CMU::Anil Ada",
+    "target": "school::CMU",
+    "weight": 4
+  },
+  {
+    "source": "faculty::CMU::Andrew Pavlo",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Anne Kohlbrenner",
+    "target": "school::CMU",
+    "weight": 1
+  },
+  {
+    "source": "faculty::CMU::Anupam Gupta",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Aviral Kumar",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Arun Kumar Kuchibhotla",
+    "target": "school::CMU",
+    "weight": 11
+  },
+  {
+    "source": "faculty::CMU::Brandon Lucia",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Brian Railing",
+    "target": "school::CMU",
+    "weight": 4
+  },
+  {
+    "source": "faculty::CMU::Can Kultur",
+    "target": "school::CMU",
+    "weight": 2
+  },
+  {
+    "source": "faculty::CMU::Bryan Parno",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Chad Schafer",
+    "target": "school::CMU",
+    "weight": 20
+  },
+  {
+    "source": "faculty::CMU::Chester Spatt",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Chris Donahue",
+    "target": "school::CMU",
+    "weight": 22
+  },
+  {
+    "source": "faculty::CMU::Christopher Bogart",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Christos Faloutsos",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Christos Kapoutsis",
+    "target": "school::CMU",
+    "weight": 11
+  },
+  {
+    "source": "faculty::CMU::Dana Scott",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Daniel Anderson",
+    "target": "school::CMU",
+    "weight": 13
+  },
+  {
+    "source": "faculty::CMU::Daniel Berger",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::David Andersen",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::David Kosbie",
+    "target": "school::CMU",
+    "weight": 7
+  },
+  {
+    "source": "faculty::CMU::David Brumley",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::David Garlan",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::David Touretzky",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::David O'Hallaron",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Dimitrios Skarlatos",
+    "target": "school::CMU",
+    "weight": 18
+  },
+  {
+    "source": "faculty::CMU::David Woodruff",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Dmitry Kramkov",
+    "target": "school::CMU",
+    "weight": 20
+  },
+  {
+    "source": "faculty::CMU::Duane Seppi",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Farnam Jahanian",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Eric Xing",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Fatma Kilinc-Karzan",
+    "target": "school::CMU",
+    "weight": 13
+  },
+  {
+    "source": "faculty::CMU::Feras Saad",
+    "target": "school::CMU",
+    "weight": 5
+  },
+  {
+    "source": "faculty::CMU::Franceska Xhakaj",
+    "target": "school::CMU",
+    "weight": 9
+  },
+  {
+    "source": "faculty::CMU::Frank Pfenning",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Garth Gibson",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::George Amvrosiadis",
+    "target": "school::CMU",
+    "weight": 13
+  },
+  {
+    "source": "faculty::CMU::Gary Miller",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Giselle Reis",
+    "target": "school::CMU",
+    "weight": 11
+  },
+  {
+    "source": "faculty::CMU::Gianni Di Caro",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Golan Levin",
+    "target": "school::CMU",
+    "weight": 10
+  },
+  {
+    "source": "faculty::CMU::Giulia Fanti",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Gregory Ganger",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Guy Blelloch",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Henry DeYoung",
+    "target": "school::CMU",
+    "weight": 9
+  },
+  {
+    "source": "faculty::CMU::Iliano Cervesato",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jacobo Carrasquel",
+    "target": "school::CMU",
+    "weight": 1
+  },
+  {
+    "source": "faculty::CMU::Hui Zhang",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jaromir Savelka",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jan Hoffmann",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jeannette Wing",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jason Li",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jessica Hodgins",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Javier Pe\u00f1a",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::John Mackey",
+    "target": "school::CMU",
+    "weight": 11
+  },
+  {
+    "source": "faculty::CMU::Jignesh Patel",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::John P. Lehoczky",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jonathan Aldrich",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Jun-Yan Zhu",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Justine Sherry",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Karl Crary",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Kelly Rivers",
+    "target": "school::CMU",
+    "weight": 9
+  },
+  {
+    "source": "faculty::CMU::Keenan Crane",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Khaled Harras",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Klaus Sutner",
+    "target": "school::CMU",
+    "weight": 23
+  },
+  {
+    "source": "faculty::CMU::Lars-Alexander Kuehn",
+    "target": "school::CMU",
+    "weight": 16
+  },
+  {
+    "source": "faculty::CMU::Leman Akoglu",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Mahadev Satyanarayanan",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Majd Sakr",
+    "target": "school::CMU",
+    "weight": 16
+  },
+  {
+    "source": "faculty::CMU::Limin Jia",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Manuel Blum",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Maria Balcan",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Marijn Heule",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Mark Stehlik",
+    "target": "school::CMU",
+    "weight": 7
+  },
+  {
+    "source": "faculty::CMU::Martin Larsson",
+    "target": "school::CMU",
+    "weight": 19
+  },
+  {
+    "source": "faculty::CMU::Mary Shaw",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Matt Fredrikson",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Matthew O'Toole",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Michael Kaminsky",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Meredith Grelli",
+    "target": "school::CMU",
+    "weight": 1
+  },
+  {
+    "source": "faculty::CMU::Mike McCarthy",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Minchen Li",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Mor Harchol-Balter",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Mohammad Hammoud",
+    "target": "school::CMU",
+    "weight": 1
+  },
+  {
+    "source": "faculty::CMU::Michael Taylor",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Mykhaylo Shkolnikov",
+    "target": "school::CMU",
+    "weight": 22
+  },
+  {
+    "source": "faculty::CMU::Nancy Pollard",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Nick Pretnar",
+    "target": "school::CMU",
+    "weight": 1
+  },
+  {
+    "source": "faculty::CMU::Nathan Beckmann",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Nihar Shah",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Patrick Virtue",
+    "target": "school::CMU",
+    "weight": 7
+  },
+  {
+    "source": "faculty::CMU::Phillip Gibbons",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Panos Chrysanthis",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Peter Steenkiste",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Pravesh Kothari",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Raj Reddy",
+    "target": "school::CMU",
+    "weight": 19
+  },
+  {
+    "source": "faculty::CMU::R. Ravi",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Randal Bryant",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Reid Simmons",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Richard Pattis",
+    "target": "school::CMU",
+    "weight": 12
+  },
+  {
+    "source": "faculty::CMU::Riad Wahby",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Rashmi Korlakai Vinayak",
+    "target": "school::CMU",
+    "weight": 1
+  },
+  {
+    "source": "faculty::CMU::Richard Peng",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Robert Harper",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Roger Dannenberg",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Ron Yurko",
+    "target": "school::CMU",
+    "weight": 8
+  },
+  {
+    "source": "faculty::CMU::Ruben Martins",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Russell Schwartz",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Ryan O'Donnell",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Roni Israelov",
+    "target": "school::CMU",
+    "weight": 8
+  },
+  {
+    "source": "faculty::CMU::Sergey Nadtochiy",
+    "target": "school::CMU",
+    "weight": 12
+  },
+  {
+    "source": "faculty::CMU::Seth Goldstein",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Srinivasan Seshan",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Stephanie Balzer",
+    "target": "school::CMU",
+    "weight": 11
+  },
+  {
+    "source": "faculty::CMU::Stefan Mitsch",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Stephen Brookes",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Steven Shreve",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Tai-Sing Lee",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Swarun Kumar",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Takeo Kanade",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Thomas Cortina",
+    "target": "school::CMU",
+    "weight": 8
+  },
+  {
+    "source": "faculty::CMU::Tianqi Chen",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Todd Mowry",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Tom Mitchell",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Umut Acar",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Venkatesan Guruswami",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Tuomas Sandholm",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Vincent Conitzer",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Vipul Goyal",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Virgil Gligor",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Vyas Sekar",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Weina Wang",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::William Kuszmaul",
+    "target": "school::CMU",
+    "weight": 10
+  },
+  {
+    "source": "faculty::CMU::Wenting Zheng",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Yang Liu",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Zico Kolter",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::CMU::Zeigham Khokher",
+    "target": "school::CMU",
+    "weight": 4
+  },
+  {
+    "source": "faculty::CMU::Zhihao Jia",
+    "target": "school::CMU",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Abigail Ward",
+    "target": "school::Cambridge",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cambridge::Adam Jones",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Adam Morgan",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Adil Soubki",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Adrian Kent",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Airat Kamaletdinov",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Ailsa Keating",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Alan Beardon",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Alan James Macfarlane",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Alexander Jenkins",
+    "target": "school::Cambridge",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Cambridge::Alexei Kovalev",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Alexandra Hancock",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Alexei Shadrin",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Alison Donna Ming",
+    "target": "school::Cambridge",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cambridge::Ali Mashayek",
+    "target": "school::Cambridge",
+    "weight": 22
+  },
+  {
+    "source": "faculty::Cambridge::Alison Wilson",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Alison Margaret Semple Sutherland",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Amanda Stagg",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Anand Srinivasan",
+    "target": "school::Cambridge",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Cambridge::Ana Isakovic",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ander Biguri",
+    "target": "school::Cambridge",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Cambridge::Andras Zsak",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Andrew Thomason",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Andrew Zhou",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Angelica Aviles Rivero",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Anneli Aitta",
+    "target": "school::Cambridge",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Cambridge::Anne Christine Davis",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Arieh Iserles",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Arthur Gibson",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Aron Wall",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Bela Bollobas",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Bal\u00e1zs N\u00e9meth",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ben Allanach",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ben Simons",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Benedict Randall Shaw",
+    "target": "school::Cambridge",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Cambridge::Benedikt Loewe",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Benjamin Beri",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Bethan Wynne-Cattanach",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Benjamin Bedert",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Bjarne Bergh",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Blake Sherwin",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Bogdan Roman",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::Bowei Zhang",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Carmen Embil Villagra",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Carola Bibiane Sch\u00f6nlieb",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Boris Groisman",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::MIT::Adam Belay",
+    "target": "school::MIT",
+    "weight": 14
+  },
+  {
+    "source": "faculty::MIT::Adam Chlipala",
+    "target": "school::MIT",
+    "weight": 25
+  },
+  {
+    "source": "faculty::MIT::Adrien Verdelhan",
+    "target": "school::MIT",
+    "weight": 25
+  },
+  {
+    "source": "faculty::MIT::Aleksander M\u0105dry",
+    "target": "school::MIT",
+    "weight": 25
+  },
+  {
+    "source": "faculty::MIT::Alan Oppenheim",
+    "target": "school::MIT",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Chris Moore",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Chris Rogers",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Carolin Kohl",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Chris Brookes",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Christina Runkel",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Christopher Thomas",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ciara Dangerfield",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Claude Warnick",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Clement Mouhot",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Dami\u00e1n Pital\u00faa-Garcia",
+    "target": "school::Cambridge",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Cambridge::Claudio Fanconi",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::Daniel Naylor",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::David Abrahams",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::David Hosking",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Daria Frank",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::David Spiegelhalter",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Daniel Baeumer",
+    "target": "school::Cambridge",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cambridge::David Wilson",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Davide Murari",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::David Skinner",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::David Tong",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Diksha Jain",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Dhruv Ranganathan",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Dennis Barden",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Daniela Cors Agullo",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::Douglas Gough",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Douglas Barnes",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Dominique Maldague",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Edriss S. Titi",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Duncan Robin Hewitt",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Elizabeth Tan",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Enrico Pajer",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Evgeny Saveliev",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Emmanuel Kammerer",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Fan Zhang",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Fatemeh Rezaee",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Fernando Quevedo",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Fiona McCarthy",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Filippo De Luca",
+    "target": "school::Cambridge",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Cambridge::Francesco Fournier Facio",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Frank Verstraete",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Frank Kelly",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Gareth Wilkes",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Gabriel Paternain",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ga\u00ebl Kemp",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Geoffrey Grimmett",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Frederik Ravn Klausen",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Gary Gibbons",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::George Fortune",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Grigalius Taujanskas",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Giulio Del Zanna",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Gos Micklem",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Giorgio Facelli",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Gordon Ogilvie",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Hamza Fawzi",
+    "target": "school::Cambridge",
+    "weight": 21
+  },
+  {
+    "source": "faculty::Cambridge::Henry Bradford",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Harvey Reall",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Helen Elizabeth Mason",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Henry Wilton",
+    "target": "school::Cambridge",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Cambridge::Holly Krieger",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Hugh Osborn",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ian Grojnowski",
+    "target": "school::Cambridge",
+    "weight": 12
+  },
+  {
+    "source": "faculty::Cambridge::Ian Drummond",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Imre Leader",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ioannis Kontoyiannis",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Iman Toghraei",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Ioanna Kourkoulou",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Irene Abril Cabezas",
+    "target": "school::Cambridge",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Cambridge::Ivan Smith",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Jack Thorne",
+    "target": "school::Cambridge",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Cambridge::Jack Button",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Jago Strong-Wright",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Jacob Loader",
+    "target": "school::Cambridge",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Cambridge::James Norris",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Jason Miller",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Jane Chui",
+    "target": "school::Cambridge",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Cambridge::Jerome Neufeld",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Jimin Li",
+    "target": "school::Cambridge",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Cambridge::Joel Hochstetter",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::John Aston",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Papaloizou",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Taylor",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Raymond Willis",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Thompson",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Peter Milton",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Ryan Taylor",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Toland",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::John Ronald Lister",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::Jonathan Evans",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Joni Teravainen",
+    "target": "school::Cambridge",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cambridge::Joseph Enea Davighi",
+    "target": "school::Cambridge",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Cambridge::Joy Cheng",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Julia Wolf",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Julian Sahasrabudhe",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Juliana Kwan",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Jun Liu",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Julian Ransford",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Kaisey Mandel",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Kasia Warburton",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Khoi Le Nguyen Nguyen",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Keith Carne",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Laurens Lootens",
+    "target": "school::Cambridge",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Cambridge::Laura Cimoli",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Lipei Zhang",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Loren E Held",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Lorenzo Gavassino",
+    "target": "school::Cambridge",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Cambridge::Louis Legrand",
+    "target": "school::Cambridge",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Cambridge::Maciej Dunajski",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Marcelo Campos",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Maria Ubiali",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Malcolm John Perry",
+    "target": "school::Cambridge",
+    "weight": 12
+  },
+  {
+    "source": "faculty::Cambridge::Marcos Rodrigues",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Maria Ivan",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Marika Niihori",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::Marine De Clerck",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::Mariam Khayretdinova",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Mark Gross",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Mark Hallworth",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Mark Spivack",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Martin Hyland",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Marnie Smith",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Mary Chriselda Antony Oliver",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Marvin Syed",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Matthew J. Blacker",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Matt Smith",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Matthew Nethercote",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Max Zhu",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Mazi Jalaal",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Max Ruiz-Luyten",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Michael Green",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Michael Roberts",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Michael Edgeworth McIntyre",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Mihaela van der Schaar",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Michael Richard Edward Proctor",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Mihalis Dafermos",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Miles Cranmer",
+    "target": "school::Cambridge",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Cambridge::Ming Yang",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Moshe Eliasof",
+    "target": "school::Cambridge",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Cambridge::Nabeel Ahmed",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Natalia Berloff",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Niall MacCrann",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Neshan Wickramasekera",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Nicholas Dorey",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Nicole Shibley",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Nilanjana Datta",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Nigel Peake",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Noah Grodzinski",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Orsola Rath Spivack",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Oliver O'Brien",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Oscar Randal-Williams",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Nina Elmer",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Pan Zhao",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Parley Ruogu Yang",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Patrick Robert Thomas",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Paul Linden",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Paul Russell",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Perla Sousi",
+    "target": "school::Cambridge",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Cambridge::Peter Johnstone",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Peter D'Eath",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Peter O'Donnell",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Peter Howard Haynes",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Peter Varju",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Peter Landshoff",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Peter Wadhams",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Petra Klepac",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Pierre Raphael",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Pierre-Francois Rodriguez",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Philip Dawid",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Po Tsai",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Po-Ling Loh",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Pritthijit Nath",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Qiuyu Lian",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Qingyuan Zhao",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Prasun Dhang",
+    "target": "school::Cambridge",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Cambridge::Quentin Kriaa",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Priscilla Canizares",
+    "target": "school::Cambridge",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Cambridge::Rachel Camina",
+    "target": "school::Cambridge",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cambridge::Rachel Thomas",
+    "target": "school::Cambridge",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Cambridge::Rajen Shah",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Rajesh Bhagat",
+    "target": "school::Cambridge",
+    "weight": 12
+  },
+  {
+    "source": "faculty::Cambridge::Richard Jozsa",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Richard Nickl",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Rich Kerswell",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Richard Weber",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Richard, Zhipeng Wang",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Rita Teixeira da Costa",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Richard Samworth",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Robert Cantwell",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Robin Stoll",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Robert Hunt",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Robert Davis",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Robert Rouse",
+    "target": "school::Cambridge",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Cambridge::Robert Jack",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Roman Rafikov",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ross Lawther",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Ryan Alweiss",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Samuel Fedida",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Sarah Gleghorn",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Sean Hartnoll",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Sergio Bacallado",
+    "target": "school::Cambridge",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Cambridge::Seppe Staelens",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Siddharth Ghosh",
+    "target": "school::Cambridge",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cambridge::Siddarth Menon",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Simon Driscoll",
+    "target": "school::Cambridge",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Cambridge::Simon Wadsley",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Simon Tavar\u00e9",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Simone Castagno",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Sophia Demoulini",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Sourav Sarkar",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Stav Zalel",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Steph H\u00f6hn",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Stuart Martin",
+    "target": "school::Cambridge",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cambridge::Stuart Bruce Dalziel",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Stephen John Cowley",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Stephen John Eglen",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Sungkyung Kang",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Sven Krippendorf",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Tennison Liu",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Sumit Birwa",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Susan Pitts",
+    "target": "school::Cambridge",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Cambridge::Theo Lewy",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Thomas Colas",
+    "target": "school::Cambridge",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cambridge::Thomas Jannaud",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Thomas Pouplin",
+    "target": "school::Cambridge",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Cambridge::Thomas Connor",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Terry (Dekun) Song",
+    "target": "school::Cambridge",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Cambridge::Timothy Moy",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Timothy John Pedley",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Ulrich Sperhake",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Tom Fisher",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Valentinian Lungu",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Varun Jog",
+    "target": "school::Cambridge",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Cambridge::Valentina Schutze",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Wendelin Werner",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::William Cohen",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::William Lee",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Vincenzo Di Bartolo",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::William Boyce",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cambridge::Xi Tong",
+    "target": "school::Cambridge",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cambridge::Yang Li",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Yi Tian",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Yi Gu",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Yuan Huang",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Yuchen Ma",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Yurii Suhov",
+    "target": "school::Cambridge",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cambridge::Zakhar Shumaylov",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Zhao Wang",
+    "target": "school::Cambridge",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cambridge::Zhixuan Liu",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Zihan Yan",
+    "target": "school::Cambridge",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cambridge::Zoe Wyatt",
+    "target": "school::Cambridge",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Cambridge::Zhipu Zhao",
+    "target": "school::Cambridge",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Columbia::Alexei Chekhlov",
+    "target": "school::Columbia",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Columbia::Alman, Josh",
+    "target": "school::Columbia",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Columbia::Amal Moussa",
+    "target": "school::Columbia",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Columbia::Alberto Gonzalez Sanz",
+    "target": "school::Columbia",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Columbia::Bareinboim, Elias",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Andoni, Alexandr",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Bartusek, James",
+    "target": "school::Columbia",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Columbia::Bauer, Daniel",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Belhumeur, Peter N",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Blaer, Paul S",
+    "target": "school::Columbia",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Columbia::Blei, David",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Blumberg, Andrew",
+    "target": "school::Columbia",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Columbia::Carloni, Luca",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Chaintreau, Augustin",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Cannon, Adam H",
+    "target": "school::Columbia",
+    "weight": 4
+  },
+  {
+    "source": "faculty::Columbia::Bryan Liang",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Chang, Shih-Fu",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Chen, Xi",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Chilton, Lydia B",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Dear, Tony",
+    "target": "school::Columbia",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Columbia::Edwards, Stephen A.",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Feiner, Steven K",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Franz Rembart",
+    "target": "school::Columbia",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Columbia::David X. Li",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Drinea, Eleni",
+    "target": "school::Columbia",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Columbia::Geambasu, Roxana",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Gordon Ritter",
+    "target": "school::Columbia",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Columbia::Eric Yeh",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Gu, Ronghui",
+    "target": "school::Columbia",
+    "weight": 23
+  },
+  {
+    "source": "faculty::Columbia::Gravano, Luis",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Harvey J. Stein",
+    "target": "school::Columbia",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Columbia::Hirschberg, Julia B.",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Hsu, Daniel J",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Ioannis Karatzas",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Jaehyuk Choi",
+    "target": "school::Columbia",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Columbia::Jana, Suman",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Iordan Slavov",
+    "target": "school::Columbia",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Columbia::Ka Yi Ng",
+    "target": "school::Columbia",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Columbia::Kaffes, Kostis",
+    "target": "school::Columbia",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Columbia::Julien guyon",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Kim, Martha A",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Knowles, David",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Li, Yunzhu",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Liu, Yining",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Luca Capriotti",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Malkin, Tal G",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Mikhail Smirnov",
+    "target": "school::Columbia",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Columbia::Kaiser, Gail E",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Lee, Jae Woo",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Misra, Vishal",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::McKeown, Kathleen",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Nieh, Jason",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Papadimitriou, Christos H",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Nayar, Shree K",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Murphy, Chris",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Pitassi, Toniann",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Ray, Baishakhi",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Roughgarden, Tim",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Rubenstein, Dan",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Salleb-Aouissi, Ansaf",
+    "target": "school::Columbia",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Columbia::Ross, Kenneth A",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Servedio, Rocco A.",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Sethumadhavan, Simha",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Smith, Brian A",
+    "target": "school::Columbia",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Columbia::Stein, Clifford",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Schulzrinne, Henning G",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Tat Sang Fung",
+    "target": "school::Columbia",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Columbia::Vapnik, Vladimir",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Stroustrup, Bjarne",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Verma, Nakul",
+    "target": "school::Columbia",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Columbia::Vondrick, Carl",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Stolfo, Salvatore J",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Wu, Eugene",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Wing, Jeannette M",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Yang, Junfeng",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Yannakakis, Mihalis",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Yisha Yao",
+    "target": "school::Columbia",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Columbia::Yu, Zhou",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Yuen, Henry",
+    "target": "school::Columbia",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Columbia::Zemel, Richard",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Zheng, Changxi",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Abe Davis",
+    "target": "school::Cornell",
+    "weight": 14
+  },
+  {
+    "source": "faculty::Columbia::Zhou, Xia",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Columbia::Zhang, Zhuo",
+    "target": "school::Columbia",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Aditya Vashistha",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::A. Kevin Tang",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Adrian Sampson",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Aaron Wagner",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Alex Conway",
+    "target": "school::Cornell",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Cornell::Alex Townsend",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Allison Koenecke",
+    "target": "school::Cornell",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Cornell::Alexandra Silva",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Andrew Myers",
+    "target": "school::Cornell",
+    "weight": 21
+  },
+  {
+    "source": "faculty::Cornell::Andrew Owens",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Angelina Wang",
+    "target": "school::Cornell",
+    "weight": 22
+  },
+  {
+    "source": "faculty::Cornell::Andrew Chin",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Angelique Taylor",
+    "target": "school::Cornell",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cornell::Anke van Zuylen",
+    "target": "school::Cornell",
+    "weight": 22
+  },
+  {
+    "source": "faculty::Cornell::Anil Damle",
+    "target": "school::Cornell",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Cornell::Anil Nerode",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Ari Juels",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Bart Selman",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Carla Gomes",
+    "target": "school::Cornell",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Cornell::Bharath Hariharan",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Cheng Zhang",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Charles F. Van Loan",
+    "target": "school::Cornell",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Cornell::Claire Cardie",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Daniel Lee",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::David Bindel",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Cristian Danescu-Niculescu-Mizil",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Christopher De Sa",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Christina Lee Yu",
+    "target": "school::Cornell",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cornell::Christopher Batten",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::David Gries",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::David S. Matteson",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Dexter Kozen",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::David Mimno",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Deborah Estrin",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::David Shmoys",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::David Williamson",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Emaad Manzoor",
+    "target": "school::Cornell",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cornell::Fei Wang",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Eshan Chattopadhyay",
+    "target": "school::Cornell",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Cornell::Donald Greenberg",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Fengqi You",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Florentina Bunea",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Fred B. Schneider",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Fran\u00e7ois Guimbreti\u00e8re",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Giulia Guidi",
+    "target": "school::Cornell",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Cornell::Graeme Bailey",
+    "target": "school::Cornell",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cornell::Edward Tom",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Francesca Parise",
+    "target": "school::Cornell",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Cornell::Greg Morrisett",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Guy Hoffman",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Hadar Averbuch-Elor",
+    "target": "school::Cornell",
+    "weight": 16
+  },
+  {
+    "source": "faculty::Cornell::Hadas Kress-Gazit",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Haiyuan Yu",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Hakim Weatherspoon",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Haym Hirsh",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Immanuel Trummer",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Jayadev Acharya",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Jennifer J. Sun",
+    "target": "school::Cornell",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Cornell::John Thickstun",
+    "target": "school::Cornell",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cornell::Jon Kleinberg",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::John Hopcroft",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Justin Hsu",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::K.-Y. Daisy Fan",
+    "target": "school::Cornell",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Cornell::Karthik Sridharan",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Joseph Halpern",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Kavita Bala",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Ken Birman",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Kevin Ellis",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Kristina Monakhova",
+    "target": "school::Cornell",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Cornell::Kirstin Petersen",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Kuan Fang",
+    "target": "school::Cornell",
+    "weight": 22
+  },
+  {
+    "source": "faculty::Cornell::Kyra Gan",
+    "target": "school::Cornell",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Cornell::Lillian Lee",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Liron Cohen",
+    "target": "school::Cornell",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Cornell::Mae Milano",
+    "target": "school::Cornell",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Cornell::Lorenzo Alvisi",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Marcos L\u00f3pez de Prado",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Mark Campbell",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Leah Perlmutter",
+    "target": "school::Cornell",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cornell::Malte F. Jung",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Marten van Schijndel",
+    "target": "school::Cornell",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Cornell::Matthew Eichhorn",
+    "target": "school::Cornell",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Cornell::Michael Kim",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Mark Wilde",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Mert Sabuncu",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Michael Clarkson",
+    "target": "school::Cornell",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Cornell::Nate Foster",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Nathan Kallus",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Mohamed Abdelfattah",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Nicholas Spooner",
+    "target": "school::Cornell",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Cornell::Nicola Dell",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Nikhil Garg",
+    "target": "school::Cornell",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cornell::Noah Stephens-Davidowitz",
+    "target": "school::Cornell",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Cornell::Preston Culbertson",
+    "target": "school::Cornell",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Cornell::Phoebe Sengers",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Qian Yang",
+    "target": "school::Cornell",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Cornell::Noah Snavely",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Raaz Dwivedi",
+    "target": "school::Cornell",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cornell::Owolabi Legunsen",
+    "target": "school::Cornell",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Cornell::Rachee Singh",
+    "target": "school::Cornell",
+    "weight": 10
+  },
+  {
+    "source": "faculty::Cornell::Rachit Agarwal",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Rafael Pass",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Rajalakshmi Nandakumar",
+    "target": "school::Cornell",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Cornell::Ramin Zabih",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Robbert van Renesse",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Robert Kleinberg",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Saikat Dutta",
+    "target": "school::Cornell",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Cornell::Sainyam Galhotra",
+    "target": "school::Cornell",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Cornell::Sanjiban Choudhury",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Robert Constable",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Sasha Stoikov",
+    "target": "school::Cornell",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Cornell::Shiri Azenkot",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Siddhartha Banerjee",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Sarah Dean",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Steve Marschner",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Tanya Goyal",
+    "target": "school::Cornell",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Cornell::Tapomayukh Bhattacharjee",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Tanzeem Choudhury",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Thijs Roumen",
+    "target": "school::Cornell",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Cornell::Sorin Lerner",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Thorsten Joachims",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Tim Teitelbaum",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Udit Gupta",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Volodymyr Kuleshov",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Walker White",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Vitaly Shmatikov",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Wen Sun",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Wendy Ju",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Wei-Chiu Ma",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Yiyi Zhang",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Yoav Artzi",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Zhiru Zhang",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Cornell::Ziv Goldfeld",
+    "target": "school::Cornell",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Cornell::\u00c9va Tardos",
+    "target": "school::Cornell",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Alexander Volfovsky",
+    "target": "school::Duke",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Cornell::William Arms",
+    "target": "school::Cornell",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Duke::Alexandre Belloni",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Alexander Fisher",
+    "target": "school::Duke",
+    "weight": 8
+  },
+  {
+    "source": "faculty::Duke::Amy H Herring",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Anqi Zhao",
+    "target": "school::Duke",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Duke::Anru Zhang",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Colin Rundel",
+    "target": "school::Duke",
+    "weight": 12
+  },
+  {
+    "source": "faculty::Duke::David L. Banks",
+    "target": "school::Duke",
+    "weight": 9
+  },
+  {
+    "source": "faculty::Duke::David B. Dunson",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Cynthia D. Rudin",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Fan Li",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Filippo Ascolani",
+    "target": "school::Duke",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Duke::Galen Reeves",
+    "target": "school::Duke",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Duke::James S. Clark",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Edwin Severin Iversen",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Jerome P. Reiter",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Jonathan Christopher Mattingly",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Maria Tackett",
+    "target": "school::Duke",
+    "weight": 3
+  },
+  {
+    "source": "faculty::Duke::Lin Lin",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Omar Melikechi",
+    "target": "school::Duke",
+    "weight": 1
+  },
+  {
+    "source": "faculty::Duke::Scott C. Schmidler",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Mine Cetinkaya-Rundel",
+    "target": "school::Duke",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Duke::Simon Mak",
+    "target": "school::Duke",
+    "weight": 22
+  },
+  {
+    "source": "faculty::Duke::Xiuyuan Cheng",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Rebecca Carter Steorts",
+    "target": "school::Duke",
+    "weight": 19
+  },
+  {
+    "source": "faculty::Duke::Peter David Hoff",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Duke::Yue Jiang",
+    "target": "school::Duke",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Alain-Sol Sznitman",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Alessandra Iozzi",
+    "target": "school::ETH Zurich",
+    "weight": 24
+  },
+  {
+    "source": "faculty::ETH Zurich::Alessio Figalli",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Alois Gisler",
+    "target": "school::ETH Zurich",
+    "weight": 11
+  },
+  {
+    "source": "faculty::ETH Zurich::Antonio Marini",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Beatrice Acciaio",
+    "target": "school::ETH Zurich",
+    "weight": 14
+  },
+  {
+    "source": "faculty::ETH Zurich::Benjamin Sudakov",
+    "target": "school::ETH Zurich",
+    "weight": 1
+  },
+  {
+    "source": "faculty::ETH Zurich::Christoph Schwab",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Daniel Stoffer",
+    "target": "school::ETH Zurich",
+    "weight": 12
+  },
+  {
+    "source": "faculty::ETH Zurich::Demetrios Christodoulou",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Emmanuel Kowalski",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Dylan Possama\u00ef",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Erwin Engeler",
+    "target": "school::ETH Zurich",
+    "weight": 20
+  },
+  {
+    "source": "faculty::ETH Zurich::Fabian Ziltener",
+    "target": "school::ETH Zurich",
+    "weight": 6
+  },
+  {
+    "source": "faculty::ETH Zurich::Fabio Sigrist",
+    "target": "school::ETH Zurich",
+    "weight": 9
+  },
+  {
+    "source": "faculty::ETH Zurich::Freddy Delbaen",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Georg Anegg",
+    "target": "school::ETH Zurich",
+    "weight": 1
+  },
+  {
+    "source": "faculty::ETH Zurich::Fadoua Balabdaoui",
+    "target": "school::ETH Zurich",
+    "weight": 8
+  },
+  {
+    "source": "faculty::ETH Zurich::Giovanni Felder",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Gisbert W\u00fcstholz",
+    "target": "school::ETH Zurich",
+    "weight": 22
+  },
+  {
+    "source": "faculty::ETH Zurich::Guido Mislin",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Habib Ammari",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Hans-Jakob L\u00fcthi",
+    "target": "school::ETH Zurich",
+    "weight": 14
+  },
+  {
+    "source": "faculty::ETH Zurich::Horst Kn\u00f6rrer",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Hyunju Kwon",
+    "target": "school::ETH Zurich",
+    "weight": 2
+  },
+  {
+    "source": "faculty::ETH Zurich::Hans B\u00fchlmann",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Ipsita Datta",
+    "target": "school::ETH Zurich",
+    "weight": 2
+  },
+  {
+    "source": "faculty::ETH Zurich::Irene Schl\u00f6nvogt",
+    "target": "school::ETH Zurich",
+    "weight": 3
+  },
+  {
+    "source": "faculty::ETH Zurich::Hans-Rudolf K\u00fcnsch",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Joaquim Serra",
+    "target": "school::ETH Zurich",
+    "weight": 23
+  },
+  {
+    "source": "faculty::ETH Zurich::Hanspeter Scherbel",
+    "target": "school::ETH Zurich",
+    "weight": 1
+  },
+  {
+    "source": "faculty::ETH Zurich::Jonas Peters",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Josef Teichmann",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Johanna Ziegel",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::J\u00f6rg Waldvogel",
+    "target": "school::ETH Zurich",
+    "weight": 16
+  },
+  {
+    "source": "faculty::ETH Zurich::Kaspar Nipp",
+    "target": "school::ETH Zurich",
+    "weight": 8
+  },
+  {
+    "source": "faculty::ETH Zurich::Komei Fukuda",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Lukas Lewark",
+    "target": "school::ETH Zurich",
+    "weight": 3
+  },
+  {
+    "source": "faculty::ETH Zurich::Lorenz Halbeisen",
+    "target": "school::ETH Zurich",
+    "weight": 23
+  },
+  {
+    "source": "faculty::ETH Zurich::Lukas Meier",
+    "target": "school::ETH Zurich",
+    "weight": 24
+  },
+  {
+    "source": "faculty::ETH Zurich::Manfred Einsiedler",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Marc Burger",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Markus Kalisch",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Martin M\u00e4chler",
+    "target": "school::ETH Zurich",
+    "weight": 20
+  },
+  {
+    "source": "faculty::ETH Zurich::Martin Schweizer",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Martin Gutknecht",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Maybritt Schillinger",
+    "target": "school::ETH Zurich",
+    "weight": 1
+  },
+  {
+    "source": "faculty::ETH Zurich::Michael Struwe",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Max Albert Knus",
+    "target": "school::ETH Zurich",
+    "weight": 8
+  },
+  {
+    "source": "faculty::ETH Zurich::Nicolai Meinshausen",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Meike Akveld",
+    "target": "school::ETH Zurich",
+    "weight": 2
+  },
+  {
+    "source": "faculty::ETH Zurich::Mikaela Iacobelli",
+    "target": "school::ETH Zurich",
+    "weight": 5
+  },
+  {
+    "source": "faculty::ETH Zurich::Patrick Cheridito",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Norbert Hungerb\u00fchler",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Paul Biran",
+    "target": "school::ETH Zurich",
+    "weight": 20
+  },
+  {
+    "source": "faculty::ETH Zurich::Paul Embrechts",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Rahul Pandharipande",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Ralf Hiptmair",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Rico Zenklusen",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Peter Whalley",
+    "target": "school::ETH Zurich",
+    "weight": 3
+  },
+  {
+    "source": "faculty::ETH Zurich::Robert Weismantel",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Richard Pink",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Ruedi Suter",
+    "target": "school::ETH Zurich",
+    "weight": 7
+  },
+  {
+    "source": "faculty::ETH Zurich::Samir Canning",
+    "target": "school::ETH Zurich",
+    "weight": 1
+  },
+  {
+    "source": "faculty::ETH Zurich::Roger K\u00e4ppeli",
+    "target": "school::ETH Zurich",
+    "weight": 13
+  },
+  {
+    "source": "faculty::ETH Zurich::Siddhartha Mishra",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Svitlana Mayboroda",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Sarah Zerbes",
+    "target": "school::ETH Zurich",
+    "weight": 15
+  },
+  {
+    "source": "faculty::ETH Zurich::Stefan Kuhlmann",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Tian Lan",
+    "target": "school::ETH Zurich",
+    "weight": 19
+  },
+  {
+    "source": "faculty::ETH Zurich::Sobhan Seyfaddini",
+    "target": "school::ETH Zurich",
+    "weight": 15
+  },
+  {
+    "source": "faculty::ETH Zurich::Tobias Fissler",
+    "target": "school::ETH Zurich",
+    "weight": 7
+  },
+  {
+    "source": "faculty::ETH Zurich::Urs Kirchgraber",
+    "target": "school::ETH Zurich",
+    "weight": 12
+  },
+  {
+    "source": "faculty::ETH Zurich::Tristan Rivi\u00e8re",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::Urs Lang",
+    "target": "school::ETH Zurich",
+    "weight": 22
+  },
+  {
+    "source": "faculty::ETH Zurich::Urs Stammbach",
+    "target": "school::ETH Zurich",
+    "weight": 18
+  },
+  {
+    "source": "faculty::ETH Zurich::Vincent Tassion",
+    "target": "school::ETH Zurich",
+    "weight": 18
+  },
+  {
+    "source": "faculty::ETH Zurich::Yuansi Chen",
+    "target": "school::ETH Zurich",
+    "weight": 1
+  },
+  {
+    "source": "faculty::ETH Zurich::Werner Stahel",
+    "target": "school::ETH Zurich",
+    "weight": 25
+  },
+  {
+    "source": "faculty::ETH Zurich::\u00d6zlem Imamoglu",
+    "target": "school::ETH Zurich",
+    "weight": 16
+  },
+  {
+    "source": "faculty::ETH Zurich::Wesley Petersen",
+    "target": "school::ETH Zurich",
+    "weight": 20
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Emmanuel Gobet",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Idris Kharroubi",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Gilles Pages",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Karoui Nicole El",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Lokman Abbas-Turki",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Marie-Claire Quenez",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Olivier Bardou",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Laure Elie",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 22
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Olivier Gu\u00e9ant",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Olivier Wintenberger",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 21
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Vincent Lemaire",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Ada Gavrilovska",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Ecole Polytechnique / Sorbonne::Stephane Crepey",
+    "target": "school::Ecole Polytechnique / Sorbonne",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Ahmed Saeed",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Alberto Dainotti",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Alexandra Boldyreva",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Alexey Tumanov",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Amanda Meng",
+    "target": "school::Georgia Tech",
+    "weight": 11
+  },
+  {
+    "source": "faculty::Georgia Tech::Ashutosh Dhekne",
+    "target": "school::Georgia Tech",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Georgia Tech::Calton Pu",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Cecilia Testart",
+    "target": "school::Georgia Tech",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Georgia Tech::Alexandros Daglis",
+    "target": "school::Georgia Tech",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Georgia Tech::Dana Randall",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Divya Mahajan",
+    "target": "school::Georgia Tech",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Georgia Tech::Ellen Zegura",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Anand Padmanabha Iyer",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Greg Eisenhauer",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Hyesoon Kim",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Jacob Laurel",
+    "target": "school::Georgia Tech",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Georgia Tech::Jacob Abernethy",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Jan van den Brand",
+    "target": "school::Georgia Tech",
+    "weight": 13
+  },
+  {
+    "source": "faculty::Georgia Tech::Josiah Hester",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Jun Xu",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Kexin Rong",
+    "target": "school::Georgia Tech",
+    "weight": 6
+  },
+  {
+    "source": "faculty::Georgia Tech::Kuldeep S. Meel",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Joy Arulraj",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Ling Liu",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Milos Prvulovic",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Mostafa Ammar",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Michael Specter",
+    "target": "school::Georgia Tech",
+    "weight": 7
+  },
+  {
+    "source": "faculty::Georgia Tech::Mustaque Ahamad",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Merrick Furst",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Moinuddin Qureshi",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Qirun Zhang",
+    "target": "school::Georgia Tech",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Georgia Tech::Sahil Singla",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Suguman Bansal",
+    "target": "school::Georgia Tech",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Georgia Tech::Santosh Vempala",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Santosh Pande",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Taesoo Kim",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Shamkant Navathe",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Vladimir Kolesnikov",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Umakishore Ramachandran",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Will Perkins",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Willow Ahrens",
+    "target": "school::Georgia Tech",
+    "weight": 5
+  },
+  {
+    "source": "faculty::Georgia Tech::Wenke Lee",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Yingyan (Celine) Lin",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Thomas Conte",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Vijay Ganesh",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Zongchen Chen",
+    "target": "school::Georgia Tech",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Georgia Tech::Zvi Galil",
+    "target": "school::Georgia Tech",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Georgia Tech::Zachary Bischof",
+    "target": "school::Georgia Tech",
+    "weight": 15
+  },
+  {
+    "source": "faculty::Harvard::Anurag Anshu",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Cynthia Dwork",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Barbara J. Grosz",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::David Brooks",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Finale Doshi-Velez",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Adam C. Hesterberg",
+    "target": "school::Harvard",
+    "weight": 2
+  },
+  {
+    "source": "faculty::Harvard::Eddie Kohler",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Elena Leah Glassman",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Karen Brennan",
+    "target": "school::Harvard",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Harvard::Krzysztof Z Gajos",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Nada Amin",
+    "target": "school::Harvard",
+    "weight": 24
+  },
+  {
+    "source": "faculty::Harvard::Sitan Chen",
+    "target": "school::Harvard",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Harvard::Stephanie Gil",
+    "target": "school::Harvard",
+    "weight": 17
+  },
+  {
+    "source": "faculty::Harvard::Salil P. Vadhan",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Stephen Chong",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Steven J. Gortler",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Stuart M. Shieber",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::Harvard::Yannai A. Gonczarowski",
+    "target": "school::Harvard",
+    "weight": 18
+  },
+  {
+    "source": "faculty::Harvard::Yiling Chen",
+    "target": "school::Harvard",
+    "weight": 25
+  },
+  {
+    "source": "faculty::LSE::Nithin Mannil",
+    "target": "school::LSE",
+    "weight": 1
+  },
+  {
+    "source": "faculty::LSE::Xinchen Ma",
+    "target": "school::LSE",
+    "weight": 1
+  },
+  {
+    "source": "faculty::LSE::Yuan Tian",
+    "target": "school::LSE",
+    "weight": 25
+  },
+  {
+    "source": "faculty::MIT::Amy Finkelstein",
+    "target": "school::MIT",
+    "weight": 25
+  },
+  {
+    "source": "faculty::MIT::Anant Agarwal",
+    "target": "school::MIT",
+    "weight": 25
+  }
+]

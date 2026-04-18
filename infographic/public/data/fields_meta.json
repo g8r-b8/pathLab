@@ -1,0 +1,212 @@
+{
+  "Computer Science": {
+    "color": "#4fb3ff",
+    "papers": 19426,
+    "rank": 0
+  },
+  "Mathematics": {
+    "color": "#ffa24a",
+    "papers": 6300,
+    "rank": 1
+  },
+  "Medicine": {
+    "color": "#6ec36a",
+    "papers": 3375,
+    "rank": 2
+  },
+  "Engineering": {
+    "color": "#e26868",
+    "papers": 3133,
+    "rank": 3
+  },
+  "Physics and Astronomy": {
+    "color": "#b07cff",
+    "papers": 3106,
+    "rank": 4
+  },
+  "Economics, Econometrics and Finance": {
+    "color": "#bb8566",
+    "papers": 1210,
+    "rank": 5
+  },
+  "Biochemistry, Genetics and Molecular Biology": {
+    "color": "#f08bd2",
+    "papers": 1071,
+    "rank": 6
+  },
+  "Decision Sciences": {
+    "color": "#9aa2b1",
+    "papers": 844,
+    "rank": 7
+  },
+  "Social Sciences": {
+    "color": "#d4c84a",
+    "papers": 820,
+    "rank": 8
+  },
+  "Physics": {
+    "color": "#4ecfd4",
+    "papers": 714,
+    "rank": 9
+  },
+  "Materials Science": {
+    "color": "#ff5f98",
+    "papers": 681,
+    "rank": 10
+  },
+  "Environmental Science": {
+    "color": "#78c08a",
+    "papers": 652,
+    "rank": 11
+  },
+  "Biology": {
+    "color": "#c98fff",
+    "papers": 650,
+    "rank": 12
+  },
+  "Economics": {
+    "color": "#ffcf66",
+    "papers": 530,
+    "rank": 13
+  },
+  "Chemistry": {
+    "color": "#71b8c4",
+    "papers": 515,
+    "rank": 14
+  },
+  "Earth and Planetary Sciences": {
+    "color": "#ff8a6a",
+    "papers": 507,
+    "rank": 15
+  },
+  "Psychology": {
+    "color": "#a6d66a",
+    "papers": 473,
+    "rank": 16
+  },
+  "Neuroscience": {
+    "color": "#c486c4",
+    "papers": 298,
+    "rank": 17
+  },
+  "Business, Management and Accounting": {
+    "color": "#6fa8dc",
+    "papers": 256,
+    "rank": 18
+  },
+  "Arts and Humanities": {
+    "color": "#d4b06a",
+    "papers": 205,
+    "rank": 19
+  },
+  "Agricultural and Biological Sciences": {
+    "color": "#8fc9a1",
+    "papers": 185,
+    "rank": 20
+  },
+  "Health Professions": {
+    "color": "#d68d8d",
+    "papers": 174,
+    "rank": 21
+  },
+  "Business": {
+    "color": "#9a9fb8",
+    "papers": 136,
+    "rank": 22
+  },
+  "Immunology and Microbiology": {
+    "color": "#e2c985",
+    "papers": 124,
+    "rank": 23
+  },
+  "Geology": {
+    "color": "#4fb3ff",
+    "papers": 51,
+    "rank": 24
+  },
+  "Chemical Engineering": {
+    "color": "#ffa24a",
+    "papers": 45,
+    "rank": 25
+  },
+  "Energy": {
+    "color": "#6ec36a",
+    "papers": 43,
+    "rank": 26
+  },
+  "Sociology": {
+    "color": "#e26868",
+    "papers": 40,
+    "rank": 27
+  },
+  "Geography": {
+    "color": "#b07cff",
+    "papers": 40,
+    "rank": 28
+  },
+  "Dentistry": {
+    "color": "#bb8566",
+    "papers": 38,
+    "rank": 29
+  },
+  "Nursing": {
+    "color": "#f08bd2",
+    "papers": 32,
+    "rank": 30
+  },
+  "Art": {
+    "color": "#9aa2b1",
+    "papers": 28,
+    "rank": 31
+  },
+  "Pharmacology, Toxicology and Pharmaceutics": {
+    "color": "#d4c84a",
+    "papers": 27,
+    "rank": 32
+  },
+  "History": {
+    "color": "#4ecfd4",
+    "papers": 27,
+    "rank": 33
+  },
+  "Political Science": {
+    "color": "#ff5f98",
+    "papers": 26,
+    "rank": 34
+  },
+  "Philosophy": {
+    "color": "#78c08a",
+    "papers": 18,
+    "rank": 35
+  },
+  "Education": {
+    "color": "#c98fff",
+    "papers": 8,
+    "rank": 36
+  },
+  "Veterinary": {
+    "color": "#ffcf66",
+    "papers": 5,
+    "rank": 37
+  },
+  "Linguistics": {
+    "color": "#71b8c4",
+    "papers": 3,
+    "rank": 38
+  },
+  "Agricultural and Food Sciences": {
+    "color": "#ff8a6a",
+    "papers": 3,
+    "rank": 39
+  },
+  "Law": {
+    "color": "#a6d66a",
+    "papers": 1,
+    "rank": 40
+  },
+  "_unknown": {
+    "color": "#555c6a",
+    "papers": 0,
+    "rank": -1
+  }
+}

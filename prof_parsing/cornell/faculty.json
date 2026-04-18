@@ -1,0 +1,938 @@
+[
+  {
+    "name": "Mohamed Abdelfattah",
+    "title": "Assistant Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:mohamed@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Jayadev Acharya",
+    "title": "Assistant Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:acharya@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Rachit Agarwal",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/rachit-agarwal",
+    "program": "CS"
+  },
+  {
+    "name": "Lorenzo Alvisi",
+    "title": "Tisch University Professor of Computer Science Chair of the Department of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/lorenzo-alvisi",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew Appel",
+    "title": "Visiting Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/andrew-w-appel",
+    "program": "CS"
+  },
+  {
+    "name": "William Arms",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/william-arms",
+    "program": "CS"
+  },
+  {
+    "name": "Yoav Artzi",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/yoav-artzi",
+    "program": "CS"
+  },
+  {
+    "name": "Hadar Averbuch-Elor",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/hadar-averbuch-elor",
+    "program": "CS"
+  },
+  {
+    "name": "Shiri Azenkot",
+    "title": "Associate Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/shiri-azenkot",
+    "program": "CS"
+  },
+  {
+    "name": "Graeme Bailey",
+    "title": "Adjunct Professor of Computer Science",
+    "profile_url": "mailto:bailey@cs.cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Kavita Bala",
+    "title": "Provost Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/kavita-bala",
+    "program": "CS"
+  },
+  {
+    "name": "Siddhartha Banerjee",
+    "title": "Assistant Professor of Operations Research and Information Engineering",
+    "profile_url": "https://www.duffield.cornell.edu/people/sid-banerjee/",
+    "program": "CS"
+  },
+  {
+    "name": "Christopher Batten",
+    "title": "Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:cb535@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Tapomayukh Bhattacharjee",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/tapomayukh-bhattacharjee",
+    "program": "CS"
+  },
+  {
+    "name": "David Bindel",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/david-bindel",
+    "program": "CS"
+  },
+  {
+    "name": "Ken Birman",
+    "title": "N. Rama Rao Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/ken-birman",
+    "program": "CS"
+  },
+  {
+    "name": "Florentina Bunea",
+    "title": "Professor of Statistics and Data Science",
+    "profile_url": "https://www.cs.cornell.edu/people/florentina-bunea",
+    "program": "CS"
+  },
+  {
+    "name": "Mark Campbell",
+    "title": "John A. Mellowes '60 Professor in Mechanical Engineering",
+    "profile_url": "https://www.duffield.cornell.edu/people/mark-campbell/",
+    "program": "CS"
+  },
+  {
+    "name": "Claire Cardie",
+    "title": "John C. Ford Professor of Engineering in the Departments of Computer Science and Information Science Associate Dean for Education",
+    "profile_url": "https://www.cs.cornell.edu/people/claire-cardie",
+    "program": "CS"
+  },
+  {
+    "name": "Eshan Chattopadhyay",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/eshan-chattopadhyay",
+    "program": "CS"
+  },
+  {
+    "name": "Sanjiban Choudhury",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/sanjiban-choudhury-0",
+    "program": "CS"
+  },
+  {
+    "name": "Tanzeem Choudhury",
+    "title": "Roger and Joelle Burnell Professor in Integrated Health and Technology Chief of Health Innovation",
+    "profile_url": "https://www.cs.cornell.edu/people/tanzeem-choudhury",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Clarkson",
+    "title": "Steven H. Weiss Provost\u2019s Teaching Fellow Teaching Professor of Computer Science Director of Undergraduate Studies, Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/michael-clarkson",
+    "program": "CS"
+  },
+  {
+    "name": "Liron Cohen",
+    "title": "Visting Scientist of computer science",
+    "profile_url": "mailto:lironcohen@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Robert Constable",
+    "title": "Professor of Computer Science, Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/robert-constable",
+    "program": "CS"
+  },
+  {
+    "name": "Alex Conway",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/alex-conway",
+    "program": "CS"
+  },
+  {
+    "name": "Preston Culbertson",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/preston-culbertson",
+    "program": "CS"
+  },
+  {
+    "name": "Anil Damle",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/anil-damle",
+    "program": "CS"
+  },
+  {
+    "name": "Cristian Danescu-Niculescu-Mizil",
+    "title": "Associate Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/cristian-danescu-niculescu-mizil",
+    "program": "CS"
+  },
+  {
+    "name": "Abe Davis",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/abe-davis",
+    "program": "CS"
+  },
+  {
+    "name": "Christopher De Sa",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/christopher-de-sa",
+    "program": "CS"
+  },
+  {
+    "name": "Sarah Dean",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/sarah-dean",
+    "program": "CS"
+  },
+  {
+    "name": "Nicola Dell",
+    "title": "Associate Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/nicola-dell",
+    "program": "CS"
+  },
+  {
+    "name": "Ronald DiNapoli",
+    "title": "Adjunct Professor of Computer Science",
+    "profile_url": "mailto:rd29@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Saikat Dutta",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/saikat-dutta",
+    "program": "CS"
+  },
+  {
+    "name": "Raaz Dwivedi",
+    "title": "Assistant Professor of Operations Research and Information Engineering",
+    "profile_url": "mailto:rd597@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Matthew Eichhorn",
+    "title": "Lecturer of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/matthew-eichhorn",
+    "program": "CS"
+  },
+  {
+    "name": "Ahmed El Alaoui",
+    "title": "Assistant Professor of Statistics and Data Science",
+    "profile_url": "https://www.cs.cornell.edu/people/ahmed-el-alaoui",
+    "program": "CS"
+  },
+  {
+    "name": "Kevin Ellis",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/kevin-ellis",
+    "program": "CS"
+  },
+  {
+    "name": "Deborah Estrin",
+    "title": "Associate Dean for Impact Robert V. Tishman \u201937 Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/deborah-estrin",
+    "program": "CS"
+  },
+  {
+    "name": "K.-Y. Daisy Fan",
+    "title": "Teaching Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/k-y-daisy-fan",
+    "program": "CS"
+  },
+  {
+    "name": "Kuan Fang",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/kuan-fang",
+    "program": "CS"
+  },
+  {
+    "name": "Silvia Ferrari",
+    "title": "Professor of Mechanical and Aerospace Engineering",
+    "profile_url": "mailto:sf375@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Nate Foster",
+    "title": "Adjunct Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/nate-foster",
+    "program": "CS"
+  },
+  {
+    "name": "Sainyam Galhotra",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/sainyam-galhotra",
+    "program": "CS"
+  },
+  {
+    "name": "Kyra Gan",
+    "title": "Assistant Professor of Operations Research and Information Engineering",
+    "profile_url": "mailto:kyragan@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Nikhil Garg",
+    "title": "Assistant Professor of Operations Research and Information Engineering",
+    "profile_url": "mailto:ng343@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Ziv Goldfeld",
+    "title": "Assistant Professor in Electrical and Computer Engineering",
+    "profile_url": "mailto:goldfeld@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Aleksandr Golovnev",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/aleksandr-golovnev",
+    "program": "CS"
+  },
+  {
+    "name": "Carla Gomes",
+    "title": "Ronald C. and Antonia V. Nielsen Professor of Computing and Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/carla-gomes",
+    "program": "CS"
+  },
+  {
+    "name": "Tanya Goyal",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/tanya-goyal",
+    "program": "CS"
+  },
+  {
+    "name": "Donald Greenberg",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/donald-greenberg",
+    "program": "CS"
+  },
+  {
+    "name": "David Gries",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/david-gries",
+    "program": "CS"
+  },
+  {
+    "name": "Giulia Guidi",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/giulia-guidi",
+    "program": "CS"
+  },
+  {
+    "name": "Fran\u00e7ois Guimbreti\u00e8re",
+    "title": "Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/francois-guimbretiere",
+    "program": "CS"
+  },
+  {
+    "name": "Udit Gupta",
+    "title": "Assistant Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:ugupta@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Joseph Halpern",
+    "title": "Joseph C. Ford Chair of Engineering Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/joseph-halpern",
+    "program": "CS"
+  },
+  {
+    "name": "Bharath Hariharan",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/bharath-hariharan",
+    "program": "CS"
+  },
+  {
+    "name": "Haym Hirsh",
+    "title": "Professor of Computer Science Director of MEng Program",
+    "profile_url": "https://www.cs.cornell.edu/people/haym-hirsh",
+    "program": "CS"
+  },
+  {
+    "name": "Guy Hoffman",
+    "title": "Associate Professor of Mechanical and Aerospace Engineering Mills Family Faculty Fellow",
+    "profile_url": "mailto:hoffman@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "John Hopcroft",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/john-hopcroft",
+    "program": "CS"
+  },
+  {
+    "name": "Justin Hsu",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/justin-hsu",
+    "program": "CS"
+  },
+  {
+    "name": "Thorsten Joachims",
+    "title": "Jacob Gould Schurman Professor of Computer Science and Information Science Director, Cornell AI Initiative Vice Provost for AI Strategy",
+    "profile_url": "https://www.cs.cornell.edu/people/thorsten-joachims",
+    "program": "CS"
+  },
+  {
+    "name": "Wendy Ju",
+    "title": "Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/wendy-ju",
+    "program": "CS"
+  },
+  {
+    "name": "Ari Juels",
+    "title": "Weill Family Foundation and Joan and Sanford I. Weill Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/ari-juels",
+    "program": "CS"
+  },
+  {
+    "name": "Malte F. Jung",
+    "title": "Associate Professor of Information Science Nancy H. \u201962 and Philip M. \u201962 Young Sesquicentennial Faculty Fellow",
+    "profile_url": "https://www.cs.cornell.edu/people/malte-f-jung",
+    "program": "CS"
+  },
+  {
+    "name": "Nathan Kallus",
+    "title": "Assistant Professor in Operations Research and Information Engineering",
+    "profile_url": "mailto:kallus@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Kim",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/michael-kim",
+    "program": "CS"
+  },
+  {
+    "name": "Jon Kleinberg",
+    "title": "Tisch University Professor of Computer Science and Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/jon-kleinberg",
+    "program": "CS"
+  },
+  {
+    "name": "Robert Kleinberg",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/robert-kleinberg",
+    "program": "CS"
+  },
+  {
+    "name": "Allison Koenecke",
+    "title": "Assistant Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/allison-koenecke",
+    "program": "CS"
+  },
+  {
+    "name": "Dexter Kozen",
+    "title": "Joseph Newton Pew, Jr. Professor Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/dexter-kozen",
+    "program": "CS"
+  },
+  {
+    "name": "Hadas Kress-Gazit",
+    "title": "Professor at the Sibley School of Mechanical and Aerospace Engineerin",
+    "profile_url": "mailto:hk478@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Volodymyr Kuleshov",
+    "title": "Joan Eliasoph, M.D. Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/volodymyr-kuleshov",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Lee",
+    "title": "Tisch University Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:ddl46@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Lillian Lee",
+    "title": "Charles Roy Davis Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/lillian-lee",
+    "program": "CS"
+  },
+  {
+    "name": "Owolabi Legunsen",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/owolabi-legunsen",
+    "program": "CS"
+  },
+  {
+    "name": "Sorin Lerner",
+    "title": "Dean, Cornell Bowers Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/sorin-lerner",
+    "program": "CS"
+  },
+  {
+    "name": "Wei-Chiu Ma",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/wei-chiu-ma",
+    "program": "CS"
+  },
+  {
+    "name": "Emaad Manzoor",
+    "title": "Assistant Professor of Marketing, Cornell SC Johnson College of Business",
+    "profile_url": "mailto:emaadmanzoor@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Steve Marschner",
+    "title": "Professor of Computer Science Associate Dean for Research",
+    "profile_url": "https://www.cs.cornell.edu/people/steve-marschner",
+    "program": "CS"
+  },
+  {
+    "name": "Jos\u00e8 Martinez",
+    "title": "Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:jfm37@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "David S. Matteson",
+    "title": "Professor of Statistics and Data Science Director of the National Institute of Statistical Sciences",
+    "profile_url": "https://www.cs.cornell.edu/people/david-s-matteson-0",
+    "program": "CS"
+  },
+  {
+    "name": "Mae Milano",
+    "title": "Visiting Scholar in computer science",
+    "profile_url": "mailto:mpm288@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "David Mimno",
+    "title": "Professor of Information Science Department Chair",
+    "profile_url": "https://www.cs.cornell.edu/people/david-mimno",
+    "program": "CS"
+  },
+  {
+    "name": "Kristina Monakhova",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/kristina-monakhova",
+    "program": "CS"
+  },
+  {
+    "name": "Greg Morrisett",
+    "title": "Professor of Computer Science Jack and Rilla Neafsey Dean and Vice Provost, Cornell Tech",
+    "profile_url": "https://www.cs.cornell.edu/people/greg-morrisett",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew Myers",
+    "title": "Professor of Computer Science Class of 1912 Professor of Engineering Director of Graduate Studies",
+    "profile_url": "https://www.cs.cornell.edu/people/andrew-myers",
+    "program": "CS"
+  },
+  {
+    "name": "Rajalakshmi Nandakumar",
+    "title": "Assistant Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/rajalakshmi-nandakumar",
+    "program": "CS"
+  },
+  {
+    "name": "David Naumann",
+    "title": "Visiting Professor of computer science",
+    "profile_url": "mailto:dan223@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Anil Nerode",
+    "title": "Professor of Mathematics",
+    "profile_url": "mailto:an17@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew Owens",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/andrew-owens",
+    "program": "CS"
+  },
+  {
+    "name": "Francesca Parise",
+    "title": "Assistant Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:fp264@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Rafael Pass",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/rafael-pass",
+    "program": "CS"
+  },
+  {
+    "name": "Leah Perlmutter",
+    "title": "Lecturer of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/leah-perlmutter",
+    "program": "CS"
+  },
+  {
+    "name": "Kirstin Petersen",
+    "title": "Assistant Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:khp37@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Tom Ristenpart",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/tom-ristenpart",
+    "program": "CS"
+  },
+  {
+    "name": "Thijs Roumen",
+    "title": "Assistant Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/thijs-roumen",
+    "program": "CS"
+  },
+  {
+    "name": "Mert Sabuncu",
+    "title": "Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:msabuncu@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Adrian Sampson",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/adrian-sampson",
+    "program": "CS"
+  },
+  {
+    "name": "Fred B. Schneider",
+    "title": "Samuel B. Eckert Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/fred-b-schneider",
+    "program": "CS"
+  },
+  {
+    "name": "Bart Selman",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/bart-selman",
+    "program": "CS"
+  },
+  {
+    "name": "Phoebe Sengers",
+    "title": "Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/phoebe-sengers",
+    "program": "CS"
+  },
+  {
+    "name": "Vitaly Shmatikov",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/vitaly-shmatikov",
+    "program": "CS"
+  },
+  {
+    "name": "David Shmoys",
+    "title": "Laibe/Acheson Professor of Business Management & Leadership Studies",
+    "profile_url": "https://www.cs.cornell.edu/people/david-shmoys",
+    "program": "CS"
+  },
+  {
+    "name": "Alexandra Silva",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/alexandra-silva",
+    "program": "CS"
+  },
+  {
+    "name": "Rachee Singh",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/rachee-singh",
+    "program": "CS"
+  },
+  {
+    "name": "Noah Snavely",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/noah-snavely",
+    "program": "CS"
+  },
+  {
+    "name": "Nicholas Spooner",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/nicholas-spooner",
+    "program": "CS"
+  },
+  {
+    "name": "Karthik Sridharan",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/karthik-sridharan",
+    "program": "CS"
+  },
+  {
+    "name": "Kamile Stankevi\u010di\u016bt\u0117",
+    "title": "Visiting Research Scholar of computer science",
+    "profile_url": "mailto:ks2448@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Noah Stephens-Davidowitz",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/noah-stephens-davidowitz",
+    "program": "CS"
+  },
+  {
+    "name": "Jennifer J. Sun",
+    "title": "Assistant Professor in Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/jennifer-j-sun",
+    "program": "CS"
+  },
+  {
+    "name": "Wen Sun",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/wen-sun",
+    "program": "CS"
+  },
+  {
+    "name": "A. Kevin Tang",
+    "title": "Associate Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:at422@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "\u00c9va Tardos",
+    "title": "Jacob Gould Schurman Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/tardos",
+    "program": "CS"
+  },
+  {
+    "name": "Angelique Taylor",
+    "title": "Andrew H. and Ann R. Tisch Assistant Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/angelique-taylor",
+    "program": "CS"
+  },
+  {
+    "name": "Tim Teitelbaum",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/tim-teitelbaum",
+    "program": "CS"
+  },
+  {
+    "name": "John Thickstun",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/john-thickstun",
+    "program": "CS"
+  },
+  {
+    "name": "Alex Townsend",
+    "title": "Associate Professor of Mathematics",
+    "profile_url": "mailto:ajt253@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Immanuel Trummer",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/immanuel-trummer",
+    "program": "CS"
+  },
+  {
+    "name": "Douglas Turnbull",
+    "title": "Visiting Associate Professor of computer science",
+    "profile_url": "mailto:drt67@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Charles F. Van Loan",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.cornell.edu/people/charles-van-loan",
+    "program": "CS"
+  },
+  {
+    "name": "Robbert van Renesse",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/robbert-van-renesse",
+    "program": "CS"
+  },
+  {
+    "name": "Marten van Schijndel",
+    "title": "Assistant Professor of Linguistics",
+    "profile_url": "mailto:mv443@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Anke van Zuylen",
+    "title": "Teaching Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/anke-van-zuylen",
+    "program": "CS"
+  },
+  {
+    "name": "Aditya Vashistha",
+    "title": "Assistant Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/aditya-vashistha",
+    "program": "CS"
+  },
+  {
+    "name": "Aaron Wagner",
+    "title": "Associate Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:wagner@ece.cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Angelina Wang",
+    "title": "Assistant Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/angelina-wang",
+    "program": "CS"
+  },
+  {
+    "name": "Fei Wang",
+    "title": "Assistant Professor of Healthcare Policy and Research, Weil Cornell",
+    "profile_url": "mailto:fw83@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Hakim Weatherspoon",
+    "title": "Associate Dean for Belonging at Bowers, Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/hakim-weatherspoon",
+    "program": "CS"
+  },
+  {
+    "name": "Kilian Weinberger",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/kilian-weinberger",
+    "program": "CS"
+  },
+  {
+    "name": "Walker White",
+    "title": "Senior Lecturer of Computer Science Stephen H. Weiss Provost\u2019s Teaching Fellow",
+    "profile_url": "https://www.cs.cornell.edu/people/walker-white",
+    "program": "CS"
+  },
+  {
+    "name": "Mark Wilde",
+    "title": "Associate Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:wilde@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "David Williamson",
+    "title": "Professor of Information Science Director of the School of Operations Research and Information Engineering",
+    "profile_url": "https://www.cs.cornell.edu/people/david-williamson",
+    "program": "CS"
+  },
+  {
+    "name": "Qian Yang",
+    "title": "Assistant Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/qian-yang",
+    "program": "CS"
+  },
+  {
+    "name": "Fengqi You",
+    "title": "Roxanne E. and Michael J. Zak Professor in Energy Systems Engineering",
+    "profile_url": "mailto:fengqi.you@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Christina Lee Yu",
+    "title": "Assistant Professor of Operations Research and Information Engineering",
+    "profile_url": "mailto:cleeyu@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Haiyuan Yu",
+    "title": "Professor of Biological Statistics & Computational Biology",
+    "profile_url": "mailto:hy299@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Ramin Zabih",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.cs.cornell.edu/people/ramin-zabih",
+    "program": "CS"
+  },
+  {
+    "name": "Cheng Zhang",
+    "title": "Associate Professor of Information Science",
+    "profile_url": "https://www.cs.cornell.edu/people/cheng-zhang-0",
+    "program": "CS"
+  },
+  {
+    "name": "Yiyi Zhang",
+    "title": "Visiting Scientist in computer science, Weill Cornell",
+    "profile_url": "mailto:yz2364@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Zhiru Zhang",
+    "title": "Professor of Electrical and Computer Engineering",
+    "profile_url": "mailto:zz284@cornell.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Victoria Averbukh",
+    "title": "Director, Cornell Financial Engineering Manhattan Professor of Practice",
+    "profile_url": "https://www.duffield.cornell.edu/people/victoria-averbukh/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Sasha Stoikov",
+    "title": "Senior Research Associate",
+    "profile_url": "https://www.duffield.cornell.edu/people/sasha-f-stoikov/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Roselle Bajet",
+    "title": "Program Coordinator at CFEM",
+    "profile_url": "https://www.duffield.cornell.edu/people/roselle-bajet/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Nancianne Esposito",
+    "title": "Associate Director of Career Development at CFEM",
+    "profile_url": "https://www.duffield.cornell.edu/people/nancianne-esposito/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Irene Ebba Aldridge",
+    "title": "Visiting Lecturer, Cornell Financial Engineering Manhattan",
+    "profile_url": "https://www.duffield.cornell.edu/people/irene-ebba-aldridge/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Andrew Chin",
+    "title": "Visiting Lecturer, Cornell Financial Engineering Manhattan",
+    "profile_url": "https://www.duffield.cornell.edu/people/andrew-chin/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Todd Edmonds",
+    "title": "Visiting Lecturer, Cornell Financial Engineering Manhattan Senior Option Trader, Citadel Securities",
+    "profile_url": "https://www.duffield.cornell.edu/people/todd-edmonds/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Alexander Fleiss",
+    "title": "Visiting Lecturer, Cornell Financial Engineering Manhattan CEO, Chairman, and Co-founder, Rebellion Research",
+    "profile_url": "https://www.duffield.cornell.edu/people/alexander-fleiss/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Tarun Gupta",
+    "title": "Visiting Lecturer, Cornell Financial Engineering Manhattan",
+    "profile_url": "https://www.duffield.cornell.edu/people/tarun-gupta/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Marcos L\u00f3pez de Prado",
+    "title": "Visiting Professor",
+    "profile_url": "https://www.duffield.cornell.edu/people/marcos-lopez-de-prado/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Giuseppe Nuti",
+    "title": "Visiting Professor, Cornell Financial Engineering Manhattan",
+    "profile_url": "https://www.duffield.cornell.edu/people/giuseppe-nuti/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Edward Tom",
+    "title": "Visiting Lecturer, Cornell Financial Engineering Manhattan",
+    "profile_url": "https://www.duffield.cornell.edu/people/edward-tom/",
+    "program": "MFE (CFEM)"
+  },
+  {
+    "name": "Kathryn Zhao",
+    "title": "Visiting Lecturer, Cornell Financial Engineering Manhattan",
+    "profile_url": "https://www.duffield.cornell.edu/people/kathryn-zhao/",
+    "program": "MFE (CFEM)"
+  }
+]

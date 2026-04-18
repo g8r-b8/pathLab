@@ -1,0 +1,32 @@
+[
+  {
+    "id": "program::Computer Science",
+    "type": "program",
+    "label": "Computer Science",
+    "faculty_count": 2368
+  },
+  {
+    "id": "program::Finance (Business)",
+    "type": "program",
+    "label": "Finance (Business)",
+    "faculty_count": 94
+  },
+  {
+    "id": "program::MFE / MFin",
+    "type": "program",
+    "label": "MFE / MFin",
+    "faculty_count": 721
+  },
+  {
+    "id": "program::Other",
+    "type": "program",
+    "label": "Other",
+    "faculty_count": 80
+  },
+  {
+    "id": "program::Statistics",
+    "type": "program",
+    "label": "Statistics",
+    "faculty_count": 297
+  }
+]

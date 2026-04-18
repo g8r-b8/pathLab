@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "Kenneth C. Abbott",
+    "title": "Instructor since 2004",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Nancy Ancowitz",
+    "title": "Director, Office of Career Services",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Jerome Benveniste",
+    "title": "Instructor since 2015",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Ilia Bouchouev",
+    "title": "",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Paul Bourgade",
+    "title": "Professor of Mathematics",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Ivailo Dimov",
+    "title": "Instructor since 2017",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Bruno Dupire",
+    "title": "Instructor since 2005",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Gene Ekster",
+    "title": "Instructor since 2020",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Monty Essid",
+    "title": "",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Samim Ghamami",
+    "title": "",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Merrell Hora",
+    "title": "",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Alireza Javaheri",
+    "title": "Instructor since 2011",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Rian Johnson",
+    "title": "Administrative Aide",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Irena Khrebtova",
+    "title": "Director, Risk Management at Bank of America",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Robert V. Kohn",
+    "title": "Professor Emeritus of Mathematics; Chair of the Committee on Mathematics in Finance (2003-2006 and 2009-2011)",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Julien Prado\u201808",
+    "title": "Index Exotics & Global Macro Trader, J.P. Morgan",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Socrates Ioannidis\u201802",
+    "title": "Senior Vice President, Audit MRM, Bank of America",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Geoff Duncombe\u201805",
+    "title": "Chief Investment Officer, Two Sigma Advisors, LP",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Benoit Bosc\u201805",
+    "title": "Gas Trader, Goldman Sachs",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Sara Angrist\u201807",
+    "title": "Director, Capital Interpretation and Analysis Team (CIAT),\u2026 CitiGroup Global Risk Management",
+    "profile_url": "",
+    "program": "MFE (Courant)"
+  },
+  {
+    "name": "Mart\u00edn Farach-Colton",
+    "title": "Computer Science and Engineering Department Chair; Leonard J. Shustek Professor of Computer Science",
+    "profile_url": "https://engineering.nyu.edu/faculty/martin-farach-colton",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Salim Arfaoui",
+    "title": "Industry Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/salim-arfaoui",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Boris Aronov",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/boris-aronov",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Ainesh Bakshi",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/ainesh-bakshi",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Rosanna Bellini",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/rosanna-bellini",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Juan Pablo Bello",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/juan-pablo-bello",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Aaron Bernstein",
+    "title": "Charles S. Baylis Associate Professor of Computer Science",
+    "profile_url": "https://engineering.nyu.edu/faculty/aaron-bernstein",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Emily Black",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/emily-black",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Justin Cappos",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/justin-cappos",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Yi-Jen Chiang",
+    "title": "Associate Professor; Director of the MS Program",
+    "profile_url": "https://engineering.nyu.edu/faculty/yi-jen-chiang",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Rumi Chunara",
+    "title": "Associate Professor, Computer Science and Engineering and Biostatistics (Global Public Health)",
+    "profile_url": "https://engineering.nyu.edu/faculty/rumi-chunara",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Peter DePasquale",
+    "title": "Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/peter-depasquale",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Ratan Dey",
+    "title": "Industry Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/ratan-dey",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Juliana Freire",
+    "title": "Institute Professor and Professor of Computer Science; Professor of Data Science; Co-Director of the VIDA Center",
+    "profile_url": "https://engineering.nyu.edu/faculty/juliana-freire",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Rachel Greenstadt",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/rachel-greenstadt",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Chinmay Hegde",
+    "title": "Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/chinmay-hegde",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Lisa Hellerstein",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/lisa-hellerstein",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Alon Hillel-Tuch",
+    "title": "Industry Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/alon-hillel-tuch",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Pavel Izmailov",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/pavel-izmailov",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Daniel Katz-Braunschweig",
+    "title": "Industry Professor; Associate Chair for Education in CSE",
+    "profile_url": "https://engineering.nyu.edu/faculty/daniel-katz-braunschweig",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Robert Krueger",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/robert-krueger",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Omar Mansour",
+    "title": "Industry Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/omar-mansour",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Damon McCoy",
+    "title": "Professor; Co-Director, NYU Center for Cybersecurity",
+    "profile_url": "https://engineering.nyu.edu/faculty/damon-mccoy",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Nasir Memon",
+    "title": "Professor; Dean of Engineering at NYU Shanghai",
+    "profile_url": "https://engineering.nyu.edu/faculty/nasir-memon",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Christopher Musco",
+    "title": "Institute Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/christopher-musco",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Darryl Reeves",
+    "title": "Industry Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/darryl-reeves",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Sebasti\u00e1n Romero Cruz",
+    "title": "Industry Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/sebastian-romero-cruz",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Gustavo Sandoval",
+    "title": "Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/gustavo-sandoval",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Raz Saremi",
+    "title": "Industry Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/raz-saremi",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Linda Sellie",
+    "title": "Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/linda-sellie",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Claudio Silva",
+    "title": "Institute Professor; Professor of Computer Science; Professor of Data Science; Co-Director of the VIDA Center",
+    "profile_url": "https://engineering.nyu.edu/faculty/claudio-silva",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "John Sterling",
+    "title": "Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/john-sterling",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Julia Stoyanovich",
+    "title": "Institute Associate Professor; Director of the Center for Responsible AI",
+    "profile_url": "https://engineering.nyu.edu/faculty/julia-stoyanovich",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Torsten Suel",
+    "title": "Professor & Director of the CSE Ph.D. Program",
+    "profile_url": "https://engineering.nyu.edu/faculty/torsten-suel",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Qi Sun",
+    "title": "Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/qi-sun",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Itay Tal",
+    "title": "Industry Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/itay-tal",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Julian Togelius",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/julian-togelius",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Paul Torrens",
+    "title": "Vice Dean of Faculty Affairs; Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/paul-torrens",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Erdem Varol",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/erdem-varol",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Edward Wong",
+    "title": "Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/edward-wong",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Magdalena Fuentes",
+    "title": "Assistant Professor of Music Technology and Integrated Design & Media",
+    "profile_url": "https://engineering.nyu.edu/faculty/magdalena-fuentes",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Marcelo Mattar",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/marcelo-mattar",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Keith Ross",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/keith-ross",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Sandra Siby",
+    "title": "Global Network Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/sandra-siby",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Jie Xue",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/jie-xue",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Zhengyuan Zhou",
+    "title": "Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/zhengyuan-zhou",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Azza Abouzied",
+    "title": "Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/azza-abouzied",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Riyadh Baghdadi",
+    "title": "Global Network Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/riyadh-baghdadi",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Nizar Habash",
+    "title": "Global Network Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/nizar-habash",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Christina P\u00f6pper",
+    "title": "Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/christina-popper",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Ed Amoroso",
+    "title": "Distinguished Research Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/ed-amoroso",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Diana Halikias",
+    "title": "Assistant Professor; Courant Instructor",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Jennifer Jacquet",
+    "title": "Research Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/jennifer-jacquet",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Gad Landau",
+    "title": "Research Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/gad-landau",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Tobias Lauinger",
+    "title": "Research Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/tobias-lauinger",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Semiha Ergan",
+    "title": "Associate Department Chair \u2013 Civil, Urban, and Environmental Engineering",
+    "profile_url": "https://engineering.nyu.edu/faculty/semiha-ergan",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Chen Feng",
+    "title": "Institute Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/chen-feng",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Siddharth Garg",
+    "title": "Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/siddharth-garg",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Danny Yuxing Huang",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/danny-yuxing-huang",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Ramesh Karri",
+    "title": "Electrical and Computer Engineering Department Chair; Professor of ECE",
+    "profile_url": "https://engineering.nyu.edu/faculty/ramesh-karri",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Daniel B. Neill",
+    "title": "Professor of Computer Science and Public Service; Professor of Urban Analytics",
+    "profile_url": "https://engineering.nyu.edu/faculty/daniel-b-neill",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Oded Nov",
+    "title": "Technology Management and Innovation Department Chair; Morton L. Topfer Professor of Technology Management",
+    "profile_url": "https://engineering.nyu.edu/faculty/oded-nov",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Akbar Rafiey",
+    "title": "Visiting Assistant Professor",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Brandon Reagen",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/brandon-reagen",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Qiaoyu Tan",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/qiaoyu-tan",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Eugene Vinitsky",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/eugene-vinitsky",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Shengjie Wang",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/shengjie-wang",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Hongyi Wen",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/hongyi-wen",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Chen Zhao",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/chen-zhao",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Phyllis Frankl",
+    "title": "Professor Emeritus",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Guido Gerig",
+    "title": "Professor Emeritus",
+    "profile_url": "https://engineering.nyu.edu/faculty/guido-gerig",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Haldun Hadimioglu",
+    "title": "Professor Emeritus",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Kok-Ming Leung",
+    "title": "Professor Emeritus",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Henry Ruston",
+    "title": "Professor Emeritus (deceased)",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Martin Shooman",
+    "title": "Professor Emeritus",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Dan Aliotta",
+    "title": "Director of Administration & Operations",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Ann Borray",
+    "title": "Department Administrator",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Chrystanyaa Brown",
+    "title": "Special Projects Manager",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Michael Denihan",
+    "title": "Academic Advisor",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Paule A. Dubreuze",
+    "title": "Senior Grants Manager",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Susana Garcia-Henriquez",
+    "title": "Manager of Academics",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Dan Goncalves",
+    "title": "Academic Advisor",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Jeremy Herrera",
+    "title": "Academic Advisor",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Sarah Lawson",
+    "title": "Program Administrator, VIDA Center",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Ian Morlan",
+    "title": "Senior Grants Manager",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Rachael Parenta",
+    "title": "Department Administrator",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Jessica Pascual",
+    "title": "Academic Advisor",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Kari Schwartz",
+    "title": "Program Coordinator/HR Analyst",
+    "profile_url": "",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Nairen Cao",
+    "title": "Faculty Fellow",
+    "profile_url": "https://engineering.nyu.edu/faculty/nairen-cao",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Dishita Turakhia",
+    "title": "Faculty Fellow",
+    "profile_url": "https://engineering.nyu.edu/faculty/dishita-turakhia",
+    "program": "CS (Tandon)"
+  },
+  {
+    "name": "Nizar Touzi",
+    "title": "Finance and Risk Engineering Department Chair; Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/nizar-touzi",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Barry Blecherman",
+    "title": "Vice Department Chair, Finance and Risk Engineering; Director, MSFE Program; Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/barry-blecherman",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "David Shimko",
+    "title": "Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/david-shimko",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Agnes Tourin",
+    "title": "Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/agnes-tourin",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Amine Mohamed Aboussalah",
+    "title": "Industry Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/amine-mohamed-aboussalah",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Xin Zhang",
+    "title": "Assistant Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/xin-zhang",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Mathieu Lauri\u00e8re",
+    "title": "Assistant Professor of Mathematics and Data Science and Finance and Risk Engineering, NYU Tandon; Assistant Professor of Mathematics and Data Science, NYU Shanghai",
+    "profile_url": "https://engineering.nyu.edu/faculty/mathieu-lauriere",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "James Adams",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/james-adams",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Andrew Arnold",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/andrew-arnold",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Arka Bandyopadhyay",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/arka-bandyopadhyay",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Robert Benhenni",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/robert-benhenni",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "CK Chan",
+    "title": "Adjunct Professor; Senior Trader and Market Strategist with Quadratic Capital Management",
+    "profile_url": "https://engineering.nyu.edu/faculty/ck-chan",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Simon Firestone",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/simon-firestone",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Shonali Gupta",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/shonali-gupta",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Julien Guyon",
+    "title": "Visiting Associate Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/julien-guyon",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Ben Hoff",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/ben-hoff",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Andrey Itkin",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/andrey-itkin",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Bruno Kamdem",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/bruno-kamdem",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Sudeep Kumar Lahiri",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/sudeep-kumar-lahiri",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Brian R. Lessing",
+    "title": "Adjunct Professor; Equitable Financial Life Insurance Company",
+    "profile_url": "https://engineering.nyu.edu/faculty/brian-r-lessing",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Keith A. Lewis",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/keith-lewis",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Edith Mandel",
+    "title": "Adjunct Professor; Greenwich Street Advisors, LLC",
+    "profile_url": "https://engineering.nyu.edu/faculty/edith-mandel",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Shlomo Mandel",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/shlomo-mandel",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Ingrid Marshall",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/ingrid-marshall",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Tore Opsahl",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/tore-opsahl",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Jerzy Pawlowski",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/jerzy-pawlowski",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Christopher Perez",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/christopher-perez",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Thomas K. Philips, Ph.D.",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/thomas-k-philips-phd",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Richard Radnay",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/richard-radnay",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Francisco Rubio",
+    "title": "Adjunct Professor; StoneX Group Inc.",
+    "profile_url": "https://engineering.nyu.edu/faculty/francisco-rubio",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "William Segal",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/william-segal",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Anatoly Schmidt",
+    "title": "Adjunct Professor; ex Kensho",
+    "profile_url": "https://engineering.nyu.edu/faculty/anatoly-schmidt-0",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Yanwen Shang",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/yanwen-shang",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Leon Tatevossian",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/leon-tatevossian",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Edward Weinberger",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/edward-weinberger",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Kenneth Winston",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/kenneth-winston",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Jianing Yao",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/jianing-yao",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Jason Yarmish",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/jason-yarmish",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Nabil W. Zaki",
+    "title": "Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/nabil-w-zaki",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Ludovic Tangpi",
+    "title": "FRE Boot Camp Instructor",
+    "profile_url": "https://engineering.nyu.edu/faculty/ludovic-tangpi",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Nathan Sauldubois",
+    "title": "Research Scholar",
+    "profile_url": "https://engineering.nyu.edu/faculty/nathan-sauldubois",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Robert Crowell",
+    "title": "Faculty Fellow",
+    "profile_url": "https://engineering.nyu.edu/faculty/robert-crowell",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Marissa Alonzo",
+    "title": "Program Manager",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Sara Tomeo DeLusant",
+    "title": "Director, Career & Industry Relations",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Carmen Montes de Oca",
+    "title": "Director of Operations & Administration",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Jennifer Novicki",
+    "title": "Communications Manager",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Zahra Patterson",
+    "title": "Program Manager",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "James Tien",
+    "title": "Assistant Director, IT & Facilities",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Cecilia Chen",
+    "title": "",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Abdessalam Ed-dib",
+    "title": "Ph.D. Candidate",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Yuxing Huang",
+    "title": "Ph.D. Candidate",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Xuyang Lin",
+    "title": "",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Mathieu Lise",
+    "title": "Ph.D. Candidate",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Idriss Malek",
+    "title": "",
+    "profile_url": "",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Roy Freedman",
+    "title": "Retired Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/roy-freedman",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Frederick Novomestky",
+    "title": "Retired Industry Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/frederick-novomestky",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Ronald Slivka",
+    "title": "Retired Adjunct Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/ronald-slivka",
+    "program": "MFE (Tandon FRE)"
+  },
+  {
+    "name": "Nassim Nicholas Taleb",
+    "title": "Retired Distinguished Professor",
+    "profile_url": "https://engineering.nyu.edu/faculty/nassim-nicholas-taleb",
+    "program": "MFE (Tandon FRE)"
+  }
+]

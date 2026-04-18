@@ -1,0 +1,1003 @@
+[
+  {
+    "name": "Azer Bestavros",
+    "title": "Professor & Associate Provost for Computing & Data Sciences",
+    "profile_url": "https://www.bu.edu/cs/profiles/best/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "John Byers",
+    "title": "Professor & AI Advisor to the Provost",
+    "profile_url": "https://www.bu.edu/cs/profiles/john-w-byers/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Ran Canetti",
+    "title": "Wang Professor of Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/ran-canetti/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Mark Crovella",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/crovella/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Marco Gaboardi",
+    "title": "Professor and Associate Chair of Instructional Support",
+    "profile_url": "https://www.bu.edu/cs/profiles/gaboardi/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Steve Homer",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/homer/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Assaf Kfoury",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/assaf-kfoury/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "George Kollios",
+    "title": "Professor & Chair",
+    "profile_url": "https://www.bu.edu/cs/profiles/george-kollios/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Leonid Levin",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/leonid-levin/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Abraham Matta",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/abraham-matta/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Sofya Raskhodnikova",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/sofya-raskhodnikova/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Leonid Reyzin",
+    "title": "Professor & Associate Chair of Academics",
+    "profile_url": "https://www.bu.edu/cs/profiles/leonid-reyzin/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Kate Saenko",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/saenko/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Stan Sclaroff",
+    "title": "Professor & Dean of the College of Arts & Sciences",
+    "profile_url": "https://www.bu.edu/cs/profiles/stan-sclaroff/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Adam Smith",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/adam-smith/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Evimaria Terzi",
+    "title": "Professor & Department Vice Chair",
+    "profile_url": "https://www.bu.edu/cs/profiles/evimaria-terzi/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Eran Tromer",
+    "title": "Professor and Director of Graduate Studies",
+    "profile_url": "https://www.bu.edu/cs/profiles/eran-tromer/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Rich West",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/richwest/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Jonathan Appavoo",
+    "title": "Associate Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/jappavoo/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Manos Athanassoulis",
+    "title": "Associate Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/mathan/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Gary Benson",
+    "title": "Associate Professor of Biology and Computer Science; Program in Bioinformatics",
+    "profile_url": "https://www.bu.edu/cs/profiles/gary-benson/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Alina Ene",
+    "title": "Associate Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/aene/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Sharon Goldberg",
+    "title": "Associate Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/sharon-goldberg/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Renato Mancuso",
+    "title": "Associate Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/renato-mancuso/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Emily Whiting",
+    "title": "Associate Professor and Director of Ph.D. Admissions",
+    "profile_url": "https://www.bu.edu/cs/profiles/whiting/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Hongwei Xi",
+    "title": "Associate Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/hongwei-xi/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Mark Bun",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/mbun/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Ed Chien",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/edchien/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Ankush Das",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/ankush-das/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Kyle Deeds",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/kyle-deeds/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Deepti Ghadiyaram",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/deepti-ghadiyaram/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Boqing Gong",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/boqing-gong/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Vasiliki Kalavri",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/vasiliki-kalavri/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Nathan Klein",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/nathan-klein/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "John Liagouris",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/liagos/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Andrea Lincoln",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/andrea-lincoln/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Aaron Mueller",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/aaron-mueller/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Sabrina Neuman",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/sabrina-neuman/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Bryan Plummer",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/bplum/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Alexander Poremba",
+    "title": "Assistant Professor \u2013 Physics & Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/alexander-poremba/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Chang Xiao",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/chang-xiao/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Alley Stoughton",
+    "title": "Research Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/alley-stoughton/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Mohamad Kassab",
+    "title": "Associate Professor of the Practice",
+    "profile_url": "https://www.bu.edu/cs/profiles/mohamad-kassab/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Leonidas Kontothanassis",
+    "title": "Professor of the Practice",
+    "profile_url": "https://www.bu.edu/cs/profiles/leonidas-kontothanassis/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Peter Gacs",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.bu.edu/cs/profiles/peter-gacs/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Wayne Snyder",
+    "title": "Emeritus Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/wayne-snyder/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Anna Arpaci-Dusseau",
+    "title": "Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/anna-arpaci-dusseau/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Ronald Czik",
+    "title": "PT Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/ronald-czik/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Taymaz Davoodi",
+    "title": "PT Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/taymaz-davoodi/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Shereif El-Sheikh",
+    "title": "PT Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/sse/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Dora Erdos",
+    "title": "Senior Lecturer & Director of Undergraduate Studies",
+    "profile_url": "https://www.bu.edu/cs/profiles/edori/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Lance Galletti",
+    "title": "PT Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/galletti/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Tiago Januario",
+    "title": "Lecturer & Director of Peer Education",
+    "profile_url": "https://www.bu.edu/cs/profiles/tiago-januario/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Nathan Mull",
+    "title": "Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/nathan-mull/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Preethi Narayanan",
+    "title": "Lecturer and Undergraduate Program Director",
+    "profile_url": "https://www.bu.edu/cs/profiles/preethi-narayanan/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Christine Papadakis-Kanaris",
+    "title": "Senior Lecturer, Director of MS Admissions, and Director of Masters Studies",
+    "profile_url": "https://www.bu.edu/cs/profiles/cpk/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Aaron Stevens",
+    "title": "Senior Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/aaron-stevens/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "David Sullivan",
+    "title": "Master Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/dave-sullivan/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Andrew Wood",
+    "title": "Lecturer",
+    "profile_url": "https://www.bu.edu/cs/profiles/andrew-wood-2/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Margrit Betke",
+    "title": "Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/betke/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Sang (\u201cPeter\u201d) Chin",
+    "title": "Adjunct Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/sang-peter-chin/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Charalampos Tsourakakis",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://www.bu.edu/cs/profiles/charalampos-tsourakakis/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Derry Wijaya",
+    "title": "Adjunct Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/derry-wijaya/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Fan Yang",
+    "title": "Adjunct Assistant Professor",
+    "profile_url": "https://www.bu.edu/cs/profiles/fan-yang/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Ayse Coskun",
+    "title": "Professor \u2013 Electrical and Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/ayse-coskun/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Ashok Cutkosky",
+    "title": "Assistant Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/cutkosky/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Manuel Egele",
+    "title": "Associate Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/manuel-egele/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Kira Goldner",
+    "title": "Assistant Professor \u2013 Faculty of Computing & Data Sciences Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/goldner/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Jonathan Huggins",
+    "title": "Assistant Professor \u2013 Mathematics & Statistics Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/huggins/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Prakash Ishwar",
+    "title": "Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/prakash-ishwar/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Simon Kasif",
+    "title": "Professor \u2013 Biomedical Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/simon-kasif/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Najoung Kim",
+    "title": "Assistant Professor \u2013 Linguistics Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/najoung-kim/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Vijaya Kolachalama",
+    "title": "Associate Professor \u2013 School of Medicine & Faculty of Computing and Data Sciences Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/vkola/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Orran Krieger",
+    "title": "Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/orran-krieger/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Brian Kulis",
+    "title": "Associate Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/brian-kulis/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Wenchao Li",
+    "title": "Assistant Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/wenchao-li/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Allison \u00a0 McDonald",
+    "title": "Assistant Professor of Computing & Data Sciences Affiliated Faculty, Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/allison-mcdonald/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Eshed Ohn-Bar",
+    "title": "Assistant Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/eohnbar/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Alex Olshevsky",
+    "title": "Associate Professor \u2013 Electrical and Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/alex-olshevsky/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Krzysztof Onak",
+    "title": "Assistant Professor \u2013 Faculty of Computing & Data Sciences Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/konak/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Aldo Pacchiano",
+    "title": "Assistant Professor \u2013 Faculty of Computing & Data Sciences Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/aldo-pacchiano/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Venkatesh Saligrama",
+    "title": "Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/venkatesh-saligrama/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "David Starobinski",
+    "title": "Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/david-starobinski/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Gianluca Stringhini",
+    "title": "Assistant Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/gianluca-stringhini/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Ari Trachtenberg",
+    "title": "Professor \u2013 Electrical & Computer Engineering Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/ari-trachtenberg/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Mayank Varia",
+    "title": "Associate Professor \u2013 Faculty of Computing and Data Sciences Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/mayank-varia/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Langdon White",
+    "title": "Clinical Assistant Professor \u2013 Faculty of Computing & Data Sciences BU Spark! Technical Director Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/langdon-white/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Georgios Zervas",
+    "title": "Associate Professor \u2013 Questrom School of Business Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/zg/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Xuezhou (Jack) Zhang",
+    "title": "Assistant Professor of Computing & Data Sciences Affiliated Faculty \u2013 Computer Science",
+    "profile_url": "https://www.bu.edu/cs/profiles/xuezhou-jack-zhang/",
+    "program": "CS",
+    "source_url": "https://www.bu.edu/cs/people/faculty/"
+  },
+  {
+    "name": "Christopher Alt",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/christopher-alt/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Pietro Bini",
+    "title": "Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/pietro-bini/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Zvi Bodie",
+    "title": "Professor Emeritus, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/zvi-bodie/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Christina Brinkmann",
+    "title": "Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/christina-brinkmann/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Justen Carter",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/justen-carter/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Hongshu Chen",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/hongshu-chen/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Joanne (Juan) Chen",
+    "title": "Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/joanne-juan-chen/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Felipe Cortes",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/felipe-cortes/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Sarah Costello",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/sarah-costello/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Jeffrey Davis",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/jeffrey-davis/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Jerome Detemple",
+    "title": "Morton H. and Charlotte Friedman Professor in Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/jerome-detemple/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "John DeVoy",
+    "title": "Senior Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/john-devoy/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Yael Eisenthal-Berkovitz",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/yael-eisenthal-berkovitz/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Jun Fan",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/jun-fan/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "John F. Fox",
+    "title": "Senior Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/john-f-fox/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Levon Goukasian",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/levon-goukasian/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Dirk Hackbarth",
+    "title": "Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/dirk-hackbarth/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Leyla Han",
+    "title": "Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/leyla-han/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Eric Jacquier",
+    "title": "Clinical Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/eric-jacquier/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Edward Karns",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/edward-karns/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Chris Kelliher",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/chris-kelliher/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Min Kim",
+    "title": "Visiting Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/min-kim/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Steven Kou",
+    "title": "Allen and Kelli Questrom Professor in Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/steven-kou/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Nalin Kulatilaka",
+    "title": "Wing Tat Lee Family Professor in Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/nalin-kulatilaka/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Mayank Kumar",
+    "title": "Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/mayank-kumar/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Andrew Lyasoff",
+    "title": "Associate Professor Emeritus, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/andrew-lyasoff/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Margaret McKeehan",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/margaret-mckeehan/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Allen Michel",
+    "title": "Professor Emeritus, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/allen-michel/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Cornelia Newell",
+    "title": "Master Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/cornelia-newell/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Pegaret Pichler",
+    "title": "Visiting Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/pegaret-pichler/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "David Plastino",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/david-plastino/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Dmitri Rabin",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/dmitri-rabin/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Francisca Rebelo",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/francisca-rebelo/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Max Reppen",
+    "title": "Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/max-reppen/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Marcel Rindisbacher",
+    "title": "Ravi K. Mehrotra Professor of Business, Finance, Director, Ravi K. Mehrotra Institute for Business, Markets & Society",
+    "profile_url": "https://www.bu.edu/questrom/profiles/marcel-rindisbacher/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Scott Robertson",
+    "title": "Associate Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/scott-robertson/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Louis Salemy",
+    "title": "Senior Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/louis-salemy/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Maxime Sauzet",
+    "title": "Assistant Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/maxime-sauzet/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Michael Scanlon",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/michael-scanlon/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Israel Shaked",
+    "title": "Professor Emeritus, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/israel-shaked/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Bin Shi",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/bin-shi/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Daniel Silver",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/daniel-silver/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Eugene Sorets",
+    "title": "Adjunct Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/eugene-sorets/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Cornelia Streeter",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/cornelia-streeter/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Philip (Dazhen) Sun",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/philip-dazhen-sun/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Georgi Tsekov",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/georgi-tsekov/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Andrea Vedolin",
+    "title": "Department Chair, Finance, Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/andrea-vedolin/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "James Welch",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/james-welch/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Lucy White",
+    "title": "Associate Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/lucy-white/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Mark Williams",
+    "title": "Master Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/mark-williams/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "David Winer",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/david-winer/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "William Woo",
+    "title": "Lecturer, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/william-woo/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Hao Xing",
+    "title": "Associate Professor, Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/hao-xing/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  },
+  {
+    "name": "Fernando Zapatero",
+    "title": "Richard D. Cohen Professor in Finance",
+    "profile_url": "https://www.bu.edu/questrom/profiles/fernando-zapatero/",
+    "program": "MFE/MSMF",
+    "source_url": "https://www.bu.edu/questrom/faculty/academic-departments/finance/"
+  }
+]

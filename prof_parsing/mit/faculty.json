@@ -1,0 +1,830 @@
+[
+  {
+    "name": "Hal Abelson",
+    "title": "Class of 1922 Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/hal-abelson/",
+    "program": "CS"
+  },
+  {
+    "name": "Fadel Adib",
+    "title": "Associate Professor, Media Lab; Joint appointment in EECS, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/fadel-adib/",
+    "program": "CS"
+  },
+  {
+    "name": "Anant Agarwal",
+    "title": "CEO, edX; Professor Post-Tenure [CS and EE]",
+    "profile_url": "https://www.eecs.mit.edu/people/anant-agarwal/",
+    "program": "CS"
+  },
+  {
+    "name": "Pulkit Agrawal",
+    "title": "Associate Professor [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/pulkit-agrawal/",
+    "program": "CS"
+  },
+  {
+    "name": "Mohammad Alizadeh",
+    "title": "Professor, [CS and AI+D]; Industry Officer; Director, 6-A MEng Thesis Program",
+    "profile_url": "https://www.eecs.mit.edu/people/mohammad-alizadeh/",
+    "program": "CS"
+  },
+  {
+    "name": "Saman Amarasinghe",
+    "title": "Professor of EECS, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/saman-amarasinghe/",
+    "program": "CS"
+  },
+  {
+    "name": "Hari Balakrishnan",
+    "title": "Fujitsu Professor in Electrical Engineering and Computer Science, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/hari-balakrishnan/",
+    "program": "CS"
+  },
+  {
+    "name": "Adam Belay",
+    "title": "Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/adam-belay/",
+    "program": "CS"
+  },
+  {
+    "name": "Robert Berwick",
+    "title": "Professor of CS and Engineering and Computational Linguistics (Post-Tenure), [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/robert-berwick/",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Carbin",
+    "title": "Associate Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/michael-carbin/",
+    "program": "CS"
+  },
+  {
+    "name": "Anantha Chandrakasan",
+    "title": "Provost; Vannevar Bush Professor of Electrical Engineering and Computer Science [EE and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/anantha-chandrakasan/",
+    "program": "CS"
+  },
+  {
+    "name": "Brynmor Chapman",
+    "title": "Lecturer, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/brynmor-chapman/",
+    "program": "CS"
+  },
+  {
+    "name": "Adam Chlipala",
+    "title": "Arthur J. Conner (1888) Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/adam-chlipala/",
+    "program": "CS"
+  },
+  {
+    "name": "Isaac Chuang",
+    "title": "Julius A. Stratton Professor in Electrical Engineering and Physics, [AI+D and EE, CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/isaac-chuang/",
+    "program": "CS"
+  },
+  {
+    "name": "Henry Corrigan-Gibbs",
+    "title": "Douglas Ross (1954) Career Development Professor of Software Technology; Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/henry-corrigan-gibbs/",
+    "program": "CS"
+  },
+  {
+    "name": "Constantinos Daskalakis",
+    "title": "Armen Avanessians (1982) Professor, [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/constantinos-daskalakis/",
+    "program": "CS"
+  },
+  {
+    "name": "Christina Delimitrou",
+    "title": "KDD Career Development Professor in Communications and Technology; Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/christina-delimitrou/",
+    "program": "CS"
+  },
+  {
+    "name": "Erik Demaine",
+    "title": "Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/erik-demaine/",
+    "program": "CS"
+  },
+  {
+    "name": "Srini Devadas",
+    "title": "Edwin Sibley Webster Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/srini-devadas/",
+    "program": "CS"
+  },
+  {
+    "name": "Frederic Durand",
+    "title": "Amar Bose Professor of Computing, [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/fredo-durand/",
+    "program": "CS"
+  },
+  {
+    "name": "Joel Emer",
+    "title": "Professor of the Practice in EECS, [CS and EE]",
+    "profile_url": "https://www.eecs.mit.edu/people/joel-emer/",
+    "program": "CS"
+  },
+  {
+    "name": "Bailey Flanigan",
+    "title": "Assistant Professor, shared appointment with Political Science, Theodore T. Miller (1922) Career Development Professor [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/bailey-flanigan/",
+    "program": "CS"
+  },
+  {
+    "name": "Mohsen Ghaffari",
+    "title": "Steven and Renee Finn Career Development Professor; Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/mohsen-ghaffari/",
+    "program": "CS"
+  },
+  {
+    "name": "Manya Ghobadi",
+    "title": "Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/manya-ghobadi/",
+    "program": "CS"
+  },
+  {
+    "name": "David Gifford",
+    "title": "Professor of CS and Engineering (Post-Tenure), [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/david-gifford/",
+    "program": "CS"
+  },
+  {
+    "name": "Shafrira Goldwasser",
+    "title": "RSA Professor(Post-Tenure), [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/shafi-goldwasser/",
+    "program": "CS"
+  },
+  {
+    "name": "Mitchell Gordon",
+    "title": "KDD Career Development Professor in Communications and Technology, Assistant Professor [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/mitchell-gordon/",
+    "program": "CS"
+  },
+  {
+    "name": "W. Eric L Grimson",
+    "title": "Chancellor for Academic Advancement; Interim Vice President for Open Learning; Bernard M. Gordon Professor in Medical Engineering; Professor of Computer Science and Engineering, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/w-eric-l-grimson/",
+    "program": "CS"
+  },
+  {
+    "name": "John Guttag",
+    "title": "Dugald C. Jackson Professor in Electrical Engineering, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/john-guttag/",
+    "program": "CS"
+  },
+  {
+    "name": "Song Han",
+    "title": "Associate Professor, [EE and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/song-han/",
+    "program": "CS"
+  },
+  {
+    "name": "Sam Hopkins",
+    "title": "Jamieson Career Development Professor in Electrical Engineering and Computer Science; Assistant Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/sam-hopkins/",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Huttenlocher",
+    "title": "Dean, MIT Stephen A. Schwarzman College of Computing; Henry Ellis Warren (1894) Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/daniel-huttenlocher/",
+    "program": "CS"
+  },
+  {
+    "name": "Piotr Indyk",
+    "title": "Thomas D. and Virginia W. Cabot Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/piotr-indyk/",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Jackson",
+    "title": "Professor of CS and Engineering, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/daniel-jackson/",
+    "program": "CS"
+  },
+  {
+    "name": "M. Frans Kaashoek",
+    "title": "Charles A. Piper (1935) Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/m-frans-kaashoek/",
+    "program": "CS"
+  },
+  {
+    "name": "Yael Kalai",
+    "title": "Ellen Swallow Richards (1873) Professor; Professor of EECS, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/yael-kalai/",
+    "program": "CS"
+  },
+  {
+    "name": "David Karger",
+    "title": "Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/david-karger/",
+    "program": "CS"
+  },
+  {
+    "name": "Dina Katabi",
+    "title": "Thuan (1990) and Nicole Pham Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/dina-katabi/",
+    "program": "CS"
+  },
+  {
+    "name": "Manolis Kellis",
+    "title": "Professor of CS, [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/manolis-kellis/",
+    "program": "CS"
+  },
+  {
+    "name": "Omar Khattab",
+    "title": "Assistant Professor, TIBCO Founders\u2019 Career Development Professor [AI+D, CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/omar-khattab/",
+    "program": "CS"
+  },
+  {
+    "name": "Tim Kraska",
+    "title": "Associate Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/tim-kraska/",
+    "program": "CS"
+  },
+  {
+    "name": "Steven Leeb",
+    "title": "Emanuel E. Landsman (1958) Professor, [EE and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/steven-leeb/",
+    "program": "CS"
+  },
+  {
+    "name": "Charles Leiserson",
+    "title": "Edwin Sibley Webster Professor; [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/charles-leiserson/",
+    "program": "CS"
+  },
+  {
+    "name": "Ben Lindquist",
+    "title": "Assistant Professor, Leo Marx Career Development Professor in the History and Culture of Science and Technology, shared appointment with Department of History, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/ben-lindquist/",
+    "program": "CS"
+  },
+  {
+    "name": "Barbara Liskov",
+    "title": "Institute Professor (post tenure)",
+    "profile_url": "https://www.eecs.mit.edu/people/barbara-liskov/",
+    "program": "CS"
+  },
+  {
+    "name": "Kuikui Liu",
+    "title": "Elting Morison Career Development Professor, Assistant professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/kuikui-liu/",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew Lo",
+    "title": "Charles E. and Susan T. Harris Professor and the Director of the Laboratory for Financial Engineering in the Sloan School of Management; joint appointment in EECS, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/andrew-lo/",
+    "program": "CS"
+  },
+  {
+    "name": "Nancy Lynch",
+    "title": "NEC Professor of Software Science and Engineering (Post-Tenure), [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/nancy-lynch/",
+    "program": "CS"
+  },
+  {
+    "name": "Samuel Madden",
+    "title": "Faculty Head, CS; Distinguished College of Computing Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/samuel-madden/",
+    "program": "CS"
+  },
+  {
+    "name": "Aleksander M\u0105dry",
+    "title": "Cadence Design Systems Professor, [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/aleksander-madry/",
+    "program": "CS"
+  },
+  {
+    "name": "Wojciech Matusik",
+    "title": "Cadence Design Systems Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/wojciech-matusik/",
+    "program": "CS"
+  },
+  {
+    "name": "Muriel M\u00e9dard",
+    "title": "NEC Professor of Software Science and Engineering, [EE and CS, AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/muriel-m%c3%a9dard/",
+    "program": "CS"
+  },
+  {
+    "name": "Silvio Micali",
+    "title": "Ford Foundation Professor of Engineering(Post-Tenure), [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/silvio-micali/",
+    "program": "CS"
+  },
+  {
+    "name": "Robert Miller",
+    "title": "Education Officer for EECS, Distinguished Professor in EECS, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/rob-miller/",
+    "program": "CS"
+  },
+  {
+    "name": "Ankur Moitra",
+    "title": "Associate Director of the Institute for Data Systems & Society; Norbert Wiener Professor of Mathematics; joint appointment in EECS, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/ankur-moitra/",
+    "program": "CS"
+  },
+  {
+    "name": "Robert Morris",
+    "title": "Professor of CS and Engineering, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/robert-morris/",
+    "program": "CS"
+  },
+  {
+    "name": "Stefanie Mueller",
+    "title": "TIBCO Founders Professor; Associate Professor [CS and EE]",
+    "profile_url": "https://www.eecs.mit.edu/people/stefanie-mueller/",
+    "program": "CS"
+  },
+  {
+    "name": "Anand V Natarajan",
+    "title": "ITT Career Development Professor in Computer Technology; Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/anand-v-natarajan/",
+    "program": "CS"
+  },
+  {
+    "name": "Rachit Nigam",
+    "title": "Computer Architecture",
+    "profile_url": "https://www.eecs.mit.edu/people/rachit-nigam/",
+    "program": "CS"
+  },
+  {
+    "name": "Alan Oppenheim",
+    "title": "Ford Professor of Engineering (Post-Tenure), [EE and CS, AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/alan-oppenheim/",
+    "program": "CS"
+  },
+  {
+    "name": "Asu Ozdaglar",
+    "title": "EECS Department Head; MIT Schwarzman College of Computing Deputy Dean of Academics; MathWorks Professor, [AI+D and EE, CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/asu-ozdaglar/",
+    "program": "CS"
+  },
+  {
+    "name": "Jonathan Ragan-Kelley",
+    "title": "Associate Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/jonathan-ragan-kelley/",
+    "program": "CS"
+  },
+  {
+    "name": "Manish Raghavan",
+    "title": "Drew Houston (2005) Professorship; Assistant Professor / Shared Appointment in Sloan School of Management, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/manish-raghavan/",
+    "program": "CS"
+  },
+  {
+    "name": "Srini Raghuraman",
+    "title": "Lecturer, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/srini-raghuraman/",
+    "program": "CS"
+  },
+  {
+    "name": "Martin Rinard",
+    "title": "Professor of CS and Engineering, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/martin-rinard/",
+    "program": "CS"
+  },
+  {
+    "name": "Ronald Rivest",
+    "title": "Institute Professor (Post-Tenure); Professor Post-Tenure of Computer Science and Engineering, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/ronald-rivest/",
+    "program": "CS"
+  },
+  {
+    "name": "Ronitt Rubinfeld",
+    "title": "Edwin Sibley Webster Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/ronitt-rubinfeld/",
+    "program": "CS"
+  },
+  {
+    "name": "Daniela Rus",
+    "title": "Director, CSAIL; MIT Schwarzman College of Computing Deputy Dean of Research; Panasonic Professor, [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/daniela-rus/",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Sanchez",
+    "title": "Professor of EECS, [CS and EE]",
+    "profile_url": "https://www.eecs.mit.edu/people/daniel-sanchez-martin/",
+    "program": "CS"
+  },
+  {
+    "name": "Arvind Satyanarayan",
+    "title": "Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/arvind-satyanarayan/",
+    "program": "CS"
+  },
+  {
+    "name": "Nir Shavit",
+    "title": "Professor of EECS, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/nir-shavit/",
+    "program": "CS"
+  },
+  {
+    "name": "Julian Shun",
+    "title": "Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/julian-shun/",
+    "program": "CS"
+  },
+  {
+    "name": "Armando Solar-Lezama",
+    "title": "Distinguished Professor of Computing, MIT Schwarzman College of Computing; Professor of EECS, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/armando-solar-lezama/",
+    "program": "CS"
+  },
+  {
+    "name": "Justin Solomon",
+    "title": "Associate Professor of EECS, [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/justin-solomon/",
+    "program": "CS"
+  },
+  {
+    "name": "Alfred Spector",
+    "title": "Professor of Practice, [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/alfred-spector/",
+    "program": "CS"
+  },
+  {
+    "name": "Gerald Sussman",
+    "title": "Panasonic Professor, [CS and EE, AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/gerald-sussman/",
+    "program": "CS"
+  },
+  {
+    "name": "Vivienne Sze",
+    "title": "Professor, [EE and CS, AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/vivienne-sze/",
+    "program": "CS"
+  },
+  {
+    "name": "Peter Szolovits",
+    "title": "Professor of Computer Science and Engineering (Post-Tenure); [AI+D and CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/peter-szolovits/",
+    "program": "CS"
+  },
+  {
+    "name": "Vinod Vaikuntanathan",
+    "title": "Ford Foundation Professor of Engineering, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/vinod-vaikuntanathan/",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew Wang",
+    "title": "Lecturer, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/andrew-wang/",
+    "program": "CS"
+  },
+  {
+    "name": "Ryan Williams",
+    "title": "Professor of EECS, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/ryan-williams/",
+    "program": "CS"
+  },
+  {
+    "name": "Virginia Vassilevska Williams",
+    "title": "Professor, [CS and AI+D]",
+    "profile_url": "https://www.eecs.mit.edu/people/virginia-williams/",
+    "program": "CS"
+  },
+  {
+    "name": "Mengjia Yan",
+    "title": "Associate Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/mengjia-yan/",
+    "program": "CS"
+  },
+  {
+    "name": "Nickolai Zeldovich",
+    "title": "Joan and Irwin M. (1957) Jacobs Professor, [CS]",
+    "profile_url": "https://www.eecs.mit.edu/people/nickolai-zeldovich/",
+    "program": "CS"
+  },
+  {
+    "name": "Faculty Leading Excellence in Finance",
+    "title": "MIT Sloan\u2019s finance faculty are world-renowned thinkers who combine original insights and breakthrough ideas with a practical approach to finance education.",
+    "profile_url": "https://mitsloan.mit.edu/faculty/academic-groups/finance/about-us",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Juan Antolin-Diaz",
+    "title": "Juan Antolin-Diaz is an Assistant Professor of Finance at the MIT Sloan School of Management. \nHis research focuses on macroeconomics, asset pricing, and Bayesian econometrics, with publications in journals including the American Economic Review,\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/juan-antolin-diaz",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Paul Asquith",
+    "title": "Paul Asquith is the Gordon Y Billard Professor of Finance\u00a0and a Professor of Finance at the MIT Sloan School of Management. Asquith is a specialist in corporate finance and a media source for the field of corporate finance and control, including\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/paul-asquith",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Hui Chen",
+    "title": "Hui Chen is the Nomura Professor of Finance and a Professor of Finance at the MIT Sloan School of Management. His research focuses on asset pricing and its connections with corporate finance. Chen is particularly interested in the interactions\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/hui-chen",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Taha Choukhmane",
+    "title": "",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/taha-choukhmane",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "John C. Cox",
+    "title": "John Cox is the Nomura Professor of Finance, Emeritus at the MIT Sloan School of Management. A leading authority on corporate finance and finance theory, Cox has developed an inter-temporal financial model broad enough to include the fundamental\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/john-c-cox",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Maryam Farboodi",
+    "title": "Maryam Farboodi is an Associate Professor of Finance at the MIT Sloan School of Management. She is an applied theorist whose research focuses on the economics of big data with applications to finance and macroeconomics. She has developed\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/maryam-farboodi",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Gary Gensler",
+    "title": "Gary Gensler\u00a0is Professor of the Practice of Global Economics and Management as well as of Finance at the MIT Sloan School of Management. He conducts research and teaches on artificial intelligence, finance, financial technology, and public policy\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/gary-gensler",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Leonid Kogan",
+    "title": "Leonid Kogan is the Nippon Telegraph and Telephone Professor of Management and a Professor of Finance at the MIT Sloan School of Management. He is also the faculty leader for the MFin degree program.\nPrior to MIT Sloan, Kogan taught at the Wharton\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/leonid-kogan",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Tong Liu",
+    "title": "Tong Liu is the Judy C. Lewent (1972) and Mark Shapiro Career Development Assistant Professor of Finance and an Assistant Professor of Finance at the MIT Sloan School of Management.\nTong\u2019s research sits at the intersection of corporate finance,\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/tong-liu",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Andrew W. Lo",
+    "title": "Andrew W. Lo is the Charles E. and Susan T. Harris Professor at the MIT Sloan School of Management\u00a0and\u00a0the director of MIT's Laboratory for Financial Engineering. He\u00a0is also a Principal Investigator at the Computer Science and Artificial\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/andrew-w-lo",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Deborah J. Lucas",
+    "title": "Deborah Lucas is the Sloan Distinguished Professor of Finance at the MIT Sloan School of Management and Director of the MIT Golub Center for Finance and Policy.\nLucas\u2019s recent research lies at the intersection of finance and policy, with a focus on\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/deborah-j-lucas",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Robert C. Merton",
+    "title": "Robert C. Merton is the School of Management Distinguished Professor of Finance at MIT Sloan School of Management, and the John and Natty McArthur University Professor Emeritus at Harvard University. He was the George Fisher Baker Professor of\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Lira Mota",
+    "title": "Lira Mota is the Class of 1958 Career Development Professor\u00a0and Assistant Professor of Finance at\u00a0MIT Sloan School of\u00a0Management.\u00a0\nHer research lies at the intersection of asset pricing, macrofinance, and corporate finance. Much of her work examines\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/lira-mota",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Stewart Myers",
+    "title": "Stewart C. Myers is the Robert C. Merton (1970) Professor of Finance, Emeritus at the MIT Sloan School of Management.\u00a0  Myers is past President of the American Finance Association, a Research Associate at the National Bureau of Economic Research and\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/stewart-myers",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Christopher J. Palmer",
+    "title": "Christopher Palmer is the Eastman Kodak Associate Professor of Management and an Associate Professor of Finance at the MIT Sloan School of Management where he teaches corporate finance. His research focuses on how credit, real estate, and labor\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/christopher-j-palmer",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Jonathan A. Parker",
+    "title": "Jonathan A. Parker is the Robert C. Merton (1970) Professor of Financial Economics, a codirector of both the MIT Sloan Consumer Finance Initiative and the MIT Golub Center for Finance and Policy, and is Area Head of Economics, Finance, and\u2026",
+    "profile_url": "https://mitsloan.mit.edu/shared/ods/pronunciation?PersonID=55769",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Lawrence D. W. Schmidt",
+    "title": "",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/lawrence-d-w-schmidt",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Antoinette Schoar",
+    "title": "Antoinette Schoar is the Stewart C. Myers-Horn Family Professor of Finance, MIT Sloan School of Management. \nShe holds a PhD in Economics from the University of Chicago and an undergraduate degree from Germany. \nHer research interests span from\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/antoinette-schoar",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Kerry Y. Siani",
+    "title": "Kerry Siani is the Class of 1958 Career Development Assistant Professor and an Assistant Professor of Finance at the MIT Sloan School of Management. Siani does research on capital markets and their interaction with policy and the real economy. Her\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/kerry-y-siani",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "David Thesmar",
+    "title": "David Thesmar is the\u00a0Franco Modigliani Professor of Financial Economics\u00a0and\u00a0a Professor of Finance at the MIT Sloan School of Management. He is an expert in corporate finance, financial intermediation, entrepreneurship, and behavioral economics\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/david-thesmar",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Adrien Verdelhan",
+    "title": "Adrien Verdelhan is the Stephens Naphtal\u00a0 Professor of Finance and a\u00a0 Professor of Finance at the MIT Sloan School of Management. His research focuses on measures of systematic risk in financial markets, particularly in currency and sovereign bond\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/adrien-verdelhan",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Emil Verner",
+    "title": "",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/emil-verner",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Jiang Wang",
+    "title": "Jiang Wang is the Mizuho Financial Group Professor\u00a0and a Professor of Finance at the MIT Sloan School of Management. Wang\u2019s research focuses on the pricing of financial assets and investment and risk management. He is currently working on the\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/jiang-wang",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Haoxiang Zhu",
+    "title": "Haoxiang Zhu is the Gordon Y Billard Associate Professor of Management and Finance at the MIT Sloan School of Management.\nHis research focuses primarily on asset pricing, with particular emphasis on market structure and market design. He has\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/haoxiang-zhu",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Stephen Charles Mehos",
+    "title": "",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/stephen-charles-mehos",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Nathaniel Gregory",
+    "title": "Nat Gregory is a Senior Lecturer at the MIT Sloan School of Management. Before joining MIT Sloan School of Management in the fall of 2013, Nat Gregory was Clinical Professor of Finance at the University of Chicago Booth School of Business, where he\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/nathaniel-gregory",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Ted Keith",
+    "title": "",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/ted-keith",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Mark P. Kritzman",
+    "title": "Mark P. Kritzman is a Senior Lecturer in Finance at the MIT Sloan School of Management.\nHe is the recipient of the 2025 James R. Vertin Research Award from the CFA Institute Research Foundation. Kritzman is also the president and chief executive\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/mark-p-kritzman",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Paul F. Mende",
+    "title": "Paul Mende is a Senior Lecturer in the Finance Group at the MIT Sloan School of Management. Mende co-founded, co-owned, and served as director of research from 2002 to 2010 for Fort Hill Capital Management, LLC, a hedge fund specializing in equity\u2026",
+    "profile_url": "https://mitsloan.mit.edu/shared/ods/pronunciation?PersonID=50612",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Piero Augusto Novelli",
+    "title": "",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/piero-augusto-novelli",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Gita R. Rao",
+    "title": "Gita Rao\u00a0is a Senior Lecturer in Finance, and Associate Faculty Director of the Master of Finance program at the MIT Sloan School of Management. She joined the MIT Sloan finance faculty with over two decades of experience in global investing, asset\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/gita-r-rao",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Matthew Rothman",
+    "title": "Matthew Rothman is a Senior Lecturer in Finance at the MIT Sloan School of Management. He is also the head of statistical arbitrage strategies business at Millennium Management LLC (https://www.mlp.com).\nMatthew has held a variety of positions both\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/matthew-rothman",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Carl Stjernfeldt",
+    "title": "Carl Stjernfeldt is a Lecturer at the MIT Sloan School of Management. At ArcLight, Carl is focused on energy transition related investments, across a wide range of market segments and deal stages.\u00a0Before ArcLight, Carl headed up the Corporate\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/carl-stjernfeldt",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Egor Matveyev",
+    "title": "Egor Matveyev is a Senior Lecturer and Research Scientist in Finance\u00a0at the MIT Sloan School of Management. His research interests are in the fields of corporate finance, organizational economics, and corporate governance. Matveyev\u2019s work has\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/egor-matveyev",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Matthew Rhodes-Kropf",
+    "title": "Matthew Rhodes-Kropf is a Senior Lecturer in the Finance department at MIT Sloan where he teaches entrepreneurship. Rhodes-Kropf is also a managing partner at Tectonic Ventures. He is well known for his expertise in venture capital and\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/matthew-rhodes-kropf",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Hong Ru",
+    "title": "Hong Ru is a Visiting Associate Professor of Finance at MIT Sloan School of Management, while also holding the position of tenured Associate Professor within the Banking & Finance division at Nanyang Business School, NTU\u200b. His research interests\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/hong-ru",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Deniz Aydin",
+    "title": "",
+    "profile_url": "https://sites.google.com/view/denizaydin",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Lawrence Weiss",
+    "title": "Lawrence A. Weiss is a Senior Lecturer in Finance at MIT-Sloan. \nHe has previously served on the faculties of McGill, Tulane, MIT, INSEAD, IMD, LBS, Georgetown, and Tufts. Weiss received his B. Com, Diploma in public accounting and MBA from McGill\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/lawrence-weiss",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Daron Acemoglu",
+    "title": "Daron Acemoglu is an Institute Professor of Economics in the Department of Economics at the Massachusetts Institute of Technology and also affiliated with the National Bureau Economic Research, and the Center for Economic Policy Research.\nIn 2024,\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/daron-acemoglu",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Dimitris Bertsimas",
+    "title": "Dimitris Bertsimas is the\u00a0Boeing Leaders for Global Operations Professor of Management, a Professor of Operations Research, and the Associate Dean, Online Education & Artificial Intelligence. He was named Vice Provost for Open Learning in September\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/dimitris-bertsimas",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Ricardo Caballero",
+    "title": "Ford International Professor of Economics",
+    "profile_url": "https://economics.mit.edu/people/faculty/ricardo-caballero",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Munther A. Dahleh",
+    "title": "Munther A. Dahleh is the William A. Coolidge Professor in the Department of Electrical Engineering and Computer Science at MIT, and the Director of the Institute for Data, Systems, and Society (IDSS). He is also affiliated with MIT\u2019s Laboratory for\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/munther-a-dahleh",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Amy Finkelstein",
+    "title": "John & Jennie S. MacDonald Professor of Economics",
+    "profile_url": "https://economics.mit.edu/people/faculty/amy-finkelstein",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Kristin J. Forbes",
+    "title": "Kristin Forbes is the Jerome and Dorothy Lemelson Professor of Management and Global Economics at MIT\u2019s Sloan School of Management.\nShe has regularly rotated between academia and senior policy positions. From 2014-2017 she was an External Member of\u2026",
+    "profile_url": "https://mitsloan.mit.edu/shared/ods/pronunciation?PersonID=41475",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Bengt Holmstrom",
+    "title": "Bengt Holmstrom is the Paul A. Samuelson Professor of Economics at MIT, where he also was head of the Economics Department from 2003-2006.\u00a0 He holds a joint appointment with MIT\u2019s Sloan School of Management. \u00a0 \u00a0Holmstrom is a Fellow of the American\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/bengt-holmstrom",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "S.P. Kothari",
+    "title": "S.P. Kothari is Gordon Y Billard Professor of Accounting and Finance at MIT\u2019s Sloan School of Management.\u00a0Professor Kothari has senior executive experience in government, academia, and industry with expertise in strategic and policy issues,\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/s-p-kothari",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Parag Pathak",
+    "title": "Parag A. Pathak is a Professor of Economics at MIT, found\u00ading co-director of the NBER Working Group on Market Design, and founder of MIT's School Effectiveness and Inequality Initiative (SEII), a laboratory focused on education, human capital, and\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/parag-pathak",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Robert S. Pindyck",
+    "title": "Robert Pindyck is the Bank of Tokyo-Mitsubishi Ltd. Professor in Finance and Economics and a\u00a0Professor of Applied Economics at the MIT Sloan School of Management. Pindyck\u2019s most recent research focuses on economic policies related to rare disasters,\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/robert-s-pindyck",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Tomaso A. Poggio",
+    "title": "Tomaso A. Poggio is the Eugene McDermott Professor in the Department of Brain & Cognitive Sciences at MIT and the director of the new NSF Center for Brains, Minds and Machines at MIT, with managing partners at Harvard University and Cornell\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/tomaso-a-poggio",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "James Michael Poterba",
+    "title": "James Poterba is the Mitsui Professor of Economics at MIT and the President of the National Bureau of Economic Research, a non-profit research organization with nearly 1400 affiliated economists. He has served as President of the Eastern Economic\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/james-michael-poterba",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Roberto Rigobon",
+    "title": "Roberto Rigobon is the Society of Sloan Fellows Professor of Applied Economics at the MIT Sloan School of Management, a research associate with the National Bureau of Economic Research, and a Visiting Professor at IESA (Venezuela).Roberto is a\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/roberto-rigobon",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Eric So",
+    "title": "Eric So is the Sloan Distinguished Professor of Global Economics and Behavioral Science\u00a0and Professor, Global Economics and Management at MIT Sloan, where he studies how human nature and technology interact with incentives to shape decision making\u2026",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/eric-so",
+    "program": "MFin (Sloan)"
+  },
+  {
+    "name": "Ivan Werning",
+    "title": "",
+    "profile_url": "https://mitsloan.mit.edu/faculty/directory/ivan-werning",
+    "program": "MFin (Sloan)"
+  }
+]

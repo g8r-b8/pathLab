@@ -1,0 +1,130 @@
+[
+  {
+    "id": "school::Baruch",
+    "type": "school",
+    "label": "Baruch",
+    "papers": 196,
+    "dominant_field": "Mathematics",
+    "color": "#ffa24a"
+  },
+  {
+    "id": "school::Berkeley",
+    "type": "school",
+    "label": "Berkeley",
+    "papers": 2897,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::Stanford",
+    "type": "school",
+    "label": "Stanford",
+    "papers": 444,
+    "dominant_field": "Mathematics",
+    "color": "#ffa24a"
+  },
+  {
+    "id": "school::Boston University",
+    "type": "school",
+    "label": "Boston University",
+    "papers": 2076,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::Brown",
+    "type": "school",
+    "label": "Brown",
+    "papers": 1205,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::CMU",
+    "type": "school",
+    "label": "CMU",
+    "papers": 2933,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::Cambridge",
+    "type": "school",
+    "label": "Cambridge",
+    "papers": 4516,
+    "dominant_field": "Physics and Astronomy",
+    "color": "#b07cff"
+  },
+  {
+    "id": "school::MIT",
+    "type": "school",
+    "label": "MIT",
+    "papers": 164,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::Columbia",
+    "type": "school",
+    "label": "Columbia",
+    "papers": 1666,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::Cornell",
+    "type": "school",
+    "label": "Cornell",
+    "papers": 2869,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::Duke",
+    "type": "school",
+    "label": "Duke",
+    "papers": 518,
+    "dominant_field": "Mathematics",
+    "color": "#ffa24a"
+  },
+  {
+    "id": "school::ETH Zurich",
+    "type": "school",
+    "label": "ETH Zurich",
+    "papers": 1440,
+    "dominant_field": "Mathematics",
+    "color": "#ffa24a"
+  },
+  {
+    "id": "school::Ecole Polytechnique / Sorbonne",
+    "type": "school",
+    "label": "Ecole Polytechnique / Sorbonne",
+    "papers": 241,
+    "dominant_field": "Economics, Econometrics and Finance",
+    "color": "#bb8566"
+  },
+  {
+    "id": "school::Georgia Tech",
+    "type": "school",
+    "label": "Georgia Tech",
+    "papers": 1037,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::Harvard",
+    "type": "school",
+    "label": "Harvard",
+    "papers": 428,
+    "dominant_field": "Computer Science",
+    "color": "#4fb3ff"
+  },
+  {
+    "id": "school::LSE",
+    "type": "school",
+    "label": "LSE",
+    "papers": 27,
+    "dominant_field": "Biochemistry, Genetics and Molecular Biology",
+    "color": "#f08bd2"
+  }
+]

@@ -1,0 +1,764 @@
+[
+  {
+    "name": "Beatrice Acciaio",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~beacciaio",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Habib Ammari",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~hammari",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Paul Biran",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~biranp",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Peter L. B\u00fchlmann",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~peterbu",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Yuansi Chen",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~chenyua",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Patrick Cheridito",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~patrickc",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Manfred Einsiedler",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~einsiedl",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Alessio Figalli",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~afigalli",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Ralf Hiptmair",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~ralfh",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Norbert Hungerb\u00fchler",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~buhler",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Mikaela Iacobelli",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~imikaela",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Emmanuel Kowalski",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~kowalske",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Urs Lang",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~lang",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Svitlana Mayboroda",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~smayboroda",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Siddhartha Mishra",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~smishra",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Rahul Pandharipande",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~rahul",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Jonas Peters",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~jopeters",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Dylan Possama\u00ef",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~pdylan",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Tristan Rivi\u00e8re",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~triviere",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Christoph Schwab",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~schwabp",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Martin Schweizer",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mschweiz",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Joaquim Serra",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~serraj",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Sobhan Seyfaddini",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~sseyfaddini",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Benjamin Sudakov",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~sudakovb",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Vincent Tassion",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~vtassion",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Josef Teichmann",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~jteichma",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Robert Weismantel",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~weismant",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Thomas Hans Willwacher",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~wilthoma",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Rico Zenklusen",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~ricoz",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Sarah Zerbes",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~zerbess",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Johanna Ziegel",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~ziegelj",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Meike Akveld",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~makveld",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Fadoua Balabdaoui",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~fadouab",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Lorenz Halbeisen",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~halorenz",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "\u00d6zlem Imamoglu",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~oezlemi",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Mario Valentin W\u00fcthrich",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~wmario",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Hyunju Kwon",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~hyukwon",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Alexander Caspar",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~caspara",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Carina Geldhauser",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~cgeldhauser",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Vasile Catrinel Gradinaru",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~gvasile",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Roger K\u00e4ppeli",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~karoger",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Markus Kalisch",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~kalischm",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Laura Kobel-Keller",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~kellerla",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Lukas Lewark",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~llewark",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Lukas Meier",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~meierluk",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Fabio Sigrist",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~fsigrist",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Andreas Steiger",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~asteiger",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Fabian Ziltener",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~fziltener",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Hans B\u00fchlmann",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~hbuhl",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Marc Burger",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~burger",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Demetrios Christodoulou",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~dchristo",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Freddy Delbaen",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~delbaen",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Paul Embrechts",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~embrecht",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Erwin Engeler",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~engeler",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Giovanni Felder",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~felder",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Komei Fukuda",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~fukudak",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Alois Gisler",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~agisler",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Martin Gutknecht",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mhg",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Alessandra Iozzi",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~aiozzi",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Urs Kirchgraber",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~kurs",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Horst Kn\u00f6rrer",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~khorst",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Max Albert Knus",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mknus",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Hans-Rudolf K\u00fcnsch",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~hkuensch",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Hans-Jakob L\u00fcthi",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~hluethi",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Martin M\u00e4chler",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~maechler",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Nicolai Meinshausen",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~nicolai",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Guido Mislin",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mislin",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Kaspar Nipp",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~nipp",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Wesley Petersen",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~wpp",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Richard Pink",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~pinkri",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Werner Stahel",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~stahel",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Urs Stammbach",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~stammb",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Daniel Stoffer",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~stoffer",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Michael Struwe",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~struwe",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Alain-Sol Sznitman",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~alains",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "J\u00f6rg Waldvogel",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~joergw",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Gisbert W\u00fcstholz",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~wgisbert",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Jonas Blessing",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~jblessing",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Samir Canning",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~scanning",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "William Cooperman",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~wcooperman",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Ipsita Datta",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~dattai",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Jean-Loup Dupret",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~jdupret",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Tobias Fissler",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~tfissler",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Stefan Kuhlmann",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~skuhlmann",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Damaris Meier",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~damameier",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Philipp Schmocker",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~philschm",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Kartik Waghmare",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~kwaghmare",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Peter Whalley",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~pwhalley",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Giovanni Ambrosioni",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~ambrosig",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Konstantin Andritsch",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~kandritsch",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Giacomo Colombo",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~gcolom",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Lycka Drakengren",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~ldrakengren",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Jeremy Feusi",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~jfeusi",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Antoine Gagnebin",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~agagnebin",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Selim Gatti",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~segatti",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Georgios Gavrilopoulos",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~ggavrilopoul",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Tim Gehrunger",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~timge",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Matilde Gianocca",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~gimatild",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Matthias Gr\u00fctzner",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mgruetzner",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Anastasiia Holovchak",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~aholovchak",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Victor Jaeck",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~vjaeck",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Anastasia Kireeva",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~akireeva",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Tian Lan",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~tialan",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Antonio Marini",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~marinia",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Aleksa Milojevic",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~amilojevi",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Francesco Naccarato",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~fnaccarat",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Petar Nizic-Nikolac",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~pnizic",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Tengyingzi Perrin",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~tengma",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Chiara Rossato",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~crossato",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Daria Sakhanda",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~sdaria",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Maybritt Schillinger",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mschillinger",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Jonathan Schnell",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~schnellj",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Baptiste Serraille",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~bserraille",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Thomas Stucker",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~tstucker",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Matthew Tamayo-Rios",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mtamayo",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Ibrahim Trifa",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~itrifa",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Alexander Uhlmann",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~auhlmann",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Ana Marija Vego",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~avego",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Georg Anegg",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~ganegg",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Cornelia Busch",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~buschco",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Denise K\u00fcnzli",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~dkuenzli",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Hanspeter Scherbel",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~scherbel",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Kaloyan Slavov",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~kslavov",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Ruedi Suter",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~suterr",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Mathias Mader",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~maderm",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Michele Marcionelli",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~mmarcio",
+    "program": "Quantitative Finance"
+  },
+  {
+    "name": "Irene Schl\u00f6nvogt",
+    "title": "Professor",
+    "profile_url": "https://people.math.ethz.ch/~is",
+    "program": "Quantitative Finance"
+  }
+]

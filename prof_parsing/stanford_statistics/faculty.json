@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Emmanuel J. Cand\u00e8s",
+    "title": "harmonic analysis high-dimensional statistics signal processing information theory",
+    "profile_url": "https://statistics.stanford.edu/people/emmanuel-j-candes",
+    "program": "Statistics"
+  },
+  {
+    "name": "Sourav Chatterjee",
+    "title": "probability theory",
+    "profile_url": "https://statistics.stanford.edu/people/sourav-chatterjee",
+    "program": "Statistics"
+  },
+  {
+    "name": "Amir Dembo",
+    "title": "probability theory information theory stochastic processes",
+    "profile_url": "https://statistics.stanford.edu/people/amir-dembo",
+    "program": "Statistics"
+  },
+  {
+    "name": "Persi Diaconis",
+    "title": "probability theory Bayesian statistics statistical computing combinatorics",
+    "profile_url": "https://statistics.stanford.edu/people/persi-diaconis",
+    "program": "Statistics"
+  },
+  {
+    "name": "David Donoho",
+    "title": "harmonic analysis signal processing deep learning compressed sensing",
+    "profile_url": "https://statistics.stanford.edu/people/david-donoho",
+    "program": "Statistics"
+  },
+  {
+    "name": "Bradley Efron",
+    "title": "bootstrap biostatistics Bayesian statistics",
+    "profile_url": "https://statistics.stanford.edu/people/bradley-efron",
+    "program": "Statistics"
+  },
+  {
+    "name": "Emily B. Fox",
+    "title": "machine learning time series machine learning for health computational neuroscience",
+    "profile_url": "https://statistics.stanford.edu/people/emily-b-fox",
+    "program": "Statistics"
+  },
+  {
+    "name": "Jerome H. Friedman",
+    "title": "machine learning data mining",
+    "profile_url": "https://statistics.stanford.edu/people/jerome-h-friedman",
+    "program": "Statistics"
+  },
+  {
+    "name": "Trevor J. Hastie",
+    "title": "statistical learning machine learning statistical computing data science biostatistics",
+    "profile_url": "https://statistics.stanford.edu/people/trevor-j-hastie",
+    "program": "Statistics"
+  },
+  {
+    "name": "Susan Holmes",
+    "title": "phylogenetic trees computational statistics bootstrap nonparametric computer intensive methods multivariate analysis data mining",
+    "profile_url": "https://statistics.stanford.edu/people/susan-holmes",
+    "program": "Statistics"
+  },
+  {
+    "name": "Iain Johnstone",
+    "title": "biostatistics decision theory estimation theory asymptotics signal processing",
+    "profile_url": "https://statistics.stanford.edu/people/iain-johnstone",
+    "program": "Statistics"
+  },
+  {
+    "name": "Andrea Montanari",
+    "title": "high-dimensional statistics machine learning probability theory",
+    "profile_url": "https://statistics.stanford.edu/people/andrea-montanari",
+    "program": "Statistics"
+  },
+  {
+    "name": "Art B. Owen",
+    "title": "empirical likelihood Monte Carlo bioinformatics",
+    "profile_url": "https://statistics.stanford.edu/people/art-b-owen",
+    "program": "Statistics"
+  },
+  {
+    "name": "Joseph P. Romano",
+    "title": "bootstrap subsampling and resampling methods multiple hypothesis testing large sample theory econometrics",
+    "profile_url": "https://statistics.stanford.edu/people/joseph-p-romano",
+    "program": "Statistics"
+  },
+  {
+    "name": "Chiara Sabatti",
+    "title": "Bayesian statistics computational biology statistical genetics",
+    "profile_url": "https://statistics.stanford.edu/people/chiara-sabatti",
+    "program": "Statistics"
+  },
+  {
+    "name": "David O. Siegmund",
+    "title": "probability theory genetic mapping nonlinear regression",
+    "profile_url": "https://statistics.stanford.edu/people/david-o-siegmund",
+    "program": "Statistics"
+  },
+  {
+    "name": "Paul Switzer",
+    "title": "space-time statistics trend detection monitoring design",
+    "profile_url": "https://statistics.stanford.edu/people/paul-switzer",
+    "program": "Statistics"
+  },
+  {
+    "name": "Jonathan Taylor",
+    "title": "Gaussian processes stochastic processes differential geometric methods",
+    "profile_url": "https://statistics.stanford.edu/people/jonathan-taylor",
+    "program": "Statistics"
+  },
+  {
+    "name": "Robert Tibshirani",
+    "title": "statistical learning machine learning applied statistics biostatistics",
+    "profile_url": "https://statistics.stanford.edu/people/robert-tibshirani",
+    "program": "Statistics"
+  },
+  {
+    "name": "Guenther Walther",
+    "title": "mixture analysis flow cytometry astrophysics computational statistics",
+    "profile_url": "https://statistics.stanford.edu/people/guenther-walther",
+    "program": "Statistics"
+  },
+  {
+    "name": "Wing Hung Wong",
+    "title": "computational biology multivariate analysis statistical inference machine learning",
+    "profile_url": "https://statistics.stanford.edu/people/wing-hung-wong",
+    "program": "Statistics"
+  },
+  {
+    "name": "John Duchi",
+    "title": "machine learning information theory stochastic optimization",
+    "profile_url": "https://statistics.stanford.edu/people/john-duchi",
+    "program": "Statistics"
+  },
+  {
+    "name": "Julia Palacios",
+    "title": "Gaussian processes graphical models statistical genetics Bayesian statistics evolutionary genomics",
+    "profile_url": "https://statistics.stanford.edu/people/julia-palacios",
+    "program": "Statistics"
+  },
+  {
+    "name": "Dennis Sun",
+    "title": "statistical software statistics education data science signal processing public health",
+    "profile_url": "https://statistics.stanford.edu/people/dennis-sun",
+    "program": "Statistics"
+  },
+  {
+    "name": "Scott Linderman",
+    "title": "machine learning computational neuroscience",
+    "profile_url": "https://statistics.stanford.edu/people/scott-linderman",
+    "program": "Statistics"
+  },
+  {
+    "name": "Dominik Rothenh\u00e4usler",
+    "title": "causal inference distributional robustness high-dimensional statistics graphical models heterogeneous data",
+    "profile_url": "https://statistics.stanford.edu/people/dominik-rothenhausler",
+    "program": "Statistics"
+  },
+  {
+    "name": "Tselil Schramm",
+    "title": "algorithms optimization machine learning computational statistics high-dimensional statistics",
+    "profile_url": "https://statistics.stanford.edu/people/tselil-schramm",
+    "program": "Statistics"
+  },
+  {
+    "name": "Brian Trippe",
+    "title": "probabilistic machine learning Bayesian computation computational biology protein engineering",
+    "profile_url": "https://statistics.stanford.edu/people/brian-trippe",
+    "program": "Statistics"
+  },
+  {
+    "name": "Tijana Zrnic",
+    "title": "performative prediction prediction-powered inference active inference selection bias",
+    "profile_url": "https://statistics.stanford.edu/people/tijana-zrnic",
+    "program": "Statistics"
+  },
+  {
+    "name": "Barbara Engelhardt",
+    "title": "structured biomedical data models",
+    "profile_url": "https://statistics.stanford.edu/people/barbara-engelhardt",
+    "program": "Statistics"
+  },
+  {
+    "name": "Hua Tang",
+    "title": "statistical genetics computational biology population genomics",
+    "profile_url": "https://statistics.stanford.edu/people/hua-tang",
+    "program": "Statistics"
+  },
+  {
+    "name": "Lu Tian",
+    "title": "personalized medicine randomized clinical trials survival analysis meta-analysis",
+    "profile_url": "https://statistics.stanford.edu/people/lu-tian",
+    "program": "Statistics"
+  },
+  {
+    "name": "Mike Baiocchi",
+    "title": "causal inference",
+    "profile_url": "https://statistics.stanford.edu/people/mike-baiocchi",
+    "program": "Statistics"
+  },
+  {
+    "name": "Percy Shuo Liang",
+    "title": "machine learning natural language processing",
+    "profile_url": "https://statistics.stanford.edu/people/percy-shuo-liang",
+    "program": "Statistics"
+  },
+  {
+    "name": "Benjamin Nachman",
+    "title": "machine learning statistics for the physical sciences",
+    "profile_url": "https://statistics.stanford.edu/people/benjamin-nachman",
+    "program": "Statistics"
+  },
+  {
+    "name": "Julia Salzman",
+    "title": "applied statistics bioinformatics deep learning",
+    "profile_url": "https://statistics.stanford.edu/people/julia-salzman",
+    "program": "Statistics"
+  },
+  {
+    "name": "Stefan Wager",
+    "title": "causal inference machine learning",
+    "profile_url": "https://statistics.stanford.edu/people/stefan-wager",
+    "program": "Statistics"
+  },
+  {
+    "name": "Lihua Lei",
+    "title": "multiple hypothesis testing causal inference high-dimensional statistics optimization econometrics",
+    "profile_url": "https://statistics.stanford.edu/people/lihua-lei",
+    "program": "Statistics"
+  },
+  {
+    "name": "John Chambers",
+    "title": "statistical computing data science data visualization",
+    "profile_url": "https://statistics.stanford.edu/people/john-chambers",
+    "program": "Statistics"
+  },
+  {
+    "name": "Lester Mackey",
+    "title": "high-dimensional statistics machine learning algorithms",
+    "profile_url": "https://statistics.stanford.edu/people/lester-mackey",
+    "program": "Statistics"
+  },
+  {
+    "name": "Jacqueline Meulman",
+    "title": "nonlinear multivariate analysis",
+    "profile_url": "https://statistics.stanford.edu/people/jacqueline-meulman",
+    "program": "Statistics"
+  },
+  {
+    "name": "Balasubramanian Narasimhan",
+    "title": "statistical computing bioinformatics machine learning clinical trials",
+    "profile_url": "https://statistics.stanford.edu/people/balasubramanian-narasimhan",
+    "program": "Statistics"
+  }
+]

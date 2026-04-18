@@ -1,0 +1,232 @@
+[
+  {
+    "source": "school::MIT",
+    "target": "program::Computer Science",
+    "weight": 84
+  },
+  {
+    "source": "school::MIT",
+    "target": "program::MFE / MFin",
+    "weight": 54
+  },
+  {
+    "source": "school::Columbia",
+    "target": "program::Computer Science",
+    "weight": 71
+  },
+  {
+    "source": "school::Columbia",
+    "target": "program::MFE / MFin",
+    "weight": 28
+  },
+  {
+    "source": "school::CMU",
+    "target": "program::Computer Science",
+    "weight": 133
+  },
+  {
+    "source": "school::CMU",
+    "target": "program::MFE / MFin",
+    "weight": 27
+  },
+  {
+    "source": "school::Princeton",
+    "target": "program::MFE / MFin",
+    "weight": 41
+  },
+  {
+    "source": "school::Oxford",
+    "target": "program::Finance (Business)",
+    "weight": 20
+  },
+  {
+    "source": "school::UChicago",
+    "target": "program::MFE / MFin",
+    "weight": 21
+  },
+  {
+    "source": "school::Berkeley",
+    "target": "program::Computer Science",
+    "weight": 133
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "program::Computer Science",
+    "weight": 52
+  },
+  {
+    "source": "school::Georgia Tech",
+    "target": "program::MFE / MFin",
+    "weight": 1
+  },
+  {
+    "source": "school::Harvard",
+    "target": "program::Computer Science",
+    "weight": 27
+  },
+  {
+    "source": "school::Cornell",
+    "target": "program::Computer Science",
+    "weight": 143
+  },
+  {
+    "source": "school::Cornell",
+    "target": "program::MFE / MFin",
+    "weight": 13
+  },
+  {
+    "source": "school::Imperial College London",
+    "target": "program::Computer Science",
+    "weight": 17
+  },
+  {
+    "source": "school::NYU Courant",
+    "target": "program::MFE / MFin",
+    "weight": 20
+  },
+  {
+    "source": "school::NYU Tandon",
+    "target": "program::Computer Science",
+    "weight": 90
+  },
+  {
+    "source": "school::NYU Tandon",
+    "target": "program::MFE / MFin",
+    "weight": 58
+  },
+  {
+    "source": "school::Stanford",
+    "target": "program::Statistics",
+    "weight": 42
+  },
+  {
+    "source": "school::Yale",
+    "target": "program::Statistics",
+    "weight": 34
+  },
+  {
+    "source": "school::Northwestern",
+    "target": "program::Computer Science",
+    "weight": 102
+  },
+  {
+    "source": "school::Duke",
+    "target": "program::Statistics",
+    "weight": 40
+  },
+  {
+    "source": "school::Penn",
+    "target": "program::Computer Science",
+    "weight": 69
+  },
+  {
+    "source": "school::Penn",
+    "target": "program::Finance (Business)",
+    "weight": 74
+  },
+  {
+    "source": "school::UCSD",
+    "target": "program::Computer Science",
+    "weight": 180
+  },
+  {
+    "source": "school::Boston University",
+    "target": "program::Computer Science",
+    "weight": 89
+  },
+  {
+    "source": "school::Brown",
+    "target": "program::Computer Science",
+    "weight": 74
+  },
+  {
+    "source": "school::LSE",
+    "target": "program::MFE / MFin",
+    "weight": 110
+  },
+  {
+    "source": "school::Cambridge",
+    "target": "program::Computer Science",
+    "weight": 684
+  },
+  {
+    "source": "school::UCLA",
+    "target": "program::Computer Science",
+    "weight": 81
+  },
+  {
+    "source": "school::UT Austin",
+    "target": "program::Computer Science",
+    "weight": 125
+  },
+  {
+    "source": "school::UT Austin",
+    "target": "program::Other",
+    "weight": 80
+  },
+  {
+    "source": "school::ETH Zurich",
+    "target": "program::MFE / MFin",
+    "weight": 127
+  },
+  {
+    "source": "school::Ecole Polytechnique / Sorbonne",
+    "target": "program::MFE / MFin",
+    "weight": 17
+  },
+  {
+    "source": "school::Toronto",
+    "target": "program::Statistics",
+    "weight": 94
+  },
+  {
+    "source": "school::University of Washington",
+    "target": "program::Computer Science",
+    "weight": 94
+  },
+  {
+    "source": "school::University of Washington",
+    "target": "program::MFE / MFin",
+    "weight": 19
+  },
+  {
+    "source": "school::Stony Brook",
+    "target": "program::MFE / MFin",
+    "weight": 32
+  },
+  {
+    "source": "school::Baruch",
+    "target": "program::MFE / MFin",
+    "weight": 31
+  },
+  {
+    "source": "school::Rutgers",
+    "target": "program::MFE / MFin",
+    "weight": 41
+  },
+  {
+    "source": "school::UCLA",
+    "target": "program::MFE / MFin",
+    "weight": 27
+  },
+  {
+    "source": "school::UNC Charlotte",
+    "target": "program::Statistics",
+    "weight": 87
+  },
+  {
+    "source": "school::Boston University",
+    "target": "program::MFE / MFin",
+    "weight": 54
+  },
+  {
+    "source": "school::UC Irvine",
+    "target": "program::Computer Science",
+    "weight": 72
+  },
+  {
+    "source": "school::UC Santa Barbara",
+    "target": "program::Computer Science",
+    "weight": 44
+  }
+]

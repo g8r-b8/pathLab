@@ -1,0 +1,1458 @@
+[
+  {
+    "name": "Scott Aaronson",
+    "title": "Professor, David Bruton, Jr. Centennial Professorship in Computer Sciences #2",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/scott-aaronson",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Sarah Abraham",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/sarah-abraham",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Aditya Akella",
+    "title": "Professor, Regents Chair in Computer Sciences #1",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/aditya-akella",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Lorenzo Alvisi",
+    "title": "Professor Emeritus in Computer Sciences #5, Distinguished Teaching Professor Emeritus",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/lorenzo-alvisi",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Venkat Arun",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/venkat-arun",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Joshua Baer",
+    "title": "Entrepreneur in Residence",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/joshua-baer",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Chandrajit Bajaj",
+    "title": "Professor, Computational Applied Mathematics Chair in Visualization",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/chandrajit-bajaj",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Don Batory",
+    "title": "Professor Emeritus, David Bruton, Jr. Centennial Professorship In Computer Sciences #1",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/don-batory",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Angela Beasley",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/angela-beasley",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Joydeep Biswas",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/joydeep-biswas",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Robert Boyer",
+    "title": "Professor Emeritus in Computer Science #4, Professor Emeritus in Computer Science #5",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/robert-boyer",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "William Bulko",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/william-bulko",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Siddhartha Chatterjee",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/siddhartha-chatterjee",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Swarat Chaudhuri",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/swarat-chaudhuri",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Shuchi Chawla",
+    "title": "Professor, Professorship in Computer Sciences #2",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/shuchi-chawla",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Vijay Chidambaram",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/vijay-chidambaram",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Alan Cline",
+    "title": "David Bruton, Jr. Centennial Professor Emeritus in Computer Sciences #2, Distinguished Teaching Professor Emeritus",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/alan-cline",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Shirley Cohen",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/shirley-cohen",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Inderjit Dhillon",
+    "title": "Gottesman Family Centennial Professorship In Computer Sciences",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/inderjit-dhillon",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Daniel Diaz",
+    "title": "Postdoctoral Research Fellow, Leads Deep Proteins Group",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/daniel-diaz",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "I\u015f\u0131l Dillig",
+    "title": "Vice Chair and Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/isil-dillig",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Glenn Downing",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/glenn-downing",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Mootaz Elnozahy",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/mootaz-elnozahy",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Morgan M. Fong",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/morgan-m-fong",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Fares Fraij",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/fares-fraij",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Don Fussell",
+    "title": "Professor, Trammell Crow Regents Professorship in Computer Science",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/don-fussell",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Anna Gal",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/anna-gal",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Ahmed Gheith",
+    "title": "Adjunct Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/ahmed-gheith",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Noah Golowich",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/noah-golowich",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Jesse Goodman",
+    "title": "Postdoctoral Research Fellow",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/jesse-goodman",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Uli Grasemann",
+    "title": "Research Scientist",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/uli-grasemann",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Kristen Grauman",
+    "title": "Professor, Professorship in Computer Sciences #4",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/kristen-grauman",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Justin Hart",
+    "title": "Assistant Professor of Practice",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/justin-hart",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "David Harwath",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/david-harwath",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Andrew Hintz",
+    "title": "Adjunct Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/andrew-hintz",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Qixing Huang",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/qixing-huang",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Warren Hunt Jr.",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/warren-hunt-jr",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Nick Hunter-Jones",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/nick-hunter-jones",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Volkan Isler",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/volkan-isler",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Prashant D. Joshi",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/prashant-d-joshi",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Amrita Kaur",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/amrita-kaur",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Daehyeok Kim",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/daehyeok-kim",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Adam Klivans",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/adam-klivans",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Brad Knox",
+    "title": "Research Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/brad-knox",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Philipp Kr\u00e4henb\u00fchl",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/philipp-krahenbuhl",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "William Kretschmer",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/william-kretschmer",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Benjamin Kuipers",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/benjamin-kuipers",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Devdatta Kulkarni",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/devdatta-kulkarni",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Simon Lam",
+    "title": "Regents' Chair Emeritus in Computer Sciences #1",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/simon-lam",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Karen Landolt",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/karen-landolt",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Elad Liebman",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/elad-liebman",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Vladimir Lifschitz",
+    "title": "Professor Emeritus, Professorship in Computer Sciences #2",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/vladimir-lifschitz",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Calvin Lin",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/calvin-lin",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Qiang Liu",
+    "title": "Associate Professor, Faculty Fellowship #7 in Computer Science",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/qiang-liu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Shuijing Liu",
+    "title": "Postdoctoral Research Fellow",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/shuijing-liu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Roberto Martin-Martin",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/roberto-martin-martin",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Ken McMillan",
+    "title": "Professor, Admiral B.R. Inman Centennial Chair in Computing Theory",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/ken-mcmillan",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Risto Miikkulainen",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/risto-miikkulainen",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Daniel P. Miranker",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/daniel-p-miranker",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Jayadev Misra",
+    "title": "Schlumberger Centennial Chair Emeritus and University Distinguished Teaching Professor Emeritus",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/jayadev-misra",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Shyamal Mitra",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/shyamal-mitra",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Aloysius K. Mok",
+    "title": "Professor, Quincy Lee Centennial Professorship In Computer Science",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/aloysius-k-mok",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Raymond Mooney",
+    "title": "Professor, Professorship In Computer Sciences #3",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/raymond-mooney",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "J Strother Moore",
+    "title": "Admiral B.R. Inman Centennial Chair Emeritus in Computing Theory",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/j-strother-moore",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Dana Moshkovitz",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/dana-moshkovitz",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Margaret Myers",
+    "title": "Lecturer",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/margaret-myers",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Shravan Narayan",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/shravan-narayan",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Alison Norman",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/alison-norman",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Gordon Novak",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/gordon-novak",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "J Marcos Palacios",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/j-marcos-palacios",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Devangi Parikh",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/devangi-parikh",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Georgios Pavlakos",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/georgios-pavlakos",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Arthur Peters",
+    "title": "Research Scientist",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/arthur-peters",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Tina Peterson",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/tina-peterson",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Keshav Pingali",
+    "title": "Professor, W.A.\"Tex\" Moncrief Chair of Grid and Distributed Computing",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/keshav-pingali",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Greg Plaxton",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/greg-plaxton",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Bruce Porter",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/bruce-porter",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Bill Press",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/bill-press",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Eric Price",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/eric-price",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Lili Qiu",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/lili-qiu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Michelann Quimby",
+    "title": "Lecturer",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/michelann-quimby",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Arrasy Rahman",
+    "title": "Postdoctoral Research Fellow",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/arrasy-rahman",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Vijaya Ramachandran",
+    "title": "Professor, William Blakemore II Regents Professorship In Computer Sciences",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/vijaya-ramachandran",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Carol Ramsey",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/carol-ramsey",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Veena Ravishankar",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/veena-ravishankar",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Christopher Rossbach",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/christopher-rossbach",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Sujay Sanghavi",
+    "title": "Bettie Margaret Smith Professor of Engineering",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/sujay-sanghavi",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Michael Scott",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/michael-scott",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Sanjay Shakkottai",
+    "title": "Cockrell Family Chair in Engineering, #15",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/sanjay-shakkottai",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Elias Stengel-Eskin",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/elias-stengel-eskin",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Jovan Stojkovic",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/jovan-stojkovic",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Peter Stone",
+    "title": "Department Chair, Professor, Truchard Foundation Chair in Computer Science and University Distinguished Teaching Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/peter-stone",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Dixin Tang",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/dixin-tang",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Fatma Tarlaci",
+    "title": "Adjunct Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/fatma-tarlaci",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Kia Teymourian",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/kia-teymourian",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Kevin Tian",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/kevin-tian",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Paul Toprac",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/paul-toprac",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Robert van de Geijn",
+    "title": "Professor Emeritus",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/robert-van-de-geijn",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Etienne Vouga",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/etienne-vouga",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Yizhong Wang",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/yizhong-wang",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Garrett Warnell",
+    "title": "Visiting Researcher",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/garrett-warnell",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Brent Waters",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/brent-waters",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Emmett Witchel",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/emmett-witchel",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "David Wu",
+    "title": "Assistant Professor, Faculty Fellowship #5",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/david-wu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Chenfeng Xu",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/chenfeng-xu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "William Young",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/william-young",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Chen Yu",
+    "title": "Charles and Sarah Seay Regents Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/chen-yu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Yuke Zhu",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/yuke-zhu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "David Zuckerman",
+    "title": "Professor, Professorship In Computer Sciences #1",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/david-zuckerman",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "George Biros",
+    "title": "W. A. \"Tex\" Moncrief, Jr. Endowment in Simulation-Based Engineering and Sciences Chair No. 2 Professor,",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/george-biros",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Eunsol Choi",
+    "title": "Adjunct Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/eunsol-choi",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Greg Durrett",
+    "title": "Adjunct Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/greg-durrett",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Ilias Georgakopoulos-Soares",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/ilias-georgakopoulos-soares",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Joydeep Ghosh",
+    "title": "Schlumberger Centennial Chair in Electrical Engineering Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/joydeep-ghosh",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Milos Gligoric",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/milos-gligoric",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Matthew Lease",
+    "title": "Professor, School of Information",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/matthew-lease",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Yan Leng",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/yan-leng",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Jessy Li",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/jessy-li",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Leqi Liu",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/leqi-liu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Amy Pavel",
+    "title": "Adjunct Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/amy-pavel",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Purnamrita Sarkar",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/purnamrita-sarkar",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Hovav Shacham",
+    "title": "Adjunct Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/hovav-shacham",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "David Soloveichik",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/david-soloveichik",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Ufuk Topcu",
+    "title": "Associate Professor Cockrell Family Dean's Chair for Engineering Excellence",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/ufuk-topcu",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Atlas Wang",
+    "title": "Fellow of the Jack Kilby/Texas Instruments Endowed Faculty Fellowship in Computer Engineering",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/atlas-wang",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Karen E. Willcox",
+    "title": "Director, Oden Institute for Computational Engineering and Sciences, W. A. \u201cTex\u201d Moncrief, Jr. Chair in Simulation-Based Engineering and Sciences\u2028, Peter O'Donnell, Jr. Centennial Chair in Computing Systems",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/karen-e-willcox",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Amy Zhang",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/amy-zhang",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Mingyuan Zhou",
+    "title": "Professor",
+    "profile_url": "https://www.cs.utexas.edu/people/faculty-researchers/mingyuan-zhou",
+    "program": "CS",
+    "source_url": "https://www.cs.utexas.edu/people/faculty-researchers"
+  },
+  {
+    "name": "Ashish Agarwal",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Edward Anderson",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Mary Anderson",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Uttarayan Bagchi",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Anantaram Balakrishnan",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "David Bank",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Indranil Bardhan",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Anitesh Barua",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Cynthia Beath",
+    "title": "Professor Emeritus",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "J. Bickel",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Henrique Bolfarine",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Luiz Brandao",
+    "title": "Adjunct Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Patrick Brockett",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Christopher Burke",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Junyu Cao",
+    "title": "Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Deepayan Chakrabarti",
+    "title": "Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Caryn Conley",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Paul Damien",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Edward Doan",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Pauline Donovan",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Zena Drakou",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "James Dyer",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "William Finney",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "James Fitzsimmons",
+    "title": "Professor Emeritus",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Robert Freund",
+    "title": "Professor of Practice",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Prashant Gadgil",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Rui Gao",
+    "title": "Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Rohan Ghuge",
+    "title": "Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Stephen Gilbert",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Katie Gray",
+    "title": "Professor of Instruction",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "James Griffin",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Diwakar Gupta",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Genaro Gutierrez",
+    "title": "Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Robert Hammond",
+    "title": "Clinical Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Eric Heflin",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "David Hendrawirawan",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Joseph Hirsh",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Sirkka Jarvenpaa",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Muhammad Jawad",
+    "title": "Clinical Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Saurabh Jha",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Vijay Joglekar",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Christine Julien",
+    "title": "Adjunct Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Santhanam Kalyanasundaram",
+    "title": "Senior Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Huoy Khoo",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Priya Kumar",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Caleb Kwon",
+    "title": "Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Guoming Lai",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Yan Leng",
+    "title": "Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Leqi Liu",
+    "title": "Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Randi Ludwig",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Brian Lukoff",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Abi Maddox",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Cesar Martinez Espinosa",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Christopher McClellan",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Daniel Mitchell",
+    "title": "Clinical Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Elizabeth Moliski",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Douglas Morrice",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Jared Murray",
+    "title": "Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Kumar Muthuraman",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Juliette Nwagbara",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Shannon Provost",
+    "title": "Clinical Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Becca Robertson",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Maytal Saar-Tsechansky",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Thomas Sager",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "James Scott",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Thomas Shively",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Ioannis Stamatopoulos",
+    "title": "Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "H\u00fcseyin Tanriverdi",
+    "title": "Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Efstathios Tompaidis",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Mark Tsechansky",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Clint Tuttle",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Tom Wala",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Wen Wen",
+    "title": "Associate Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Neal Wendt",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Andrew Whinston",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Yifan Yu",
+    "title": "Assistant Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Emre Yucel",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Thaleia Zariphopoulou",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Weijia Zhang",
+    "title": "Lecturer",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  },
+  {
+    "name": "Mingyuan Zhou",
+    "title": "Professor",
+    "profile_url": "",
+    "program": "IROM (McCombs)",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/?department=information-risk-and-operations-management"
+  }
+]

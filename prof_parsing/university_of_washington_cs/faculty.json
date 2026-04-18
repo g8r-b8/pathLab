@@ -1,0 +1,566 @@
+[
+  {
+    "name": "Naomi Alterman",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/alterman-naomi/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Tim Althoff",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/tim-althoff/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Ruth E. Anderson",
+    "title": "Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/ruth-e-anderson/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Tom Anderson",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/tom-anderson/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Mitali Bafna",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/bafna-mitali/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Magdalena Balazinska",
+    "title": "Professor & Director",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/magdalena-balazinska/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Leilani Battle",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/leilani-battle/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Paul Beame",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/paul-beame/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Gilbert Bernstein",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/gilbert-bernstein/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Byron Boots",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/byron-boots/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Lauren Bricker",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/lauren-bricker/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Nathan Brunelle",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/nathan-brunelle/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Maya Cakmak",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/maya-cakmak/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Luis Ceze",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/luis-ceze/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Andrea Coladangelo",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/andrea-coladangelo/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Brian Curless",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/brian-curless/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Simon Shaolei Du",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/simon-du/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Michael Ernst",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/michael-ernst/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Ali Farhadi",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/ali-farhadi/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "James Fogarty",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/james-fogarty/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Dieter Fox",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/dieter-fox/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Jon E. Froehlich",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/jon-e-froehlich/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Elba Garza",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/elba-garza/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Shyam Gollakota",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/shyam-gollakota/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Matthew Golub",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/matthew-golub/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Dan Grossman",
+    "title": "Professor & Vice Director",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/dan-grossman/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Abhishek Gupta",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/abhishek-gupta/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Hannaneh Hajishirzi",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/hannaneh-hajishirzi/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Megan Hazen",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/hazen-megan/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Jeffrey Heer",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/jeffrey-heer/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Kurtis Heimerl",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/kurtis-heimerl/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Justin Hsia",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/justin-hsia/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Vikram Iyer",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/vikram-iyer/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Kevin Jamieson",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/kevin-jamieson/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Natasha Jaques",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/natasha-jaques/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Ren\u00e9 Just",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/rene-just/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Anna R. Karlin",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/anna-karlin/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Baris Kasikci",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/baris-kasikci/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Ira Kemelmacher-Shlizerman",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/ira-kemelmacher-shlizerman/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Pang Wei Koh",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/pang-wei-koh/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "David Kohlbrenner",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/david-kohlbrenner/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Ranjay Krishna",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/ranjay-krishna/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Arvind Krishnamurthy",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/arvind-krishnamurthy/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Su-In Lee",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/su-in-lee/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Yin Tat Lee",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/yin-tat-lee/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Jerry Li",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/li-jerry/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Huijia (Rachel) Lin",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/huijia-rachel-lin/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Kevin Lin",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/kevin-lin/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Ryan Maas",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/ryan-maas/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Ratul Mahajan",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/ratul-mahajan/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Jen Mankoff",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/jennifer-mankoff/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Barbara Mones",
+    "title": "Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/barbara-mones/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Jamie Morgenstern",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/jamie-morgenstern/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Sara Mostafavi",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/sara-mostafavi/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Miya Natsuhara",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/miya-natsuhara/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Chinmay Nirkhe",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/chinmay-nirkhe/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Jeff Nivala",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/jeff-nivala/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Sewoong Oh",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/sewoong-oh/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Mark Oskin",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/mark-oskin/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Shayan Oveis Gharan",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/shayan-oveis-gharan/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Shwetak Patel",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/shwetak-patel/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Simon Peter",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/simon-peter/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Zoran Popovi\u0107",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/zoran-popovic/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Anup Rao",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/anup-rao/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Rajesh P.N. Rao",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/rao-rajesh-p-n/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Stuart Reges",
+    "title": "Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/stuart-reges/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Katharina Reinecke",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/katharina-reinecke/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Franziska Roesner",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/franziska-roesner/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Thomas Rothvoss",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/thomas-rothvoss/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Adrian Salguero",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/salguero-adrian/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Georg Seelig",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/georg-seelig/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Steven Seitz",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/steven-seitz/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Linda Shapiro",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/linda-shapiro/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "R. Benjamin Shapiro",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/benjamin-shapiro/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Joshua Smith",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/joshua-r-smith/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Noah A. Smith",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/noah-smith/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Siddhartha (Sidd) Srinivasa",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/siddhartha-sidd-srinivasa/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Dan Suciu",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/dan-suciu/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Steve Tanimoto",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/steve-tanimoto/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Zachary Tatlock",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/zachary-tatlock/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Michael Bedford Taylor",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/michael-taylor/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Stefano Tessaro",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/stefano-tessaro/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Chris Thachuk",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/chris-thachuk/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Yulia Tsvetkov",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/yulia-tsvetkov/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Nirvan Tyagi",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/nirvan-tyagi/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Matt Wang",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/matt-wang/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Sheng Wang",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/sheng-wang/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Stephanie Wang",
+    "title": "Assistant Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/stephanie-wang/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Robbie Weber",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/robbie-weber/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "James Weichert",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/weichert-james/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "James R. Wilcox",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/james-r-wilcox/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Brett Wortzman",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/brett-wortzman/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Luke Zettlemoyer",
+    "title": "Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/luke-zettlemoyer/",
+    "program": "CS (Allen School)"
+  },
+  {
+    "name": "Amy Zhang",
+    "title": "Associate Professor",
+    "profile_url": "https://www.cs.washington.edu/people/faculty/amy-zhang/",
+    "program": "CS (Allen School)"
+  }
+]

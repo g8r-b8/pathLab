@@ -1,0 +1,968 @@
+[
+  {
+    "name": "Umut Acar",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/umut-acar",
+    "program": "CS"
+  },
+  {
+    "name": "Anil Ada",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/anil-ada",
+    "program": "CS"
+  },
+  {
+    "name": "Leman Akoglu",
+    "title": "Associate Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/leman-akoglu",
+    "program": "CS"
+  },
+  {
+    "name": "Jonathan Aldrich",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jonathan-aldrich",
+    "program": "CS"
+  },
+  {
+    "name": "George Amvrosiadis",
+    "title": "Associate Research Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/george-amvrosiadis",
+    "program": "CS"
+  },
+  {
+    "name": "David Andersen",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/david-andersen",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Anderson",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/daniel-anderson",
+    "program": "CS"
+  },
+  {
+    "name": "Maria Balcan",
+    "title": "Cadence Design Systems Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/maria-balcan",
+    "program": "CS"
+  },
+  {
+    "name": "Stephanie Balzer",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/stephanie-balzer",
+    "program": "CS"
+  },
+  {
+    "name": "Nathan Beckmann",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/nathan-beckmann",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel Berger",
+    "title": "Adjunct Scientist",
+    "profile_url": "https://csd.cmu.edu/people/faculty/daniel-berger",
+    "program": "CS"
+  },
+  {
+    "name": "Guy Blelloch",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/guy-blelloch",
+    "program": "CS"
+  },
+  {
+    "name": "Manuel Blum",
+    "title": "University Professor Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/manuel-blum",
+    "program": "CS"
+  },
+  {
+    "name": "Christopher Bogart",
+    "title": "Senior Systems Scientist",
+    "profile_url": "https://csd.cmu.edu/people/faculty/christopher-bogart",
+    "program": "CS"
+  },
+  {
+    "name": "Stephen Brookes",
+    "title": "Professor Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/stephen-brookes",
+    "program": "CS"
+  },
+  {
+    "name": "David Brumley",
+    "title": "Professor of ECE, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/david-brumley",
+    "program": "CS"
+  },
+  {
+    "name": "Randal Bryant",
+    "title": "Faculty Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/randal-bryant",
+    "program": "CS"
+  },
+  {
+    "name": "Jacobo Carrasquel",
+    "title": "Associate Teaching Professor Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jacobo-carrasquel",
+    "program": "CS"
+  },
+  {
+    "name": "Iliano Cervesato",
+    "title": "Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/iliano-cervesato",
+    "program": "CS"
+  },
+  {
+    "name": "Beidi Chen",
+    "title": "Assistant Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/beidi-chen",
+    "program": "CS"
+  },
+  {
+    "name": "Tianqi Chen",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/tianqi-chen",
+    "program": "CS"
+  },
+  {
+    "name": "Panos Chrysanthis",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/panos-chrysanthis",
+    "program": "CS"
+  },
+  {
+    "name": "Vincent Conitzer",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/vincent-conitzer",
+    "program": "CS"
+  },
+  {
+    "name": "Thomas Cortina",
+    "title": "Teaching Professor, Associate Dean for Undergraduate Programs",
+    "profile_url": "https://csd.cmu.edu/people/faculty/thomas-cortina",
+    "program": "CS"
+  },
+  {
+    "name": "Keenan Crane",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/keenan-crane",
+    "program": "CS"
+  },
+  {
+    "name": "Karl Crary",
+    "title": "Associate Professor, Director of Doctoral Programs",
+    "profile_url": "https://csd.cmu.edu/people/faculty/karl-crary",
+    "program": "CS"
+  },
+  {
+    "name": "Roger Dannenberg",
+    "title": "Professor Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/roger-dannenberg",
+    "program": "CS"
+  },
+  {
+    "name": "Tim Dettmers",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/tim-dettmers",
+    "program": "CS"
+  },
+  {
+    "name": "Henry DeYoung",
+    "title": "Affiliated Special Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/henry-deyoung",
+    "program": "CS"
+  },
+  {
+    "name": "Gianni Di Caro",
+    "title": "Teaching Professor, Computer Science (Qatar)",
+    "profile_url": "https://csd.cmu.edu/people/faculty/gianni-di-caro",
+    "program": "CS"
+  },
+  {
+    "name": "Chris Donahue",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/chris-donahue",
+    "program": "CS"
+  },
+  {
+    "name": "Dave Eckhardt",
+    "title": "Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/dave-eckhardt",
+    "program": "CS"
+  },
+  {
+    "name": "Christos Faloutsos",
+    "title": "Fredkin University Professor of Computer Science",
+    "profile_url": "https://csd.cmu.edu/people/faculty/christos-faloutsos",
+    "program": "CS"
+  },
+  {
+    "name": "Giulia Fanti",
+    "title": "Associate Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/giulia-fanti",
+    "program": "CS"
+  },
+  {
+    "name": "Matt Fredrikson",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/matt-fredrikson",
+    "program": "CS"
+  },
+  {
+    "name": "Alan Frieze",
+    "title": "University Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/alan-frieze",
+    "program": "CS"
+  },
+  {
+    "name": "Gregory Ganger",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/gregory-ganger",
+    "program": "CS"
+  },
+  {
+    "name": "David Garlan",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/david-garlan",
+    "program": "CS"
+  },
+  {
+    "name": "Charlie Garrod",
+    "title": "Associate Teaching Professor, Director of the CSD Undergraduate Program",
+    "profile_url": "https://csd.cmu.edu/people/faculty/charlie-garrod",
+    "program": "CS"
+  },
+  {
+    "name": "Phillip Gibbons",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/phillip-gibbons",
+    "program": "CS"
+  },
+  {
+    "name": "Garth Gibson",
+    "title": "Consulting Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/garth-gibson",
+    "program": "CS"
+  },
+  {
+    "name": "Virgil Gligor",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/virgil-gligor",
+    "program": "CS"
+  },
+  {
+    "name": "Seth Goldstein",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/seth-goldstein",
+    "program": "CS"
+  },
+  {
+    "name": "Vipul Goyal",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/vipul-goyal",
+    "program": "CS"
+  },
+  {
+    "name": "Meredith Grelli",
+    "title": "Associate Teaching Professor of Entrepreneurship, Assistant Dean for Entrepreneurship Initiatives",
+    "profile_url": "https://csd.cmu.edu/people/faculty/meredith-grelli",
+    "program": "CS"
+  },
+  {
+    "name": "Anupam Gupta",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/anupam-gupta",
+    "program": "CS"
+  },
+  {
+    "name": "Venkatesan Guruswami",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/venkatesan-guruswami",
+    "program": "CS"
+  },
+  {
+    "name": "Mohammad Hammoud",
+    "title": "Associate Teaching Professor, Computer Science (Qatar)",
+    "profile_url": "https://csd.cmu.edu/people/faculty/mohammad-hammoud",
+    "program": "CS"
+  },
+  {
+    "name": "Mor Harchol-Balter",
+    "title": "Dr. Bruce J. Nelson Professor of Computer Science",
+    "profile_url": "https://csd.cmu.edu/people/faculty/mor-harcholbalter",
+    "program": "CS"
+  },
+  {
+    "name": "Robert Harper",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/robert-harper",
+    "program": "CS"
+  },
+  {
+    "name": "Khaled Harras",
+    "title": "Senior Associate Dean, Faculty / Director, HBJ Center for CS Education / Teaching Professor, Computer Science (Qatar)",
+    "profile_url": "https://csd.cmu.edu/people/faculty/khaled-harras",
+    "program": "CS"
+  },
+  {
+    "name": "Marijn Heule",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/marijn-heule",
+    "program": "CS"
+  },
+  {
+    "name": "Jessica Hodgins",
+    "title": "Allen Newell University Professor of Computer Science And Robotics",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jessica-hodgins",
+    "program": "CS"
+  },
+  {
+    "name": "Jan Hoffmann",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jan-hoffmann",
+    "program": "CS"
+  },
+  {
+    "name": "Farnam Jahanian",
+    "title": "President, Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/farnam-jahanian",
+    "program": "CS"
+  },
+  {
+    "name": "Aayush Jain",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/aayush-jain",
+    "program": "CS"
+  },
+  {
+    "name": "Limin Jia",
+    "title": "Research Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/limin-jia",
+    "program": "CS"
+  },
+  {
+    "name": "Zhihao Jia",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/zhihao-jia",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Kaminsky",
+    "title": "Adjunct Scientist",
+    "profile_url": "https://csd.cmu.edu/people/faculty/michael-kaminsky",
+    "program": "CS"
+  },
+  {
+    "name": "Takeo Kanade",
+    "title": "SCS Founders University Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/takeo-kanade",
+    "program": "CS"
+  },
+  {
+    "name": "Christos Kapoutsis",
+    "title": "Associate Teaching Professor, Computer Science (Qatar)",
+    "profile_url": "https://csd.cmu.edu/people/faculty/christos-kapoutsis",
+    "program": "CS"
+  },
+  {
+    "name": "Zeliha Dilsun Kaynar",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/zeliha-dilsun-kaynar",
+    "program": "CS"
+  },
+  {
+    "name": "Fatma Kilinc-Karzan",
+    "title": "Professor of Operations Research, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/fatma-kilinckarzan",
+    "program": "CS"
+  },
+  {
+    "name": "Anne Kohlbrenner",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/anne-kohlbrenner",
+    "program": "CS"
+  },
+  {
+    "name": "Zico Kolter",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/zico-kolter",
+    "program": "CS"
+  },
+  {
+    "name": "David Kosbie",
+    "title": "Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/david-kosbie",
+    "program": "CS"
+  },
+  {
+    "name": "Pravesh Kothari",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/pravesh-kothari",
+    "program": "CS"
+  },
+  {
+    "name": "Can Kultur",
+    "title": "Researcher Associate",
+    "profile_url": "https://csd.cmu.edu/people/faculty/can-kultur",
+    "program": "CS"
+  },
+  {
+    "name": "Aviral Kumar",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/aviral-kumar",
+    "program": "CS"
+  },
+  {
+    "name": "Swarun Kumar",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/swarun-kumar",
+    "program": "CS"
+  },
+  {
+    "name": "William Kuszmaul",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/william-kuszmaul",
+    "program": "CS"
+  },
+  {
+    "name": "Alexandros Labrinidis",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/alexandros-labrinidis",
+    "program": "CS"
+  },
+  {
+    "name": "Tai-Sing Lee",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/taising-lee",
+    "program": "CS"
+  },
+  {
+    "name": "Golan Levin",
+    "title": "Professor of Art / Director of SFCI, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/golan-levin",
+    "program": "CS"
+  },
+  {
+    "name": "Jason Li",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jason-li",
+    "program": "CS"
+  },
+  {
+    "name": "Minchen Li",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/minchen-li",
+    "program": "CS"
+  },
+  {
+    "name": "Yang Liu",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/yang-liu",
+    "program": "CS"
+  },
+  {
+    "name": "Brandon Lucia",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/brandon-lucia",
+    "program": "CS"
+  },
+  {
+    "name": "John Mackey",
+    "title": "Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/john-mackey",
+    "program": "CS"
+  },
+  {
+    "name": "Ruben Martins",
+    "title": "Assistant Research Professor, Master\u2019s Program Director",
+    "profile_url": "https://csd.cmu.edu/people/faculty/ruben-martins",
+    "program": "CS"
+  },
+  {
+    "name": "Gary Miller",
+    "title": "Professor Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/gary-miller",
+    "program": "CS"
+  },
+  {
+    "name": "Tom Mitchell",
+    "title": "SCS Founders University Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/tom-mitchell",
+    "program": "CS"
+  },
+  {
+    "name": "Stefan Mitsch",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/stefan-mitsch",
+    "program": "CS"
+  },
+  {
+    "name": "Todd Mowry",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/todd-mowry",
+    "program": "CS"
+  },
+  {
+    "name": "Ryan O'Donnell",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/ryan-odonnell",
+    "program": "CS"
+  },
+  {
+    "name": "David O'Hallaron",
+    "title": "Professor Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/david-ohallaron",
+    "program": "CS"
+  },
+  {
+    "name": "Matthew O'Toole",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/matthew-otoole",
+    "program": "CS"
+  },
+  {
+    "name": "Bryan Parno",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/bryan-parno",
+    "program": "CS"
+  },
+  {
+    "name": "Jignesh Patel",
+    "title": "Professor; Interim Department Head, Computer Science Department",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jignesh-patel",
+    "program": "CS"
+  },
+  {
+    "name": "Richard Pattis",
+    "title": "Undergraduate Advisor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/richard-pattis",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew Pavlo",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/andrew-pavlo",
+    "program": "CS"
+  },
+  {
+    "name": "Richard Peng",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/richard-peng",
+    "program": "CS"
+  },
+  {
+    "name": "Frank Pfenning",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/frank-pfenning",
+    "program": "CS"
+  },
+  {
+    "name": "Babu Pillai",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/babu-pillai",
+    "program": "CS"
+  },
+  {
+    "name": "Nancy Pollard",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/nancy-pollard",
+    "program": "CS"
+  },
+  {
+    "name": "Aditi Raghunathan",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/aditi-raghunathan",
+    "program": "CS"
+  },
+  {
+    "name": "Brian Railing",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/brian-railing",
+    "program": "CS"
+  },
+  {
+    "name": "R. Ravi",
+    "title": "Vasantrao Dempo Professor of Operations Research and Computer Science, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/r-ravi",
+    "program": "CS"
+  },
+  {
+    "name": "Raj Reddy",
+    "title": "Moza Bint Nasser University Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/raj-reddy",
+    "program": "CS"
+  },
+  {
+    "name": "Giselle Reis",
+    "title": "Area Head, Computer Science / Associate Teaching Professor, Computer Science (Qatar)",
+    "profile_url": "https://csd.cmu.edu/people/faculty/giselle-reis",
+    "program": "CS"
+  },
+  {
+    "name": "Ryan Riley",
+    "title": "Associate Area Head, Computer Science / Associate Teaching Professor, Computer Science (Qatar)",
+    "profile_url": "https://csd.cmu.edu/people/faculty/ryan-riley",
+    "program": "CS"
+  },
+  {
+    "name": "Kelly Rivers",
+    "title": "Associate Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/kelly-rivers",
+    "program": "CS"
+  },
+  {
+    "name": "Feras Saad",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/feras-saad",
+    "program": "CS"
+  },
+  {
+    "name": "Majd Sakr",
+    "title": "Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/majd-sakr",
+    "program": "CS"
+  },
+  {
+    "name": "Tuomas Sandholm",
+    "title": "Angel Jordan University Professor of Computer Science",
+    "profile_url": "https://csd.cmu.edu/people/faculty/tuomas-sandholm",
+    "program": "CS"
+  },
+  {
+    "name": "Mahadev Satyanarayanan",
+    "title": "Jaime Carbonell University Professor of Computer Science",
+    "profile_url": "https://csd.cmu.edu/people/faculty/mahadev-satyanarayanan",
+    "program": "CS"
+  },
+  {
+    "name": "Jaromir Savelka",
+    "title": "Researcher Associate",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jaromir-savelka",
+    "program": "CS"
+  },
+  {
+    "name": "Russell Schwartz",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/russell-schwartz",
+    "program": "CS"
+  },
+  {
+    "name": "Dana Scott",
+    "title": "University Professor Emeritus",
+    "profile_url": "https://csd.cmu.edu/people/faculty/dana-scott",
+    "program": "CS"
+  },
+  {
+    "name": "Vyas Sekar",
+    "title": "Tan Family Professor of Electrical and Computer Engineering, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/vyas-sekar",
+    "program": "CS"
+  },
+  {
+    "name": "Srinivasan Seshan",
+    "title": "Joseph Traub Professor of Computer Science",
+    "profile_url": "https://csd.cmu.edu/people/faculty/srinivasan-seshan",
+    "program": "CS"
+  },
+  {
+    "name": "Nihar Shah",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/nihar-shah",
+    "program": "CS"
+  },
+  {
+    "name": "Mary Shaw",
+    "title": "A. J. Perlis University Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/mary-shaw",
+    "program": "CS"
+  },
+  {
+    "name": "Justine Sherry",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/justine-sherry",
+    "program": "CS"
+  },
+  {
+    "name": "Reid Simmons",
+    "title": "Research Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/reid-simmons",
+    "program": "CS"
+  },
+  {
+    "name": "Dimitrios Skarlatos",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/dimitrios-skarlatos",
+    "program": "CS"
+  },
+  {
+    "name": "Danny Sleator",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/danny-sleator",
+    "program": "CS"
+  },
+  {
+    "name": "Akshitha Sriraman",
+    "title": "Assistant Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/akshitha-sriraman",
+    "program": "CS"
+  },
+  {
+    "name": "Peter Steenkiste",
+    "title": "Professor of Computer Science and Electrical and Computer Engineering",
+    "profile_url": "https://csd.cmu.edu/people/faculty/peter-steenkiste",
+    "program": "CS"
+  },
+  {
+    "name": "Mark Stehlik",
+    "title": "University Professor, Assistant Dean for Outreach",
+    "profile_url": "https://csd.cmu.edu/people/faculty/mark-stehlik",
+    "program": "CS"
+  },
+  {
+    "name": "Klaus Sutner",
+    "title": "Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/klaus-sutner",
+    "program": "CS"
+  },
+  {
+    "name": "Michael Taylor",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/michael-taylor",
+    "program": "CS"
+  },
+  {
+    "name": "David Touretzky",
+    "title": "Research Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/david-touretzky",
+    "program": "CS"
+  },
+  {
+    "name": "Rashmi Korlakai Vinayak",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/rashmi-korlakai-vinayak",
+    "program": "CS"
+  },
+  {
+    "name": "Patrick Virtue",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/patrick-virtue",
+    "program": "CS"
+  },
+  {
+    "name": "Riad Wahby",
+    "title": "Assistant Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/riad-wahby",
+    "program": "CS"
+  },
+  {
+    "name": "Weina Wang",
+    "title": "Associate Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/weina-wang",
+    "program": "CS"
+  },
+  {
+    "name": "Jeannette Wing",
+    "title": "Adjunct Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/jeannette_wing",
+    "program": "CS"
+  },
+  {
+    "name": "David Woodruff",
+    "title": "Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/david-woodruff",
+    "program": "CS"
+  },
+  {
+    "name": "Franceska Xhakaj",
+    "title": "Assistant Teaching Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/franceska-xhakaj",
+    "program": "CS"
+  },
+  {
+    "name": "Eric Xing",
+    "title": "Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/eric-xing",
+    "program": "CS"
+  },
+  {
+    "name": "Hui Zhang",
+    "title": "Consulting Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/hui-zhang",
+    "program": "CS"
+  },
+  {
+    "name": "Wenting Zheng",
+    "title": "Assistant Professor",
+    "profile_url": "https://csd.cmu.edu/people/faculty/wenting-zheng",
+    "program": "CS"
+  },
+  {
+    "name": "Jun-Yan Zhu",
+    "title": "Assistant Professor, Affiliated Faculty",
+    "profile_url": "https://csd.cmu.edu/people/faculty/junyan-zhu",
+    "program": "CS"
+  },
+  {
+    "name": "Lars-Alexander Kuehn",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/lakuehn.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Javier Pe\u00f1a",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/jfp.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Dr. Clara Burke",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/clarab.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Abbe Depretis",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/adepreti.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Zeigham Khokher",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/zkhokher.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Dmitry Kramkov",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/kramkov.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Arun Kumar Kuchibhotla",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/arunku.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Martin Larsson",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/martinl.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "John P. Lehoczky",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/jl16.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "John Mackey",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/jmackey.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Mike McCarthy",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/mm6.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Sergey Nadtochiy",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/snadtoch.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Alex Reinhart",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/areinhar.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Lauren Sands",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/lsands.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Chad Schafer",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/cschafer.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Duane Seppi",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/ds64.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Mykhaylo Shkolnikov",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/mshkolni.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Steven Shreve",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/shreve.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Dr. Raja Sooriamurthi",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/raja.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Chester Spatt",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/cspatt.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Ron Yurko",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/ryurko.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Leif Andersen",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/landerse.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Jim Foster",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/jimf.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Roni Israelov",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/roni.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Nick Pretnar",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/npretnar.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Nick Psaris",
+    "title": "Read full bio",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/jpsaris.html",
+    "program": "MFE (MSCF)"
+  },
+  {
+    "name": "Fikret Kalagoglu",
+    "title": "",
+    "profile_url": "https://www.cmu.edu/mscf/people/faculty/guest-lecture-kalagoglu.html",
+    "program": "MFE (MSCF)"
+  }
+]

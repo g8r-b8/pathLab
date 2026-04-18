@@ -1,0 +1,614 @@
+[
+  {
+    "name": "Samir\u00a0Khuller",
+    "title": "Peter and Adrienne Barris Chair of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/khuller-samir.html",
+    "program": "CS"
+  },
+  {
+    "name": "Anjali\u00a0Agarwal",
+    "title": "Lecturer",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/agarwal-anjali.html",
+    "program": "CS"
+  },
+  {
+    "name": "Karan\u00a0Ahuja",
+    "title": "Lisa Wissner-Slivka and Benjamin Slivka Assistant Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/ahuja-karan.html",
+    "program": "CS"
+  },
+  {
+    "name": "Mohammed\u00a0Alam",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/alam-mohammed.html",
+    "program": "CS"
+  },
+  {
+    "name": "Emma\u00a0Alexander",
+    "title": "Assistant Professor of Computer Science and (by courtesy) Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/alexander-emma.html",
+    "program": "CS"
+  },
+  {
+    "name": "Nabil\u00a0Alshurafa",
+    "title": "Associate Professor of Preventive Medicine and (by courtesy) Computer Science and Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/affiliated/alshurafa-nabil.html",
+    "program": "CS"
+  },
+  {
+    "name": "Brenna\u00a0Argall",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/argall-brenna.html",
+    "program": "CS"
+  },
+  {
+    "name": "Nivedita\u00a0Arora",
+    "title": "Allen K. and Johnnie Cordell Breed Junior Professor of Design",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/arora-nivedita.html",
+    "program": "CS"
+  },
+  {
+    "name": "Connor\u00a0Bain",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/bain-connor.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sruti\u00a0Bhagavatula",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/bhagavatula-sruti.html",
+    "program": "CS"
+  },
+  {
+    "name": "Larry\u00a0Birnbaum",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/birnbaum-larry.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jeremy\u00a0Birnholtz",
+    "title": "Associate Professor of Communication Studies and (by courtesy) Computer Science",
+    "profile_url": "https://design.northwestern.edu/people/profiles/birnholtz-jeremy.html",
+    "program": "CS"
+  },
+  {
+    "name": "Fabian\u00a0Bustamante",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/bustamante-fabian.html",
+    "program": "CS"
+  },
+  {
+    "name": "Simone\u00a0Campanoni",
+    "title": "Associate Professor of Computer Science and (by courtesy) Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/campanoni-simone.html",
+    "program": "CS"
+  },
+  {
+    "name": "Yan\u00a0Chen",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/chen-yan.html",
+    "program": "CS"
+  },
+  {
+    "name": "Alok\u00a0Choudhary",
+    "title": "Harold Washington Professor of Electrical and Computer Engineering and Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/choudhary-alok.html",
+    "program": "CS"
+  },
+  {
+    "name": "Noshir\u00a0Contractor",
+    "title": "Jane S. and William J. White Professor of Behavioral Sciences in Industrial Engineering & Management Sciences and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/contractor-noshir.html",
+    "program": "CS"
+  },
+  {
+    "name": "Oliver\u00a0Cossairt",
+    "title": "Adjunct Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/affiliated/cossairt-oliver.html",
+    "program": "CS"
+  },
+  {
+    "name": "R James\u00a0Cotton",
+    "title": "Assistant Professor of Physical Medicine and Rehabilitation and (by courtesy) Computer Science",
+    "profile_url": "https://www.feinberg.northwestern.edu/sites/artificial-intelligence/members/profile.html?xid=49313",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew\u00a0Crotty",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/crotty-andrew.html",
+    "program": "CS"
+  },
+  {
+    "name": "Joshua\u00a0D'Arcy",
+    "title": "Clinical Assistant Professor",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/darcy-joshua.html",
+    "program": "CS"
+  },
+  {
+    "name": "David\u00a0Demeter",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/demeter-david.html",
+    "program": "CS"
+  },
+  {
+    "name": "Nick\u00a0Diakopoulos",
+    "title": "Professor of Communication Studies and (by courtesy) Computer Science",
+    "profile_url": "https://communication.northwestern.edu/faculty/nicholas-diakopoulos.html",
+    "program": "CS"
+  },
+  {
+    "name": "Christos\u00a0Dimoulas",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/dimoulas-christos.html",
+    "program": "CS"
+  },
+  {
+    "name": "Peter\u00a0Dinda",
+    "title": "Professor of Computer Science and (by courtesy) Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/dinda-peter.html",
+    "program": "CS"
+  },
+  {
+    "name": "Douglas\u00a0Downey",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/downey-douglas.html",
+    "program": "CS"
+  },
+  {
+    "name": "Shaddin\u00a0Dughmi",
+    "title": "Tania and Carter Neild Visiting Professor",
+    "profile_url": "https://viterbi-web.usc.edu/~shaddin/",
+    "program": "CS"
+  },
+  {
+    "name": "Matthew\u00a0Easterday",
+    "title": "Assistant Professor of Learning Sciences and (by courtesy) Computer Science",
+    "profile_url": "https://design.northwestern.edu/people/profiles/easterday-matt.html",
+    "program": "CS"
+  },
+  {
+    "name": "Edith\u00a0Elkind",
+    "title": "Ginni Rometty Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/elkind-edith.html",
+    "program": "CS"
+  },
+  {
+    "name": "Andrew\u00a0Fano",
+    "title": "McCormick Director, Kellogg-McCormick MBAi",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/fano-andrew.html",
+    "program": "CS"
+  },
+  {
+    "name": "Robby\u00a0Findler",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/findler-robert.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ken\u00a0Forbus",
+    "title": "Walter P. Murphy Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/forbus-ken.html",
+    "program": "CS"
+  },
+  {
+    "name": "Steven\u00a0Franconeri",
+    "title": "Professor of Psychology and (by courtesy) Computer Science",
+    "profile_url": "https://psychology.northwestern.edu/people/faculty/core/profiles/steven-franconeri.html",
+    "program": "CS"
+  },
+  {
+    "name": "Julia\u00a0Gaudio",
+    "title": "Assistant Professor of Industrial Engineering and Management Sciences and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/gaudio-julia.html",
+    "program": "CS"
+  },
+  {
+    "name": "Dietrich\u00a0Geisler",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/geisler-dietrich.html",
+    "program": "CS"
+  },
+  {
+    "name": "Elizabeth\u00a0Gerber",
+    "title": "Professor of Mechanical Engineering and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/gerber-elizabeth.html",
+    "program": "CS"
+  },
+  {
+    "name": "Darren\u00a0Gergle",
+    "title": "Professor, Communication Studies and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/affiliated/gergle-darren.html",
+    "program": "CS"
+  },
+  {
+    "name": "Branden\u00a0Ghena",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/ghena-branden.html",
+    "program": "CS"
+  },
+  {
+    "name": "Joshua\u00a0Glaser",
+    "title": "Assistant Professor of Neurology - Ken and Ruth Davee Department and (by courtesy) Computer Science",
+    "profile_url": "https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=56122",
+    "program": "CS"
+  },
+  {
+    "name": "Benjamin\u00a0Golub",
+    "title": "Professor of Economics and (by courtesy) Computer Science",
+    "profile_url": "https://economics.northwestern.edu/people/directory/ben-golub.html",
+    "program": "CS"
+  },
+  {
+    "name": "Matt\u00a0Groh",
+    "title": "Assistant Professor of Management and Organizations and (by courtesy) Computer Science",
+    "profile_url": "https://www.kellogg.northwestern.edu/faculty/directory/groh_matthew.aspx",
+    "program": "CS"
+  },
+  {
+    "name": "Izzy\u00a0Grosof",
+    "title": "Assistant Professor of Industrial Engineering and Management Sciences",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/grosof-isaac.html",
+    "program": "CS"
+  },
+  {
+    "name": "Dongning\u00a0Guo",
+    "title": "Professor of Electrical and Computer Engineering and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/guo-dongning.html",
+    "program": "CS"
+  },
+  {
+    "name": "Kristian\u00a0Hammond",
+    "title": "Bill and Cathy Osborn Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hammond-kristian.html",
+    "program": "CS"
+  },
+  {
+    "name": "Nikos\u00a0Hardavellas",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hardavellas-nikos.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jason\u00a0Hartline",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hartline-jason.html",
+    "program": "CS"
+  },
+  {
+    "name": "Mitra\u00a0Hartmann",
+    "title": "Chair and Professor of Biomedical Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hartmann-mitra.html",
+    "program": "CS"
+  },
+  {
+    "name": "Josiah\u00a0Hester",
+    "title": "Adjunct Associate Professor of Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/affiliated/hester-josiah.html",
+    "program": "CS"
+  },
+  {
+    "name": "Michael\u00a0Horn",
+    "title": "Charles Deering McCormick Professor of Teaching Excellence",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/horn-michael.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ian\u00a0Horswill",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/horswill-ian.html",
+    "program": "CS"
+  },
+  {
+    "name": "\u00c3\u0081gnes \u00a0Horv\u00c3\u00a1t",
+    "title": "Assistant Professor in Communication Studies and (by courtesy) Computer Science",
+    "profile_url": "https://agneshorvat.soc.northwestern.edu/",
+    "program": "CS"
+  },
+  {
+    "name": "Huiling\u00a0Hu",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hu-huiling.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jessica\u00a0Hullman",
+    "title": "Ginni Rometty Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hullman-jessica.html",
+    "program": "CS"
+  },
+  {
+    "name": "Joseph\u00a0Hummel",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/hummel-joseph.html",
+    "program": "CS"
+  },
+  {
+    "name": "Maia\u00a0Jacobs",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/jacobs-maia.html",
+    "program": "CS"
+  },
+  {
+    "name": "Russell\u00a0Joseph",
+    "title": "Associate Professor of Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/joseph-russ.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ming-Yang\u00a0Kao",
+    "title": "Professor Emeritus of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/kao-yang-ming.html",
+    "program": "CS"
+  },
+  {
+    "name": "Aggelos\u00a0Katsaggelos",
+    "title": "Joseph Cummings Professor of Electrical and Computer Engineering and (by courtesy) Computer Science and Radiology",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/katsaggelos-aggelos.html",
+    "program": "CS"
+  },
+  {
+    "name": "Matthew\u00a0Kay",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/kay-matthew.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sam\u00a0Kriegman",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/kriegman-sam.html",
+    "program": "CS"
+  },
+  {
+    "name": "Anastasia\u00a0Kurdia",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/kurdia-anastasia.html",
+    "program": "CS"
+  },
+  {
+    "name": "Aleksandar\u00a0Kuzmanovic",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/kuzmanovic-aleksandar.html",
+    "program": "CS"
+  },
+  {
+    "name": "Manling\u00a0Li",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/li-manling.html",
+    "program": "CS"
+  },
+  {
+    "name": "Annie\u00a0Liang",
+    "title": "Assistant Professor of Economics and (by courtesy) Computer Science",
+    "profile_url": "https://economics.northwestern.edu/people/directory/annie-liang.html",
+    "program": "CS"
+  },
+  {
+    "name": "Daniel W.\u00a0Linna Jr.",
+    "title": "Senior Lecturer in the Pritzker School of Law and Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/linna-daniel.html",
+    "program": "CS"
+  },
+  {
+    "name": "Han\u00a0Liu",
+    "title": "Orrington Lunt Professor of Computer Science and (by courtesy) Industrial Engineering & Management Sciences",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/liu-han.html",
+    "program": "CS"
+  },
+  {
+    "name": "Duri\u00a0Long",
+    "title": "Assistant Professor of Communication Studies and (by courtesy) Computer Science",
+    "profile_url": "https://communication.northwestern.edu/faculty/duri-long.html",
+    "program": "CS"
+  },
+  {
+    "name": "Kevin\u00a0Lynch",
+    "title": "Professor of Mechanical Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/lynch-kevin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Konstantin\u00a0Makarychev",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/makarychev-konstantin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Malcolm\u00a0MacIver",
+    "title": "Professor of Biomedical Engineering, Mechanical Engineering, and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/macIver-malcolm.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sidhanth\u00a0Mohanty",
+    "title": "Assistant Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/mohanty-sidhanth.html",
+    "program": "CS"
+  },
+  {
+    "name": "Todd\u00a0Murphey",
+    "title": "Professor of Mechanical Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/murphey-todd.html",
+    "program": "CS"
+  },
+  {
+    "name": "Seda\u00a0Ogrenci",
+    "title": "Professor of Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/ogrenci-seda.html",
+    "program": "CS"
+  },
+  {
+    "name": "Eleanor\u00a0O'Rourke",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/orourke-eleanor.html",
+    "program": "CS"
+  },
+  {
+    "name": "Bryan\u00a0Pardo",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/pardo-bryan.html",
+    "program": "CS"
+  },
+  {
+    "name": "Dmitrii\u00a0Pasechnik",
+    "title": "Research Professor",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/affiliated/pasechnik-dmitrii.html",
+    "program": "CS"
+  },
+  {
+    "name": "Miklos\u00a0Racz",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/racz-miklos.html",
+    "program": "CS"
+  },
+  {
+    "name": "Chris\u00a0Riesbeck",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/riesbeck-chris.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jennie\u00a0Rogers",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/rogers-jennie.html",
+    "program": "CS"
+  },
+  {
+    "name": "Michael\u00a0Rubenstein",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/rubenstein-michael.html",
+    "program": "CS"
+  },
+  {
+    "name": "Kate\u00a0Smith",
+    "title": "Assistant Professor of Computer Science and (by courtesy) Electrical and Computer Engineering",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/smith-kaitlin.html",
+    "program": "CS"
+  },
+  {
+    "name": "Sara Owsley\u00a0Sood",
+    "title": "Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/sood-owsley-sara.html",
+    "program": "CS"
+  },
+  {
+    "name": "Vincent\u00a0St-Amour",
+    "title": "Associate Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/st-amour-vincent.html",
+    "program": "CS"
+  },
+  {
+    "name": "V.S.\u00a0Subrahmanian",
+    "title": "Walter P. Murphy Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/subrahmanian-vs.html",
+    "program": "CS"
+  },
+  {
+    "name": "Lydia\u00a0Tse",
+    "title": "Pioneer Professor of Practice",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/tse-lydia.html",
+    "program": "CS"
+  },
+  {
+    "name": "Jack\u00a0Tumblin",
+    "title": "Associate Professor Emeritus of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/tumblin-jack.html",
+    "program": "CS"
+  },
+  {
+    "name": "Aravindan\u00a0Vijayaraghavan",
+    "title": "Associate Professor of Computer Science and (by courtesy) Industrial Engineering & Management Sciences",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/vijayaraghavan-aravindan.html",
+    "program": "CS"
+  },
+  {
+    "name": "Rob\u00a0Voigt",
+    "title": "Assistant Professor of Linguistics and (by courtesy) Computer Science",
+    "profile_url": "https://faculty.wcas.northwestern.edu/robvoigt/",
+    "program": "CS"
+  },
+  {
+    "name": "Xiao\u00a0Wang",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/wang-xiao.html",
+    "program": "CS"
+  },
+  {
+    "name": "Zhaoran\u00a0Wang",
+    "title": "Associate Professor of Industrial Engineering and Management Sciences and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/wang-zhaoran.html",
+    "program": "CS"
+  },
+  {
+    "name": "Email \n                                                \n                                                    \n                                                    \n\t\t\t\t\t\t\t\t\t\t\t\t\tTodd\u00a0Warren",
+    "title": "Adjunct Lecturer",
+    "profile_url": "mailto:todd.warren@northwestern.edu",
+    "program": "CS"
+  },
+  {
+    "name": "Uri\u00a0Wilensky",
+    "title": "Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/wilensky-uri.html",
+    "program": "CS"
+  },
+  {
+    "name": "Zach\u00a0Wood-Doughty",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/wood-doughty-zach.html",
+    "program": "CS"
+  },
+  {
+    "name": "Marcelo\u00a0Worsley",
+    "title": "Karr Family Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/worsley-marcelo.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ying\u00a0Wu",
+    "title": "Professor of Electrical and Computer Engineering and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/wu-ying.html",
+    "program": "CS"
+  },
+  {
+    "name": "Stephen\u00a0Xia",
+    "title": "Assistant Professor in Electrical and Computer Engineering and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/xia-stephen.html",
+    "program": "CS"
+  },
+  {
+    "name": "Xinyu\u00a0Xing",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/xing-xinyu.html",
+    "program": "CS"
+  },
+  {
+    "name": "Haoqi\u00a0Zhang",
+    "title": "Associate Professor of Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhang-haoqi.html",
+    "program": "CS"
+  },
+  {
+    "name": "Ruohan\u00a0Zhang",
+    "title": "Assistant Professor of Computer Science (beginning on September 1, 2026)",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhang-ruohan.html",
+    "program": "CS"
+  },
+  {
+    "name": "Yiji\u00a0Zhang",
+    "title": "Assistant Professor of Instruction",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhang-yiji.html",
+    "program": "CS"
+  },
+  {
+    "name": "Hai\u00a0Zhou",
+    "title": "Professor of Electrical and Computer Engineering and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhou-hai.html",
+    "program": "CS"
+  },
+  {
+    "name": "Qi\u00a0Zhu",
+    "title": "Professor of Electrical and Computer Engineering and (by courtesy) Computer Science",
+    "profile_url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhu-qi.html",
+    "program": "CS"
+  }
+]
